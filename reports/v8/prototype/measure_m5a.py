@@ -74,6 +74,7 @@ def walk(pair, quotes, band):
     discharge = {nm: np.zeros(96) for nm in NAMES}
     pieces = {nm: [] for nm in NAMES}
     final = {}
+    gap_blocks = 0
     for block in range(N_BLOCKS):
         t_start = block * BLOCK_SIZE
         day = build(band, pair, t_start, min(t_start + ROLL_HORIZON, 96),
@@ -84,6 +85,7 @@ def walk(pair, quotes, band):
             return None, f"refused at block {block}: {error}"
         if output["failure"] is not None:
             return None, f"{output['failure']} block {block}"
+        gap_blocks += int(output["gap_solved"])
         n_commit = min(BLOCK_SIZE, 96 - t_start)
         window = slice(t_start, t_start + n_commit)
         price[window] = pricing["lmp_cny_mwh"][:n_commit]
@@ -103,7 +105,8 @@ def walk(pair, quotes, band):
     energy = {nm: np.concatenate(pieces[nm] + [[final[nm]]]) for nm in NAMES}
     return {"day": build(band, pair, 0, 96, {nm: SOC0 for nm in NAMES}, quotes),
             "price": price, "pcc": pcc, "generation": generation,
-            "charge": charge, "discharge": discharge, "energy": energy}, None
+            "charge": charge, "discharge": discharge, "energy": energy,
+            "gap_blocks": gap_blocks}, None
 
 
 def band_stats(day, quotes, charge, discharge):
