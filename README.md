@@ -115,6 +115,17 @@ Key dependencies: `gurobipy`, `pandapower`, `dash`, `plotly`, `numpy`, `scipy`, 
 - **Reward**: differential reward — per-block profit minus the truthful-bidding baseline; an optional L2 deviation penalty on the pre-tanh logits keeps bids away from the action bounds
 - **Training**: `python train_rl.py` (200 episodes, ~7s/episode); TensorBoard logs under `runs/`
 
+### Direct-MATD3 training with TensorBoard
+
+`src/train_local_da_direct.py` runs the day-ahead direct-MATD3 trainer and writes a TensorBoard view beside the run's record:
+
+```bash
+PYTHONPATH=src python src/train_local_da_direct.py --seed 11 --run-id <run-id> --exposures 15 --min-rounds 10 --max-rounds 15
+tensorboard --logdir runs/<run-id>/tensorboard
+```
+
+Each run id owns `runs/<run-id>/tensorboard/`; `episodes.csv`, `eval_history.json` and `quote_diagnostics.jsonl` stay the record. Training and validation write disjoint namespaces (`train/`, `validation/`); test and holiday days are never logged. `--check` creates no run directory, and a `--resume` continues the `train/progress/global_step` axis. Scalars cover progress counters, per-unit and fleet payoffs, actor/critic losses, twin Q means, TD error, gradient norms, per-leg quote percentiles and ratios, SOC/time-bucket quote medians, clearing time, `CLEAR_UNPROVEN` counts, aborted days and process RSS. Per-block quote detail stays in the JSONL file.
+
 ## Scenarios
 
 | Name | Description |
