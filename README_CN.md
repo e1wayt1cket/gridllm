@@ -103,6 +103,19 @@ python -m pytest tests/ -v
 | `export_dashboard_html.py` | 仪表板静态 HTML 导出 |
 | `plot_diagrams.py` | 系统架构图、负荷曲线图、参数表可视化 |
 | `topology_data.py` | IEEE 33 节点拓扑坐标数据 |
+| `train_local_da_direct.py` | 日前 Direct-MATD3 训练入口：逐日训练、验证轮检、断点续训 |
+| `direct_tensorboard.py` | 训练/验证标量写入 TensorBoard，只读训练产物，不回写任何训练状态 |
+
+## Direct-MATD3 训练与 TensorBoard
+
+`src/train_local_da_direct.py` 运行日前 Direct-MATD3 训练器，并在 run 记录旁写一份 TensorBoard 视图：
+
+```bash
+PYTHONPATH=src python src/train_local_da_direct.py --seed 11 --run-id <run-id> --exposures 15 --min-rounds 10 --max-rounds 15
+tensorboard --logdir runs/<run-id>/tensorboard
+```
+
+每个 run-id 独占 `runs/<run-id>/tensorboard/`；`episodes.csv`、`eval_history.json`、`quote_diagnostics.jsonl` 仍是记录本身。训练与验证写入互不相交的命名空间（`train/`、`validation/`），test/holiday 日不写入。`--check` 不创建 run 目录，`--resume` 延续 `train/progress/global_step` 轴。标量覆盖：进度计数、单机与机队日收益、actor/critic 损失、双 Q 均值、TD error、梯度范数、各报价腿分位数与比例、SOC/时段分桶报价中位数、清算耗时、`CLEAR_UNPROVEN` 数量、中止天数与进程 RSS。逐 block 报价明细仍只写在 JSONL 文件里。
 
 ## 场景一览
 
