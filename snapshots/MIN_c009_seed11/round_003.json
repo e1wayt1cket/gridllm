@@ -1,0 +1,822 @@
+{
+  "round": 3,
+  "episode": 30,
+  "checkpoint": "C:\\Projects\\00_WorkSpace\\01_Projects\\MakerB\\runs\\MIN_c009_seed11\\checkpoints\\step_00000553",
+  "validation": {
+    "metric": "fleet_day_settlement_cny",
+    "payoff_basis": "settlement_v1",
+    "days": [
+      {
+        "pair_id": "2021-10-18|2025-10-11",
+        "status": "cleared",
+        "failure": "",
+        "payoff_basis": "settlement_v1",
+        "G_policy": {
+          "ESS9": -50.10875454786148,
+          "ESS14": -46.236479984585884,
+          "ESS17": -51.483702971669516,
+          "ESS27": -47.780964578346385
+        },
+        "settlement_cash_profit": {
+          "ESS9": 232.7717218221842,
+          "ESS14": 303.8302757328874,
+          "ESS17": 231.3953377243622,
+          "ESS27": 235.09874993872054
+        },
+        "terminal_inventory_value": {
+          "ESS9": -224.0,
+          "ESS14": -224.0,
+          "ESS17": -223.99999999959468,
+          "ESS27": -223.999999999764
+        },
+        "degradation_cost": {
+          "ESS9": 58.88047637004566,
+          "ESS14": 126.06675571747328,
+          "ESS17": 58.87904069643704,
+          "ESS27": 58.87971451730295
+        },
+        "trading_periods": {
+          "ESS9": 19,
+          "ESS14": 27,
+          "ESS17": 19,
+          "ESS27": 16
+        },
+        "charge_periods": {
+          "ESS9": 0,
+          "ESS14": 8,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "discharge_periods": {
+          "ESS9": 19,
+          "ESS14": 19,
+          "ESS17": 19,
+          "ESS27": 16
+        },
+        "charge_mwh": {
+          "ESS9": 0.0,
+          "ESS14": 0.3638743713575776,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "discharge_mwh": {
+          "ESS9": 0.5888047637004566,
+          "ESS14": 0.8967931858171552,
+          "ESS17": 0.5887904069643703,
+          "ESS27": 0.5887971451730295
+        },
+        "soc_min": {
+          "ESS9": 0.10000000000008699,
+          "ESS14": 0.10000000000096405,
+          "ESS17": 0.10000000000004859,
+          "ESS27": 0.10000000000102265
+        },
+        "soc_max": {
+          "ESS9": 0.49416025513335354,
+          "ESS14": 0.5,
+          "ESS17": 0.5,
+          "ESS27": 0.5
+        },
+        "gap_solved_blocks": 22,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2021-11-12|2025-11-03",
+        "status": "cleared",
+        "failure": "",
+        "payoff_basis": "settlement_v1",
+        "G_policy": {
+          "ESS9": -91.30251569909439,
+          "ESS14": -94.39569036812182,
+          "ESS17": -82.83902485106387,
+          "ESS27": -81.42621215378787
+        },
+        "settlement_cash_profit": {
+          "ESS9": 217.18176298911627,
+          "ESS14": 214.08414867885682,
+          "ESS17": 225.63835268601593,
+          "ESS27": 227.04935163204362
+        },
+        "terminal_inventory_value": {
+          "ESS9": -249.59999993804195,
+          "ESS14": -249.6,
+          "ESS17": -249.59999981507053,
+          "ESS27": -249.5999999124267
+        },
+        "degradation_cost": {
+          "ESS9": 58.884278750168704,
+          "ESS14": 58.87983904697863,
+          "ESS17": 58.87737772200927,
+          "ESS27": 58.87556387340479
+        },
+        "trading_periods": {
+          "ESS9": 26,
+          "ESS14": 25,
+          "ESS17": 27,
+          "ESS27": 19
+        },
+        "charge_periods": {
+          "ESS9": 0,
+          "ESS14": 0,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "discharge_periods": {
+          "ESS9": 26,
+          "ESS14": 25,
+          "ESS17": 27,
+          "ESS27": 19
+        },
+        "charge_mwh": {
+          "ESS9": 0.0,
+          "ESS14": 0.0,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "discharge_mwh": {
+          "ESS9": 0.5888427875016871,
+          "ESS14": 0.5887983904697863,
+          "ESS17": 0.5887737772200927,
+          "ESS27": 0.5887556387340479
+        },
+        "soc_min": {
+          "ESS9": 0.10000000000048026,
+          "ESS14": 0.10000000000112558,
+          "ESS17": 0.10000000000046987,
+          "ESS27": 0.10000000000051291
+        },
+        "soc_max": {
+          "ESS9": 0.5,
+          "ESS14": 0.5,
+          "ESS17": 0.5,
+          "ESS27": 0.5
+        },
+        "gap_solved_blocks": 23,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2021-12-04|2025-12-02",
+        "status": "aborted",
+        "failure": "PRICE_UNQUALIFIED_STABILITY on 2021-12-04 block 22",
+        "G_policy": null,
+        "soc_min": null,
+        "soc_max": null,
+        "gap_solved_blocks": 22,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2021-12-06|2025-12-04",
+        "status": "aborted",
+        "failure": "PHYSICAL_AUDIT_FAILED on 2021-12-06 block 7",
+        "G_policy": null,
+        "soc_min": null,
+        "soc_max": null,
+        "gap_solved_blocks": 5,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2021-12-07|2025-12-05",
+        "status": "aborted",
+        "failure": "PHYSICAL_AUDIT_FAILED on 2021-12-07 block 13",
+        "G_policy": null,
+        "soc_min": null,
+        "soc_max": null,
+        "gap_solved_blocks": 12,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2021-12-08|2025-12-06",
+        "status": "aborted",
+        "failure": "PHYSICAL_AUDIT_FAILED on 2021-12-08 block 8",
+        "G_policy": null,
+        "soc_min": null,
+        "soc_max": null,
+        "gap_solved_blocks": 6,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2021-12-14|2025-12-08",
+        "status": "cleared",
+        "failure": "",
+        "payoff_basis": "settlement_v1",
+        "G_policy": {
+          "ESS9": -72.25990245467096,
+          "ESS14": -159.28370834626918,
+          "ESS17": -65.58941713546042,
+          "ESS27": -63.271028106115324
+        },
+        "settlement_cash_profit": {
+          "ESS9": 223.35062289334184,
+          "ESS14": 248.6548444586166,
+          "ESS17": 230.02479104678667,
+          "ESS27": 232.34506352432393
+        },
+        "terminal_inventory_value": {
+          "ESS9": -236.73599963999806,
+          "ESS14": -236.7359984923332,
+          "ESS17": -236.73599995037821,
+          "ESS27": -236.736
+        },
+        "degradation_cost": {
+          "ESS9": 58.87452570801474,
+          "ESS14": 171.20255431255256,
+          "ESS17": 58.87820823186889,
+          "ESS27": 58.88009163043927
+        },
+        "trading_periods": {
+          "ESS9": 32,
+          "ESS14": 54,
+          "ESS17": 34,
+          "ESS27": 17
+        },
+        "charge_periods": {
+          "ESS9": 0,
+          "ESS14": 14,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "discharge_periods": {
+          "ESS9": 32,
+          "ESS14": 40,
+          "ESS17": 34,
+          "ESS27": 17
+        },
+        "charge_mwh": {
+          "ESS9": 0.0,
+          "ESS14": 0.6083016786018701,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "discharge_mwh": {
+          "ESS9": 0.5887452570801474,
+          "ESS14": 1.1037238645236553,
+          "ESS17": 0.5887820823186889,
+          "ESS27": 0.5888009163043927
+        },
+        "soc_min": {
+          "ESS9": 0.10000000000039695,
+          "ESS14": 0.10000000000027522,
+          "ESS17": 0.1000000000048411,
+          "ESS27": 0.10000000000045668
+        },
+        "soc_max": {
+          "ESS9": 0.5,
+          "ESS14": 0.5,
+          "ESS17": 0.5,
+          "ESS27": 0.5
+        },
+        "gap_solved_blocks": 19,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2021-12-21|2025-12-10",
+        "status": "cleared",
+        "failure": "",
+        "payoff_basis": "settlement_v1",
+        "G_policy": {
+          "ESS9": 68.71672806745227,
+          "ESS14": -89.30431147273312,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "settlement_cash_profit": {
+          "ESS9": 178.03459542319624,
+          "ESS14": 219.5991434019779,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "terminal_inventory_value": {
+          "ESS9": -50.8460742246,
+          "ESS14": -51.199999999964106,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "degradation_cost": {
+          "ESS9": 58.47179313114397,
+          "ESS14": 257.7034548747469,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "trading_periods": {
+          "ESS9": 18,
+          "ESS14": 56,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "charge_periods": {
+          "ESS9": 0,
+          "ESS14": 24,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "discharge_periods": {
+          "ESS9": 18,
+          "ESS14": 32,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "charge_mwh": {
+          "ESS9": 0.0,
+          "ESS14": 1.0768097086953883,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "discharge_mwh": {
+          "ESS9": 0.5847179313114397,
+          "ESS14": 1.5002248400520806,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "soc_min": {
+          "ESS9": 0.10276504511947075,
+          "ESS14": 0.10000000000103669,
+          "ESS17": 0.49999999998638095,
+          "ESS27": 0.49999999998564304
+        },
+        "soc_max": {
+          "ESS9": 0.48916913602867845,
+          "ESS14": 0.5189693194164006,
+          "ESS17": 0.5,
+          "ESS27": 0.5
+        },
+        "gap_solved_blocks": 20,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2021-12-25|2025-12-13",
+        "status": "aborted",
+        "failure": "PHYSICAL_AUDIT_FAILED on 2021-12-25 block 12",
+        "G_policy": null,
+        "soc_min": null,
+        "soc_max": null,
+        "gap_solved_blocks": 12,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2021-12-30|2025-12-16",
+        "status": "aborted",
+        "failure": "PRICE_UNQUALIFIED_STABILITY on 2021-12-30 block 11",
+        "G_policy": null,
+        "soc_min": null,
+        "soc_max": null,
+        "gap_solved_blocks": 8,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2022-08-01|2025-08-24",
+        "status": "cleared",
+        "failure": "",
+        "payoff_basis": "settlement_v1",
+        "G_policy": {
+          "ESS9": -5.336688819248295,
+          "ESS14": -102.88298543799229,
+          "ESS17": 0.0,
+          "ESS27": 2.705611471487842
+        },
+        "settlement_cash_profit": {
+          "ESS9": 177.43006801525317,
+          "ESS14": 177.31947703655027,
+          "ESS17": 0.0,
+          "ESS27": 21.759913772416077
+        },
+        "terminal_inventory_value": {
+          "ESS9": -130.5489448705556,
+          "ESS14": -147.19999999953026,
+          "ESS17": 0.0,
+          "ESS27": -13.610216086444943
+        },
+        "degradation_cost": {
+          "ESS9": 52.21781196394586,
+          "ESS14": 133.0024624750123,
+          "ESS17": 0.0,
+          "ESS27": 5.444086214483293
+        },
+        "trading_periods": {
+          "ESS9": 15,
+          "ESS14": 46,
+          "ESS17": 0,
+          "ESS27": 2
+        },
+        "charge_periods": {
+          "ESS9": 0,
+          "ESS14": 10,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "discharge_periods": {
+          "ESS9": 15,
+          "ESS14": 36,
+          "ESS17": 0,
+          "ESS27": 2
+        },
+        "charge_mwh": {
+          "ESS9": 0.0,
+          "ESS14": 0.40141640848948523,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "discharge_mwh": {
+          "ESS9": 0.5221781196394586,
+          "ESS14": 0.9286082162606379,
+          "ESS17": 0.0,
+          "ESS27": 0.05444086214483293
+        },
+        "soc_min": {
+          "ESS9": 0.1452474324010145,
+          "ESS14": 0.10000000000067873,
+          "ESS17": 0.4999999998351077,
+          "ESS27": 0.4630157171456496
+        },
+        "soc_max": {
+          "ESS9": 0.5,
+          "ESS14": 0.3781629191639398,
+          "ESS17": 0.5,
+          "ESS27": 0.5
+        },
+        "gap_solved_blocks": 24,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2022-08-02|2025-08-25",
+        "status": "cleared",
+        "failure": "",
+        "payoff_basis": "settlement_v1",
+        "G_policy": {
+          "ESS9": 3.1615825898403784,
+          "ESS14": -73.61029125703497,
+          "ESS17": 0.0,
+          "ESS27": 4.937035043192971
+        },
+        "settlement_cash_profit": {
+          "ESS9": 189.21640936062886,
+          "ESS14": 190.09947404639604,
+          "ESS17": 0.0,
+          "ESS27": 75.20038930101782
+        },
+        "terminal_inventory_value": {
+          "ESS9": -132.89630481924812,
+          "ESS14": -147.20000000000002,
+          "ESS17": 0.0,
+          "ESS27": -50.18835413506171
+        },
+        "degradation_cost": {
+          "ESS9": 53.15852195154038,
+          "ESS14": 116.509765303431,
+          "ESS17": 0.0,
+          "ESS27": 20.075000122763146
+        },
+        "trading_periods": {
+          "ESS9": 14,
+          "ESS14": 34,
+          "ESS17": 0,
+          "ESS27": 9
+        },
+        "charge_periods": {
+          "ESS9": 0,
+          "ESS14": 6,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "discharge_periods": {
+          "ESS9": 14,
+          "ESS14": 28,
+          "ESS17": 0,
+          "ESS27": 9
+        },
+        "charge_mwh": {
+          "ESS9": 0.0,
+          "ESS14": 0.31211383125591935,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "discharge_mwh": {
+          "ESS9": 0.5315852195154038,
+          "ESS14": 0.8529838217783905,
+          "ESS17": 0.0,
+          "ESS27": 0.20075000122763145
+        },
+        "soc_min": {
+          "ESS9": 0.13886873686963982,
+          "ESS14": 0.10000000000196493,
+          "ESS17": 0.4999999984068286,
+          "ESS27": 0.3636186028743556
+        },
+        "soc_max": {
+          "ESS9": 0.5,
+          "ESS14": 0.4022971150646388,
+          "ESS17": 0.5,
+          "ESS27": 0.5
+        },
+        "gap_solved_blocks": 24,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2022-08-05|2025-08-26",
+        "status": "aborted",
+        "failure": "PRICE_UNQUALIFIED_STABILITY on 2022-08-05 block 14",
+        "G_policy": null,
+        "soc_min": null,
+        "soc_max": null,
+        "gap_solved_blocks": 14,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2022-08-12|2025-08-27",
+        "status": "aborted",
+        "failure": "PHYSICAL_AUDIT_FAILED on 2022-08-12 block 11",
+        "G_policy": null,
+        "soc_min": null,
+        "soc_max": null,
+        "gap_solved_blocks": 11,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2022-08-14|2025-08-28",
+        "status": "cleared",
+        "failure": "",
+        "payoff_basis": "settlement_v1",
+        "G_policy": {
+          "ESS9": 0.0,
+          "ESS14": -36.427700560852074,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "settlement_cash_profit": {
+          "ESS9": 0.0,
+          "ESS14": 138.20720821895145,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "terminal_inventory_value": {
+          "ESS9": 0.0,
+          "ESS14": -115.2,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "degradation_cost": {
+          "ESS9": 0.0,
+          "ESS14": 59.43490877980353,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "trading_periods": {
+          "ESS9": 0,
+          "ESS14": 27,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "charge_periods": {
+          "ESS9": 0,
+          "ESS14": 1,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "discharge_periods": {
+          "ESS9": 0,
+          "ESS14": 26,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "charge_mwh": {
+          "ESS9": 0.0,
+          "ESS14": 0.0029993186506222166,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "discharge_mwh": {
+          "ESS9": 0.0,
+          "ESS14": 0.591349769147413,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "soc_min": {
+          "ESS9": 0.5,
+          "ESS14": 0.1000000000003454,
+          "ESS17": 0.5,
+          "ESS27": 0.5
+        },
+        "soc_max": {
+          "ESS9": 0.5,
+          "ESS14": 0.3923503710475907,
+          "ESS17": 0.5,
+          "ESS27": 0.5
+        },
+        "gap_solved_blocks": 24,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2022-08-17|2025-08-29",
+        "status": "aborted",
+        "failure": "PRICE_UNQUALIFIED_STABILITY on 2022-08-17 block 16",
+        "G_policy": null,
+        "soc_min": null,
+        "soc_max": null,
+        "gap_solved_blocks": 13,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2022-08-28|2025-08-30",
+        "status": "cleared",
+        "failure": "",
+        "payoff_basis": "settlement_v1",
+        "G_policy": {
+          "ESS9": 14.055788616182774,
+          "ESS14": -100.92453403443959,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "settlement_cash_profit": {
+          "ESS9": 42.9343154149895,
+          "ESS14": 151.85601709914823,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "terminal_inventory_value": {
+          "ESS9": -13.431898081145128,
+          "ESS14": -51.199999999847606,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "degradation_cost": {
+          "ESS9": 15.446628717661598,
+          "ESS14": 201.58055113374022,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "trading_periods": {
+          "ESS9": 7,
+          "ESS14": 52,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "charge_periods": {
+          "ESS9": 0,
+          "ESS14": 18,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "discharge_periods": {
+          "ESS9": 7,
+          "ESS14": 34,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "charge_mwh": {
+          "ESS9": 0.0,
+          "ESS14": 0.7728683338151198,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "discharge_mwh": {
+          "ESS9": 0.15446628717661598,
+          "ESS14": 1.2429371775222822,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "soc_min": {
+          "ESS9": 0.39506329623555647,
+          "ESS14": 0.10000000000112533,
+          "ESS17": 0.5,
+          "ESS27": 0.5
+        },
+        "soc_max": {
+          "ESS9": 0.5,
+          "ESS14": 0.5,
+          "ESS17": 0.5,
+          "ESS27": 0.5
+        },
+        "gap_solved_blocks": 23,
+        "price_retried_blocks": 0
+      },
+      {
+        "pair_id": "2022-12-13|2025-12-20",
+        "status": "cleared",
+        "failure": "",
+        "payoff_basis": "settlement_v1",
+        "G_policy": {
+          "ESS9": 54.695067321719904,
+          "ESS14": -60.178768502133906,
+          "ESS17": 20.393866054793712,
+          "ESS27": 21.228436904876645
+        },
+        "settlement_cash_profit": {
+          "ESS9": 89.99578576791954,
+          "ESS14": 263.44701171412623,
+          "ESS17": 26.756170356761718,
+          "ESS27": 27.539805741254543
+        },
+        "terminal_inventory_value": {
+          "ESS9": -8.680521160608611,
+          "ESS14": -19.2,
+          "ESS17": -1.5645010633059242,
+          "ESS27": -1.551975947978208
+        },
+        "degradation_cost": {
+          "ESS9": 26.620197285591026,
+          "ESS14": 304.42578021626014,
+          "ESS17": 4.797803238662079,
+          "ESS27": 4.759392888399692
+        },
+        "trading_periods": {
+          "ESS9": 7,
+          "ESS14": 68,
+          "ESS17": 1,
+          "ESS27": 1
+        },
+        "charge_periods": {
+          "ESS9": 0,
+          "ESS14": 33,
+          "ESS17": 0,
+          "ESS27": 0
+        },
+        "discharge_periods": {
+          "ESS9": 7,
+          "ESS14": 35,
+          "ESS17": 1,
+          "ESS27": 1
+        },
+        "charge_mwh": {
+          "ESS9": 0.0,
+          "ESS14": 1.3298533005122803,
+          "ESS17": 0.0,
+          "ESS27": 0.0
+        },
+        "discharge_mwh": {
+          "ESS9": 0.26620197285591024,
+          "ESS14": 1.7144045016503213,
+          "ESS17": 0.04797803238662079,
+          "ESS27": 0.04759392888399692
+        },
+        "soc_min": {
+          "ESS9": 0.3191558091539211,
+          "ESS14": 0.10000000000032545,
+          "ESS17": 0.46740622784773345,
+          "ESS27": 0.4676671677503917
+        },
+        "soc_max": {
+          "ESS9": 0.47226074136176727,
+          "ESS14": 0.43262475454161736,
+          "ESS17": 0.46740622799396986,
+          "ESS27": 0.4676671678752109
+        },
+        "gap_solved_blocks": 24,
+        "price_retried_blocks": 0
+      }
+    ],
+    "aborted_days": 9,
+    "mean_fleet_payoff": -131.63872946799276,
+    "worst_case_mean_fleet_payoff": -246.02139275525437,
+    "median_fleet_payoff": -86.86874541825682,
+    "mean_payoff_by_unit": {
+      "ESS9": -8.70874388063109,
+      "ESS14": -84.8049411071292,
+      "ESS17": -19.94647543371112,
+      "ESS27": -18.178569046521346
+    },
+    "mean_settlement_cash_profit_by_unit": {
+      "ESS9": 150.10169796518107,
+      "ESS14": 211.89973337639015,
+      "ESS17": 79.31273909043628,
+      "ESS27": 90.99925265664184
+    },
+    "mean_terminal_inventory_value_by_unit": {
+      "ESS9": -116.30441585935526,
+      "ESS14": -137.9484442768528,
+      "ESS17": -79.10005564759437,
+      "ESS27": -86.18739400907506
+    },
+    "mean_degradation_cost_by_unit": {
+      "ESS9": 42.506025986456876,
+      "ESS14": 158.75623020666652,
+      "ESS17": 20.159158876553033,
+      "ESS27": 22.99042769408813
+    },
+    "mean_trading_periods_by_unit": {
+      "ESS9": 15.333333333333334,
+      "ESS14": 43.22222222222222,
+      "ESS17": 9.0,
+      "ESS27": 7.111111111111111
+    },
+    "mean_charge_mwh_by_unit": {
+      "ESS9": 0.0,
+      "ESS14": 0.540915216819807,
+      "ESS17": 0.0,
+      "ESS27": 0.0
+    },
+    "mean_discharge_mwh_by_unit": {
+      "ESS9": 0.42506025986456886,
+      "ESS14": 1.046647085246858,
+      "ESS17": 0.2015915887655303,
+      "ESS27": 0.22990427694088128
+    },
+    "total_charge_mwh": 4.868236951378263,
+    "total_discharge_mwh": 17.128828897360545,
+    "positive_days": 1,
+    "soc_min": 0.10000000000004859,
+    "soc_max": 0.5189693194164006,
+    "round": 3,
+    "episode": 30,
+    "timestamp": "2026-12-11T17:12:29"
+  },
+  "timestamp": "2026-12-11T17:12:29"
+}

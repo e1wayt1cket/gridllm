@@ -1,0 +1,18 @@
+device: cpu
+Set parameter Username
+Set parameter LicenseID to value 2813462
+Set parameter Threads to value 6
+Read parameters from file gurobi.env
+Academic license - for non-commercial use only - expires 2027-04-26
+{
+  "run_dir": "C:\\Projects\\00_WorkSpace\\01_Projects\\MakerB\\runs\\MIN_c009_seed11",
+  "episodes": 30,
+  "stop_reason": "early_stop",
+  "best": {
+    "value": -66.16382333976998,
+    "aborted_days": 7,
+    "worst_case_mean_fleet_payoff": -118.18966806553846,
+    "round": 1,
+    "checkpoint": "C:\\Projects\\00_WorkSpace\\01_Projects\\MakerB\\runs\\MIN_c009_seed11\\best\\checkpoints\\step_00000164"
+  }
+}

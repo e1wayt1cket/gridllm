@@ -132,6 +132,38 @@ def ac_replay(day, result):
             "pcc_difference_max_mw": import_difference}
 
 
+def unit_cash(day, unit, *, charge, discharge, price, energy=None,
+              inventory_price_cny_mwh=None):
+    """One unit's ledger arithmetic on its dispatched legs and settled price.
+
+    The settlement and the training env both price a dispatched award at the
+    conditional solve's bus LMP, so they share this arithmetic instead of each
+    keeping a copy that can drift. Energy is bought and sold at `price`; the
+    declared throughput cost is charged on both legs; the terminal stock, when
+    valued, is the difference between the dispatched path's endpoints.
+    """
+    dt = day.dt_hours
+    charge = np.asarray(charge, dtype=float)
+    discharge = np.asarray(discharge, dtype=float)
+    price = np.asarray(price, dtype=float)
+    revenue = float(np.dot(price, discharge) * dt)
+    purchase = float(np.dot(price, charge) * dt)
+    degradation = float((charge + discharge).sum() * dt * unit.degradation_cny_mwh)
+    change, inventory = 0., 0.
+    if inventory_price_cny_mwh is not None:
+        if energy is None:
+            raise ValueError("Inventory valuation requires the dispatched energy path")
+        energy = np.asarray(energy, dtype=float)
+        change = float(energy[-1] - energy[0])
+        inventory = change * float(inventory_price_cny_mwh)
+    return {"bus": unit.bus, "revenue_cny": revenue, "purchase_cny": purchase,
+            "net_cash_cny": revenue - purchase, "degradation_cny": degradation,
+            "inventory_change_mwh": change, "inventory_value_cny": inventory,
+            "economic_payoff_cny": revenue - purchase - degradation + inventory,
+            "charge_mwh": float(charge.sum() * dt),
+            "discharge_mwh": float(discharge.sum() * dt)}
+
+
 def settle_day(day, clearing, *, inventory_price_cny_mwh):
     """Settlement requires price and physical qualification; rewards stay separate."""
     if not clearing.get("qualified_for_settlement", False):
@@ -142,17 +174,11 @@ def settle_day(day, clearing, *, inventory_price_cny_mwh):
     price, dt = result["lmp_cny_mwh"], day.dt_hours
     units, generation = {}, {}
     for unit in day.storage:
-        ch, dis, energy = result["charge"][unit.name], result["discharge"][unit.name], result["energy"][unit.name]
-        revenue = float(np.dot(price[:, unit.bus], dis) * dt)
-        purchase = float(np.dot(price[:, unit.bus], ch) * dt)
-        degradation = float((ch + dis).sum() * dt * unit.degradation_cny_mwh)
-        inventory = float((energy[-1] - energy[0]) * inventory_price_cny_mwh)
-        units[unit.name] = {"bus": unit.bus, "revenue_cny": revenue, "purchase_cny": purchase,
-                            "net_cash_cny": revenue - purchase, "degradation_cny": degradation,
-                            "inventory_change_mwh": float(energy[-1] - energy[0]),
-                            "inventory_value_cny": inventory,
-                            "economic_payoff_cny": revenue - purchase - degradation + inventory,
-                            "charge_mwh": float(ch.sum() * dt), "discharge_mwh": float(dis.sum() * dt)}
+        units[unit.name] = unit_cash(
+            day, unit, charge=result["charge"][unit.name],
+            discharge=result["discharge"][unit.name],
+            price=price[:, unit.bus], energy=result["energy"][unit.name],
+            inventory_price_cny_mwh=inventory_price_cny_mwh)
     for generator in day.generators:
         dispatch = result["generation"][generator.name]
         generation[generator.name] = {

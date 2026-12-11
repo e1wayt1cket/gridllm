@@ -1,0 +1,35 @@
+{
+  "inputs": {
+    "config/independent_da.json": "a4d7f48c49c157f06aee10885620c1f1fd1086a6a3fd96da4791ccc0df988840",
+    "data/processed/industry_meter_bus_map_v2.csv": "a5fae0850b2bd6a4d0f9db7412e71b1aac2c6771a867f11cb1f4c426386eb38b",
+    "data/processed/v2_cy_jn_2025/common_split.json": "fef4842872d3496a273aa2dd337950296ac7ad303c60dee72325ec05bd25d335",
+    "data/processed/v2_cy_jn_2025/price_curves.npz": "316595de0e5e4a01fcf0f1637d6bd12f97dbc7d435b1c12377362bdd5a9b73e1",
+    "reports/multi_user_load_2026-11-13/evidence/manifest.json": "00dd697326cd7db48ac9a2d70e1a65448b6606a4a5f5507738de56f14515d86a",
+    "src/da_market_config.py": "5c6c4e6558704f69e0bdb317bf4d134685e9d48e1e5040f3c8058b8ed7f76c17",
+    "src\\da_market.py": "c253fd8d8d8f250e4eb02a9e32a891b11411bcdb1aa487824a8e1581f3a12520",
+    "src\\da_market_conic.py": "4ba2e1bf641113a24d38046c06748eaf554db09f2069738a873da1b7e2c68156",
+    "src\\da_market_cutting.py": "107d4943167fa95db39e4a0ad8830e498f199896facf9c8360ead353e59c3b77",
+    "src\\da_market_data.py": "c66013761ec32be2725176cda89e590ee61f430bf0a2bf2e4ea79f56b2094dd8",
+    "src\\da_market_model.py": "f12bdaf9c29288148b6ff62f61da34782b073c6901652f4c2b0c71be51b50a90",
+    "src\\da_market_pricing.py": "5bfb009f490333c3a51d2e0e06e093a932342bcc246fd56576e55abfb4e869d8",
+    "src\\da_market_settlement.py": "43f43d60859e0fbe340a80d6858161724c3ca6efa53b1a19a52f19fa9fba6bef",
+    "src\\run_da_market.py": "9236dc337450c5162bed07fc87a19e9043cdc7d07c4b884248657430a1e3d3c0"
+  },
+  "outputs": {
+    "2022-12-25\\reference\\context.json": "737fc48bce2177c8d2212bc394ae98aa2c1da647a64a7411550671a4a70e0f18",
+    "2022-12-25\\reference\\dispatch.log": "ba2e46c3369cbfd6f2d3a6778d1c73aeb794af9f367c1f707de9daacbbc56e40",
+    "2022-12-25\\reference\\idle_alternative.log": "1904e61b0940670e3f753c791da81dedc524e72e168c49b33b9768beecd2b1e6",
+    "2022-12-25\\reference\\inputs.json": "e672d130c28b0f93cd43f4cbb93f229d1b7974a2762f7700942ac3a655605662",
+    "2022-12-25\\reference\\inputs.npz": "d83de6ce1a29ce29a66ce66a988533e42baa8d9b68877834ec5c152fa5a5e08e",
+    "2022-12-25\\reference\\mapping.json": "f3c4c7eed6fc7281893ca18c9757f2f824c75a9a8d59bbfd4e0aeb4ea4036be9",
+    "2022-12-25\\reference\\pricing.log": "91969232fd9b2077021782518fcc255143695208922aedf87f27419b20b34ab6",
+    "2022-12-25\\reference\\ratings.json": "8d3f541b4e601be89ea6b4821afb130930cf66b9d79745ba746cba39ad6af33c",
+    "2022-12-25\\reference\\result.json": "f87cc3bda8ca81eba8def2fdc52f522eeb0f2cbb357facbd9e7e676cea3040d0",
+    "2022-12-25\\reference\\result.npz": "d1cbc85fa22e3b9df9c5c13cc4f4ead41acdd1e1788bb2bb9cb82856873c44df",
+    "2022-12-25\\reference\\rules.json": "5d53878ce26d76c237b5157ca276ea98096f68ccf003f3ea578057187f85dcb4",
+    "2022-12-25\\reference\\settlement.json": "b7fa48d0bc5cca64edaea5135432519ff5d47a07ec7e6f0230e97bac0a5c6e8e",
+    "2022-12-25\\reference\\summary.json": "7ca4778b6e341c5e3ae67dd0d315ef9749a86ca3ba738c741e086c6567b019d0",
+    "2022-12-25\\reference\\supply.log": "04129d082239ef57ebe8c430d7672ee6ee920622f044538e1b6ab76e95d8fc55",
+    "summary.json": "d598f2e2c26d8c4302364763b56646d16ef33aac7e56cfec91094bd5ff0461e9"
+  }
+}

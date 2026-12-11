@@ -25,6 +25,7 @@ from collections import deque
 import numpy as np
 
 from da_quote_map_v5 import TRUTHFUL
+from local_da_accounting import unit_cash
 from local_da_clearing import ClearingModel, choose_directions, clear_day
 from local_da_days import STORAGE_BUSES, window_day
 from models import Agent, StorageSpec
@@ -36,8 +37,6 @@ N_BLOCKS = 24
 ROLL_HORIZON = 20
 PROBE_BLOCK = 11
 
-DT_HOURS = 0.25
-CYCLE_COST_CNY_MWH = 100.0
 E_MAX_MWH = 1.6
 P_MAX_MW = 0.4
 SOC0 = 0.5
@@ -76,9 +75,9 @@ def directions_consistent(directions, idle, pricing, *, tolerance=1e-6):
     On an idle period the exact dispatch used neither leg, so the priced one
     must too; on an active period it must open the leg the direction names.
 
-    This is a leg-integrity check on this block's own quotes, not the
-    accounting layer's `idle_direction_stable`, which re-solves the idle
-    direction and compares the two price vectors.
+    The pricing construction closes both legs on an idle period, so the idle
+    half of the check confirms that and cannot fail; the active half reports a
+    priced optimum that opened a different leg than the award.
     """
     for name, direction in directions.items():
         charge = np.asarray(pricing["charge"][name], dtype=float)
@@ -103,7 +102,7 @@ def clear_window(day, *, seconds=120.0, gap_tolerance=0.0):
     """
     output = {"dispatch": None, "pricing": None, "directions": None,
               "idle": None, "failure": None, "direction_unstable": False,
-              "gap_solved": False}
+              "gap_solved": False, "price_retried": False}
     exact = ClearingModel(day, exact=True, seconds=seconds,
                           mip_gap=gap_tolerance or 1e-6)
     try:
@@ -124,7 +123,10 @@ def clear_window(day, *, seconds=120.0, gap_tolerance=0.0):
                              else "CLEAR_INFEASIBLE")
         return output
     try:
-        directions, idle = choose_directions(dispatch)
+        # Idle periods keep both legs closed: the award used neither, so the
+        # price is the marginal price of the award rather than of a leg the
+        # construction happened to leave open.
+        directions, idle = choose_directions(dispatch, idle_direction=0)
     except ValueError:
         output["failure"] = "DIRECTIONS_FAILED"
         return output
@@ -136,6 +138,7 @@ def clear_window(day, *, seconds=120.0, gap_tolerance=0.0):
     finally:
         pricing_model.close()
     output["pricing"] = pricing
+    output["price_retried"] = bool(pricing.get("price_retried", False))
     if not pricing["optimal"] or "lmp_cny_mwh" not in pricing:
         output["failure"] = "PRICE_SOLVE_FAILED"
         return output
@@ -152,47 +155,45 @@ def clear_window(day, *, seconds=120.0, gap_tolerance=0.0):
             > tolerance):
         output["failure"] = "PRICE_SOLVE_FAILED"
         return output
+    # A priced leg that differs from the award's is an alternate optimum of a
+    # model whose feasible set contains the award: the settlement bills the
+    # award's own quantities, so the flag is recorded rather than failed.
     output["direction_unstable"] = not directions_consistent(
         directions, idle, pricing)
     return output
 
 
-def block_payoffs(day, clearing, n_commit):
+def block_payoffs(day, dispatch, price, n_commit):
     """The settlement ledger over a window's committed periods, per unit.
 
-    Energy is bought and sold at the unit's own bus LMP and the declared
-    throughput cost is charged on both legs. This is the ledger's arithmetic
-    done locally, not `local_da_accounting.settle_day`, which refuses a day
-    that has not passed the settlement qualification audits.
+    The award is the exact complementary dispatch's own legs and the price is
+    the conditional re-solve's bus LMP: pricing only prices, so settling the
+    priced solve's legs instead would bill a dispatch the market never
+    awarded. This is the ledger's arithmetic done locally, not
+    `local_da_accounting.settle_day`, which refuses a day that has not passed
+    the settlement qualification audits.
     """
     payoffs = {}
     for unit in day.storage:
         name = unit.name
-        price = np.asarray(clearing["lmp_cny_mwh"], dtype=float)[
-            :n_commit, unit.bus]
-        charge = np.asarray(clearing["charge"][name], dtype=float)[:n_commit]
-        discharge = np.asarray(clearing["discharge"][name],
-                               dtype=float)[:n_commit]
-        revenue = DT_HOURS * float(np.sum(price * discharge))
-        purchase = DT_HOURS * float(np.sum(price * charge))
-        degradation = (CYCLE_COST_CNY_MWH
-                       * DT_HOURS * float(np.sum(charge + discharge)))
-        payoffs[name] = {"revenue_cny": revenue,
-                         "purchase_cny": purchase,
-                         "degradation_cny": degradation,
-                         "payoff_cny": revenue - purchase - degradation}
+        payoffs[name] = unit_cash(
+            day, unit,
+            charge=np.asarray(dispatch["charge"][name], dtype=float)[:n_commit],
+            discharge=np.asarray(dispatch["discharge"][name], dtype=float)[:n_commit],
+            price=np.asarray(price, dtype=float)[:n_commit, unit.bus])
     return payoffs
 
 
-def inventory_value(day, clearing, *, e0_mwh):
+def inventory_value(day, dispatch, *, e0_mwh):
     """Terminal stock valued at the day's last external price, per unit.
 
-    The initial stock is passed in rather than read from the window, so a
-    window cut from mid-day measures the day against the same declared
-    starting energy instead of the SOC it happened to inherit.
+    The stock is the dispatched energy path, not the pricing model's. The
+    initial stock is passed in rather than read from the window, so a window
+    cut from mid-day measures the day against the same declared starting
+    energy instead of the SOC it happened to inherit.
     """
     price = float(np.asarray(day.external_price_cny_mwh, dtype=float)[-1])
-    return {unit.name: (float(clearing["energy"][unit.name][-1]) - e0_mwh)
+    return {unit.name: (float(dispatch["energy"][unit.name][-1]) - e0_mwh)
             * price for unit in day.storage}
 
 
@@ -258,6 +259,7 @@ class LocalDABiddingEnv(BiddingEnv):
         # Blocks this day whose dispatch was accepted inside the gap bound
         # rather than certified; the caller records the count per episode.
         self.gap_solved_blocks = 0
+        self.price_retried_blocks = 0
         self.prev_soc = {nm: SOC0 for nm in self.agent_names}
         self.hist_lmp = deque(maxlen=self.T)
         self.bus_lmp_history = {nm: [] for nm in self.agent_names}
@@ -323,7 +325,6 @@ class LocalDABiddingEnv(BiddingEnv):
         return {"date": self.pair["load_date"],
                 "block": block,
                 "price_qualification": output.get("price_qualification"),
-                "idle_direction_stable": output.get("idle_direction_stable"),
                 "qualified_for_settlement": qualified,
                 "failure": None if qualified else "PROBE_FAILED"}
 
@@ -379,35 +380,41 @@ class LocalDABiddingEnv(BiddingEnv):
         if baseline["failure"] is not None:
             raise EpisodeClearingError("BASELINE_INFEASIBLE",
                                        self.pair["load_date"], block)
+        self.price_retried_blocks += int(
+            result["price_retried"] or baseline["price_retried"])
 
         if block == PROBE_BLOCK:
             self.probe_records.append(self.probe_block(block))
 
         pricing = result["pricing"]
-        payoffs = block_payoffs(day, pricing, n_commit)
-        base_payoffs = block_payoffs(base_day, baseline["pricing"], n_commit)
-        payoff = {nm: row["payoff_cny"] for nm, row in payoffs.items()}
-        baseline_payoff = {nm: row["payoff_cny"]
+        payoffs = block_payoffs(day, result["dispatch"],
+                                pricing["lmp_cny_mwh"], n_commit)
+        base_payoffs = block_payoffs(base_day, baseline["dispatch"],
+                                     baseline["pricing"]["lmp_cny_mwh"],
+                                     n_commit)
+        payoff = {nm: row["economic_payoff_cny"]
+                  for nm, row in payoffs.items()}
+        baseline_payoff = {nm: row["economic_payoff_cny"]
                            for nm, row in base_payoffs.items()}
-        charge_mwh = {nm: DT_HOURS * float(
-            np.sum(pricing["charge"][nm][:n_commit])) for nm in payoffs}
-        discharge_mwh = {nm: DT_HOURS * float(
-            np.sum(pricing["discharge"][nm][:n_commit])) for nm in payoffs}
+        charge_mwh = {nm: row["charge_mwh"] for nm, row in payoffs.items()}
+        discharge_mwh = {nm: row["discharge_mwh"] for nm, row in payoffs.items()}
         inventory = {nm: 0.0 for nm in payoffs}
         if t_start + n_commit == self.T:
-            inventory = inventory_value(day, pricing, e0_mwh=E_MAX_MWH * SOC0)
+            inventory = inventory_value(day, result["dispatch"],
+                                        e0_mwh=E_MAX_MWH * SOC0)
             base_inventory = inventory_value(
-                base_day, baseline["pricing"], e0_mwh=E_MAX_MWH * SOC0)
+                base_day, baseline["dispatch"], e0_mwh=E_MAX_MWH * SOC0)
             for nm, value in inventory.items():
                 payoff[nm] += value
                 baseline_payoff[nm] += base_inventory[nm]
         # The raw state is reported for measurement; the carried state is the
-        # clamped handoff the next window may inherit.
-        raw_soc = {a.name: float(pricing["energy"][a.name][n_commit]) / E_MAX_MWH
-                   for a in self.rl_agents}
+        # clamped handoff the next window may inherit. Both come from the
+        # dispatched path, the same one the award settles.
+        raw_soc = {a.name: float(result["dispatch"]["energy"][a.name][n_commit])
+                   / E_MAX_MWH for a in self.rl_agents}
         for a in self.rl_agents:
             self.prev_soc[a.name] = carried_soc(
-                pricing["energy"][a.name][n_commit], a)
+                result["dispatch"]["energy"][a.name][n_commit], a)
 
         buses = sorted(a.bus for a in self.rl_agents)
         mean_lmp = float(np.mean(pricing["lmp_cny_mwh"][:n_commit, buses]))

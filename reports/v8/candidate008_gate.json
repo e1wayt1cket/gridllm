@@ -1,0 +1,103 @@
+{
+  "candidate": "V8_candidate_008",
+  "config_sha256": "fb77ed154813e1ac2c1b9783c36a590234c97aa3fee425b38475db7e92a51f5a",
+  "protocol_version": 8,
+  "checked_on": "2026-12-04",
+  "finalized": false,
+  "status": "PENDING_PRETRAINING_VALIDATION",
+  "gate_checks": {
+    "data_payload_matches": true,
+    "code_sources_match": true,
+    "code_tests_match": true,
+    "config_hash_matches": true,
+    "data_manifest_hash_matches": true,
+    "code_manifest_hash_matches": true,
+    "budget_contract_ok": true,
+    "library_counts": true,
+    "all_disjoint": true,
+    "legacy_label_declared": true,
+    "h2_declared": true,
+    "all_pass": true
+  },
+  "contract_violations": [],
+  "launch_refusal": {
+    "seed": 11,
+    "dry_run": true,
+    "exit_code": 2,
+    "refused": "formal training is not authorised",
+    "status": null
+  },
+  "budget": {
+    "minimum_rounds": 12,
+    "exposures_per_day_min": 12,
+    "exposures_per_day_max": 15,
+    "episodes_per_seed_min": 1080,
+    "episodes_per_seed_max": 1350,
+    "block_steps_per_seed_min": 25920,
+    "block_steps_per_seed_max": 32400,
+    "block_steps_effective_floor": 21600,
+    "floor_provenance": "carried from the v7 exposure minimum (900 episodes x 24 blocks), declared and frozen as a protocol constant; no statistical derivation"
+  },
+  "environment": {
+    "python": "3.10.20",
+    "interpreter": "C:\\Users\\26036\\.conda\\envs\\energy_env\\python.exe",
+    "gurobipy": "13.0.1",
+    "numpy": "1.24.3",
+    "torch": "2.11.0",
+    "pandas": "2.3.3",
+    "pytest": "8.0.0",
+    "requirements_sha256": "60c61c206835713804b201cb8c2ea51602f47047cd98d2c1c03506dbd464ab6e",
+    "risk": "the PowerShell wrappers invoke a bare `python`; on a shell that has not activated this environment that resolves to the anaconda base interpreter (3.12.7, gurobipy 13.0.2, numpy 1.26.4, torch 2.5.1+cu124), which no evidence here was measured with"
+  },
+  "evidence": {
+    "manifests": "reports/v2_cy_jn_2025/formal_training_v8",
+    "archives": {
+      "004": "reports/local_da_v8_2026-12-04/v8_candidate_004_manifests/",
+      "005": "reports/local_da_v8_2026-12-04/v8_candidate_005_manifests/",
+      "006": "reports/local_da_v8_2026-12-04/v8_candidate_006_manifests/",
+      "007": "reports/local_da_v8_2026-12-04/v8_candidate_007_manifests/"
+    },
+    "refreeze_record": "reports/audit_remediation_2026-11-15/REFREEZE_V8_008.md",
+    "full_suite": {
+      "result": "NOT_RUN_FOR_THIS_CANDIDATE",
+      "reason": "the previous attempt was stopped by the host for low memory; no pass is claimed",
+      "targeted_subset": "tests/test_audit_run_v8.py tests/test_formal_training_v8.py tests/test_settlement_callgraph.py tests/test_price_certification_v8.py -> 23 passed (anaconda python 3.12.7, not the protocol interpreter)"
+    },
+    "not_regenerated_from_2026-12-03": {
+      "reason": "these exercise the direct trainer, environment and settlement sources, none of which changed after candidate 004",
+      "update_path": "reports/v8/direct_update_gate.json",
+      "day_ledger": "reports/v8/direct_day_ledger.json",
+      "pairs": "reports/v8/direct_pairs_plumbing.json",
+      "quote_diagnostics": "reports/v8/quote_diagnostics_smoke.json"
+    }
+  },
+  "certification": {
+    "version": "per_period_v1",
+    "days_required": 136,
+    "days_measured": 136,
+    "complete": true,
+    "artifact_dir": "reports/v8/qualification_certified",
+    "qualified_days": 116,
+    "resume_artifact": "reports/v8/qualification_certified/progress.json",
+    "summary": "reports/v8/qualification_summary.json",
+    "report": "reports/v8/qualification_report.md",
+    "rounds_needed": 12,
+    "effective_block_steps_per_round": 1920,
+    "scope": {
+      "measured_at": "truthful quote",
+      "not_covered": "that a policy's own quotes clear the day; the first seed's abort counters measure it",
+      "sampling": "480 probes per day; a nonsmooth region between probe points is not detected"
+    }
+  },
+  "declared_limits": {
+    "shortfall_attribution": "audit_run reports shortfall_cause: too_few_episodes | aborted_days | no_shortfall",
+    "validation_coverage": "audit_run reports per-round cleared-versus-aborted days beside the best-round metric",
+    "v7_comparability": "v8 runs 12-15 rounds and 1080-1350 episodes against v7's 10-15 and 900-1350; no count is comparable across protocols"
+  },
+  "defects_fixed_across_the_chain": [
+    "audit_run graded block_steps_effective against block_steps_per_seed_min (fixed in 007)",
+    "a shortfall did not name its cause (fixed in 008)",
+    "the best-round metric did not report its cleared-day coverage (fixed in 008)",
+    "the certificate's truthful-quote scope and probe-grid limit were implicit (declared in 008)"
+  ]
+}

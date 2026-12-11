@@ -1,0 +1,47 @@
+{
+  "checks": {
+    "bus_layout_zero_outside_selected": true,
+    "curve_hashes_match_pool_and_computed": true,
+    "day_metadata_columns_match_pool_and_matrix": true,
+    "day_rows_match_matrix_and_manifest": true,
+    "day_selection_rows_and_dates_match_split": true,
+    "flat_csv_matches_npz": true,
+    "input_hashes_and_v1_evidence_still_match": true,
+    "library_artifacts_readable": true,
+    "mapping_bus_assignment_matches_source_order": true,
+    "matrix_equals_mapped_curves_elementwise": true,
+    "output_hashes_match_disk": true,
+    "sources_users_unique_and_match_pool": true
+  },
+  "comparisons": {
+    "accepted_band_mw": [
+      3.3435,
+      4.0865
+    ],
+    "day_metadata_vs_pool_and_matrix": "nodes_loaded, sources_used, users_available, users_excluded, energy_mwh, gap_percent, month, season, status and reason re-derived from the pool and the unrounded matrix peak; gap_percent is rounded to four decimals before the six-decimal storage and compared within 1e-9",
+    "day_peak_vs_matrix_row_max": "csv peak_mw of every day row against the matrix row-sum maximum rounded to six decimals, the resolution the CSV records",
+    "flat_csv_vs_npz": "flat CSV load_mw against the NPZ matrix element by element; the CSV is a six-decimal rounding, so the comparison tolerance is 1e-6",
+    "flat_tolerance_mw": 1e-06,
+    "in_band_flag": "the row's in_band flag against the band membership of its reported peak",
+    "manifest_retained_dates_and_status": "manifest retained_dates against the rows flagged in band; status is LOAD_ONLY_PASS only when every listed row is in band, otherwise PARTIAL",
+    "mapping_bus_vs_source_order": "each row's bus_zero_based against its 1-based position when the day's mapped sources are sorted by source_id",
+    "matrix_tolerance_mw": 0.0,
+    "matrix_vs_mapped_curves": "element-wise equality between each stored matrix and a (96, 33) zero array holding each mapped curve at its bus_zero_based column; placement is a copy, so a correct library differs by exactly zero",
+    "peak_tolerance_mw": 1e-09
+  },
+  "failures": {},
+  "observed": {
+    "day_selection_rows": 53,
+    "loaded_bus_max": 32,
+    "loaded_bus_min": 28,
+    "mapping_rows": 1625,
+    "matrix_days": 53,
+    "max_abs_matrix_diff_mw": 0.0,
+    "max_flat_diff_mw": 5.000000000005e-07,
+    "max_peak_diff_mw": 0.0,
+    "output_files_checked": 4,
+    "split_train_dates": 53,
+    "v1_outputs_checked": 8
+  },
+  "status": "PASS_LIBRARY"
+}

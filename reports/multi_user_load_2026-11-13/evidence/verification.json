@@ -1,0 +1,16 @@
+{
+  "actual_multi_user_bus_count": 0,
+  "all_53_date_decisions_checked": true,
+  "checked_slots": 9216,
+  "checked_source_days": 96,
+  "full_32_bus_coverage": true,
+  "manifest_sha256": "00dd697326cd7db48ac9a2d70e1a65448b6606a4a5f5507738de56f14515d86a",
+  "market_clearing_tested": false,
+  "multi_user_acceptance_tests_required": "test_multi_user.py",
+  "new_power_flow_required_for_changed_arrays": false,
+  "prior_delivery_unchanged": true,
+  "raw_value_verification_reused_by_exact_identity": true,
+  "same_bus_arrays_and_raw_source_metadata_as_previously_verified": true,
+  "verdict": "PASS_MULTI_USER_DATA_REVISION",
+  "verifier_sha256": "7b3f0513c08fcc65f7294d3589fec63258d13d072a1fef8f0efdfa952f355013"
+}

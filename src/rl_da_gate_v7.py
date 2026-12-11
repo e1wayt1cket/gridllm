@@ -21,6 +21,12 @@ everything the parent sizes from the two-dimension box:
 The parent is a hashed source in the live formal manifest, so it is imported
 and extended, never edited. Its `update` hard-codes the two-dimension truth
 and is therefore copied below with those three changes.
+
+Two further changes keep the actor from following a critic that has not
+settled: the advantage hinge now also clears that agent's TD residual on the
+same batch, and the anchor carries the gate probability beside the quote
+deviation, so a saturated price leg is still pulled back toward the truthful
+declaration through a gradient that does not vanish.
 """
 
 from __future__ import annotations
@@ -28,7 +34,7 @@ from __future__ import annotations
 import json
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Optional, Sequence
+from typing import ClassVar, Optional, Sequence
 
 import numpy as np
 import torch
@@ -39,7 +45,7 @@ import rl_b_c2_gate as base
 from c2_reward import C2Config, c2_reward
 from checkpoint_loader_v2 import load_checkpoint
 from checkpoint_writer_v2 import save_checkpoint
-from da_quote_map import GATE_LOGIT_BOUND, fleet_mode
+from da_quote_map import fleet_mode
 from da_quote_map_v5 import (ACTION_BOX_HIGH, POLICY_DIM, QUOTE_DIM,
                              TRUTHFUL, forward_policy_v5, target_quotes_v5)
 from rl_bidding import CentralizedCritic
@@ -67,46 +73,21 @@ class GateActorV5(nn.Module):
 class DAV7ExperimentConfig(DAExperimentConfig):
     """The parent's D+A knobs over the v5 quote box.
 
-    The parent refuses any schema but `storage_quote_v4` in its own
-    `__post_init__`, so the inherited checks are repeated here against the v5
-    literal; every other field keeps the inherited default.
+    Only the schema differs; the parent's `__post_init__` validates against
+    `ALLOWED_ACTION_SCHEMAS`, so declaring the v5 tuple here is the whole of
+    the schema override.
     """
 
     experiment_id: str = "MATD3_DA_GATE_v7"
     action_schema: str = "storage_quote_v5"
-    # The parent's 0.10 was selected for the two-entry box. The four-entry box
-    # receives this weight from the parent's own selection rule applied to it;
-    # a launch that omits the field still runs the calibrated value.
-    anchor_weight: float = 0.05
-
-    def __post_init__(self):
-        if self.reward_mode not in ("B", "B_C2"):
-            raise ValueError("reward_mode must be 'B' or 'B_C2'")
-        if not 0.0 < self.gamma <= 1.0:
-            raise ValueError("gamma must be in (0, 1]")
-        if self.fixed_scale <= 0:
-            raise ValueError("fixed_scale must be positive")
-        if self.gate_temperature_start < 1.0:
-            raise ValueError("gate_temperature_start must be >= 1")
-        if not 0.0 <= self.exploration_epsilon_start <= 1.0:
-            raise ValueError("exploration epsilon must be in [0,1]")
-        if not 0.0 <= self.uniform_fraction <= 1.0:
-            raise ValueError("uniform_fraction must be in [0,1]")
-        if self.action_schema != "storage_quote_v5":
-            raise ValueError("this trainer only builds storage_quote_v5")
-        if self.anchor_weight < 0.0:
-            raise ValueError("anchor_weight must be non-negative")
-        if self.advantage_hinge_delta < 0.0:
-            raise ValueError("advantage_hinge_delta must be non-negative")
-        if self.calibration_interval < 0:
-            raise ValueError("calibration_interval must be non-negative")
-        if self.hinge_twin_gap_weight < 0.0:
-            raise ValueError("hinge_twin_gap_weight must be non-negative")
-        if abs(self.gate_logit_bound - GATE_LOGIT_BOUND) > 1e-12:
-            raise ValueError(
-                f"gate_logit_bound {self.gate_logit_bound} disagrees with "
-                f"da_quote_map.GATE_LOGIT_BOUND {GATE_LOGIT_BOUND}; the map "
-                "is the single source of the bound")
+    ALLOWED_ACTION_SCHEMAS: ClassVar[tuple] = ("storage_quote_v5",)
+    quote_map: str = "storage_quote_v5"
+    # Selected by `calibrate_dev_penalty_v7.select_v7`: the smallest grid
+    # weight keeps the probed quantity leg at rated power without pinning the
+    # quote spread or claiming more than half the economic gradient. Without
+    # it the critic's near-flat quantity gradient drives the quoted quantity
+    # to zero within the first 240 updates and the fleet delta falls 5.8x.
+    anchor_weight: float = 0.01
 
 
 class DAGateTrainerV7(base.MATD3BC2Gate):
@@ -115,6 +96,20 @@ class DAGateTrainerV7(base.MATD3BC2Gate):
     def __init__(self, env, experiment: DAV7ExperimentConfig,
                  *, agent_names: Optional[Sequence[str]] = None,
                  obs_spec=None, action_spec=None):
+        # The heads below are v5/v7 shapes, so a config or spec naming any
+        # other box is refused rather than silently overridden.
+        if experiment.action_schema != ACTION_STORAGE_QUOTE_V5.name:
+            raise ValueError(
+                "this trainer only builds "
+                f"{ACTION_STORAGE_QUOTE_V5.name}, got "
+                f"{experiment.action_schema}")
+        for label, given, required in (
+                ("obs_spec", obs_spec, OBS_V7),
+                ("action_spec", action_spec, ACTION_STORAGE_QUOTE_V5)):
+            if given is not None and given.name != required.name:
+                raise ValueError(
+                    f"this trainer only builds {label} {required.name}, "
+                    f"got {given.name}")
         super().__init__(env, experiment, agent_names=agent_names,
                          obs_spec=obs_spec or OBS_V7,
                          action_spec=action_spec or ACTION_STORAGE_QUOTE_V5)
@@ -253,6 +248,33 @@ class DAGateTrainerV7(base.MATD3BC2Gate):
                                device=quotes.device)
         return (((quotes - truth) / high) ** 2).sum(dim=-1).mean()
 
+    @staticmethod
+    def _gate_anchor(probs: torch.Tensor) -> torch.Tensor:
+        """Squared gate probability per leg, exactly zero at the closed gate.
+
+        The price term above is pulled through the quote map, whose derivative
+        falls as `|z|^-3`; a unit whose price logits have saturated feels a
+        gradient ~4e4 times weaker there than mid-box, so nothing brings it
+        back. The gate logit is bounded by the map's own 4*tanh, so its
+        derivative does not vanish and closing the gate still reaches the
+        truthful declaration through it.
+        """
+        return probs.pow(2).sum(dim=-1).mean()
+
+    @staticmethod
+    def _advantage_threshold(twin_gap: torch.Tensor, hinge_delta: float,
+                             twin_weight: float,
+                             residual: float) -> torch.Tensor:
+        """Advantage a sample must beat before the econ term moves the actor.
+
+        The per-sample twin disagreement, floored by the declared noise delta
+        and by the critic's own TD residual on this batch. A twin pair that
+        shares its data, initialisation and target network agrees on its lag,
+        so `|Q1 - Q2|` alone reports confidence where there is none.
+        """
+        return torch.clamp(float(twin_weight) * twin_gap,
+                           min=max(float(hinge_delta), float(residual)))
+
     def _accumulate_gate_stats(self, diags) -> None:
         """The parent compares one quote per gate; a v5 leg posts two.
 
@@ -301,6 +323,12 @@ class DAGateTrainerV7(base.MATD3BC2Gate):
         self._calibrating = bool(
             interval > 0 and (self.episodes + 1) % interval == 0)
         pair_id = f"{pair['load_date']}|{pair['price_date']}"
+        # An attempt is one scheduling slot whether or not the day clears, so
+        # the budget, the resume position and the exposure log all count it
+        # before the walk starts. Counting only scored days would let a run of
+        # aborts push scored episodes past the frozen budget.
+        self.episodes += 1
+        self.exposure[pair_id] += 1
         obs = env.reset(pair)
         soc_path = {nm: [float(env.prev_soc[nm])] for nm in self.agent_names}
         payoff = {nm: [] for nm in self.agent_names}
@@ -369,8 +397,6 @@ class DAGateTrainerV7(base.MATD3BC2Gate):
                         anchor_terms[nm] += float(value)
                 anchor_updates += 1
             self._accumulate_gate_stats(diag_t)
-        self.episodes += 1
-        self.exposure[pair_id] += 1
         return {
             "pair_id": pair_id,
             "per_block": {nm: list(per_block[nm]) for nm in self.agent_names},
@@ -408,7 +434,7 @@ class DAGateTrainerV7(base.MATD3BC2Gate):
         done = batch["done"]
         batch_size = obs.shape[0]
         obs_flat = obs.reshape(batch_size, -1)
-        critic_losses, q1s, q2s, q_gaps = [], [], [], []
+        critic_losses, q1s, q2s, q_gaps, residuals = [], [], [], [], []
 
         for i, nm in enumerate(self.agent_names):
             critic = self.critics[nm]
@@ -435,6 +461,11 @@ class DAGateTrainerV7(base.MATD3BC2Gate):
             q2s.append(float(current_q2.mean().detach()))
             q_gaps.append(float((current_q1 - current_q2).abs().mean()
                                 .detach()))
+            # How far this critic still sits from its own bootstrap target on
+            # the batch it was just fit on; the actor's hinge uses it as a
+            # confidence floor.
+            residuals.append(float((torch.minimum(current_q1, current_q2)
+                                    - target).abs().mean().detach()))
 
         actor_losses = {}
         anchor_logs = {}
@@ -451,6 +482,11 @@ class DAGateTrainerV7(base.MATD3BC2Gate):
                 critic = self.critics[nm]
                 policy_out = actor(obs[:, i, :])
                 quotes_i = self._actor_loss_quotes(policy_out)
+                # The gate's own probability is deterministic in the logits;
+                # the sampled draw that produced `quotes_i` is not reused here.
+                gate_probs = forward_policy_v5(
+                    policy_out, train=True,
+                    gate_temperature=self.current_gate_temperature())["probs"]
                 replaced = act.clone()
                 replaced[:, i, :] = quotes_i
                 q1, q2 = critic(obs_flat, replaced.reshape(batch_size, -1))
@@ -469,10 +505,14 @@ class DAGateTrainerV7(base.MATD3BC2Gate):
                             obs_flat, truthful.reshape(batch_size, -1))
                         q_truth = torch.min(tq1, tq2)
                         # W9: never trust an advantage smaller than the two
-                        # critics' own disagreement at the evaluated action.
+                        # critics' own disagreement at the evaluated action,
+                        # nor smaller than how far this critic still sits from
+                        # its own bootstrap target. A twin pair that shares
+                        # data, an initialisation and a target network agrees
+                        # on its own lag, so the gap alone understates it.
                         twin_gap = (q1 - q2).abs()
-                        delta_eff = torch.clamp(
-                            twin_weight * twin_gap, min=hinge_delta)
+                        delta_eff = self._advantage_threshold(
+                            twin_gap, hinge_delta, twin_weight, residuals[i])
                     advantage = q_policy - q_truth
                     loss = -nn.functional.relu(
                         advantage - delta_eff).mean()
@@ -484,9 +524,11 @@ class DAGateTrainerV7(base.MATD3BC2Gate):
                     loss = -q_policy.mean()
                 # Anchor toward the truthful quote, exactly zero there. On a
                 # flat or mis-ranked Q surface this is the only term that
-                # keeps the policy from drifting into corner collapse.
+                # keeps the policy from drifting into corner collapse, and the
+                # gate term is what still reaches a saturated quote leg.
                 if anchor_weight > 0.0:
-                    anchor = self._anchor_tensor(quotes_i)
+                    anchor = (self._anchor_tensor(quotes_i)
+                              + self._gate_anchor(gate_probs))
                     loss = loss + anchor_weight * anchor
                     anchor_logs[nm] = float(anchor.detach())
                 self.actor_opts[nm].zero_grad()

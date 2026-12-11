@@ -1,0 +1,1647 @@
+{
+  "conditional_objective_difference_cny": 1.5899022400844842e-06,
+  "conditional_schedule_difference_max_mw": 0.00010188743161476665,
+  "dispatch": {
+    "branch_p": {
+      "npz_key": "result/dispatch/branch_p",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "branch_q": {
+      "npz_key": "result/dispatch/branch_q",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "charge": {
+      "ESS14": {
+        "npz_key": "result/dispatch/charge/ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "ESS17": {
+        "npz_key": "result/dispatch/charge/ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "ESS27": {
+        "npz_key": "result/dispatch/charge/ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "ESS9": {
+        "npz_key": "result/dispatch/charge/ESS9",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "clearing_objective": 3162.658880079598,
+    "current_sq": {
+      "npz_key": "result/dispatch/current_sq",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "declared_binary_variables": 0,
+    "declared_integer_variables": 0,
+    "discharge": {
+      "ESS14": {
+        "npz_key": "result/dispatch/discharge/ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "ESS17": {
+        "npz_key": "result/dispatch/discharge/ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "ESS27": {
+        "npz_key": "result/dispatch/discharge/ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "ESS9": {
+        "npz_key": "result/dispatch/discharge/ESS9",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "energy": {
+      "ESS14": {
+        "npz_key": "result/dispatch/energy/ESS14",
+        "shape": [
+          97
+        ]
+      },
+      "ESS17": {
+        "npz_key": "result/dispatch/energy/ESS17",
+        "shape": [
+          97
+        ]
+      },
+      "ESS27": {
+        "npz_key": "result/dispatch/energy/ESS27",
+        "shape": [
+          97
+        ]
+      },
+      "ESS9": {
+        "npz_key": "result/dispatch/energy/ESS9",
+        "shape": [
+          97
+        ]
+      }
+    },
+    "generation": {
+      "EXTERNAL33": {
+        "npz_key": "result/dispatch/generation/EXTERNAL33",
+        "shape": [
+          96
+        ]
+      },
+      "PV21": {
+        "npz_key": "result/dispatch/generation/PV21",
+        "shape": [
+          96
+        ]
+      },
+      "PV23": {
+        "npz_key": "result/dispatch/generation/PV23",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS14": {
+        "npz_key": "result/dispatch/generation/Q_ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS17": {
+        "npz_key": "result/dispatch/generation/Q_ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS27": {
+        "npz_key": "result/dispatch/generation/Q_ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS9": {
+        "npz_key": "result/dispatch/generation/Q_ESS9",
+        "shape": [
+          96
+        ]
+      },
+      "WIND30": {
+        "npz_key": "result/dispatch/generation/WIND30",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "generator_q": {
+      "EXTERNAL33": {
+        "npz_key": "result/dispatch/generator_q/EXTERNAL33",
+        "shape": [
+          96
+        ]
+      },
+      "PV21": {
+        "npz_key": "result/dispatch/generator_q/PV21",
+        "shape": [
+          96
+        ]
+      },
+      "PV23": {
+        "npz_key": "result/dispatch/generator_q/PV23",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS14": {
+        "npz_key": "result/dispatch/generator_q/Q_ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS17": {
+        "npz_key": "result/dispatch/generator_q/Q_ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS27": {
+        "npz_key": "result/dispatch/generator_q/Q_ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS9": {
+        "npz_key": "result/dispatch/generator_q/Q_ESS9",
+        "shape": [
+          96
+        ]
+      },
+      "WIND30": {
+        "npz_key": "result/dispatch/generator_q/WIND30",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "objective_bound": 3162.658880079598,
+    "optimal": true,
+    "optimality_gap": 0.0,
+    "pcc_mw": {
+      "npz_key": "result/dispatch/pcc_mw",
+      "shape": [
+        96
+      ]
+    },
+    "qcc_mvar": {
+      "npz_key": "result/dispatch/qcc_mvar",
+      "shape": [
+        96
+      ]
+    },
+    "runtime_seconds": 6.436999999999898,
+    "served_mw": {
+      "npz_key": "result/dispatch/served_mw",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "shed_mw": {
+      "npz_key": "result/dispatch/shed_mw",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "shed_mwh": 0.0,
+    "shed_q_mvar": {
+      "npz_key": "result/dispatch/shed_q_mvar",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "solution_count": 1,
+    "solver_status": 2,
+    "solver_status_name": "OPTIMAL",
+    "voltage_sq": {
+      "npz_key": "result/dispatch/voltage_sq",
+      "shape": [
+        96,
+        33
+      ]
+    }
+  },
+  "dispatch_audit": {
+    "ac": {
+      "converged_periods": 96,
+      "passed": true,
+      "pcc_difference_max_mw": 2.2830408674678893e-09,
+      "voltage_difference_max_pu": 1.9143050478120927e-09,
+      "voltage_max_pu": 1.033986353308693,
+      "voltage_min_pu": 0.929999999949618
+    },
+    "capacitive_q_violation_mvar": 0.0,
+    "inverter_circle_violation_max_mva2": 1.0553683926772806e-08,
+    "passed": true,
+    "physical": {
+      "bound_violation_max": 0.0,
+      "complementarity_product_max_mw2": 0.0,
+      "cone_tightness_max_mw2": 1.3092811090853473e-07,
+      "p_balance_max_mw": 1.1102230246251565e-15,
+      "passed": true,
+      "q_balance_max_mvar": 7.771561172376096e-16,
+      "simultaneous_max_mw": 0.0,
+      "soc_energy_recursion_max_mwh": 9.402201239794294e-16,
+      "voltage_drop_max_pu2": 3.74847971330535e-09
+    },
+    "shed_bound_violation_mw": 0.0
+  },
+  "idle_alternative": {
+    "branch_p": {
+      "npz_key": "result/idle_alternative/branch_p",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "branch_q": {
+      "npz_key": "result/idle_alternative/branch_q",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "charge": {
+      "ESS14": {
+        "npz_key": "result/idle_alternative/charge/ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "ESS17": {
+        "npz_key": "result/idle_alternative/charge/ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "ESS27": {
+        "npz_key": "result/idle_alternative/charge/ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "ESS9": {
+        "npz_key": "result/idle_alternative/charge/ESS9",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "clearing_objective": 3162.658881669588,
+    "cone_distance_max": 9.956635516061851e-11,
+    "current_sq": {
+      "npz_key": "result/idle_alternative/current_sq",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "cutting_iterations": 45,
+    "declared_binary_variables": 0,
+    "declared_integer_variables": 0,
+    "discharge": {
+      "ESS14": {
+        "npz_key": "result/idle_alternative/discharge/ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "ESS17": {
+        "npz_key": "result/idle_alternative/discharge/ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "ESS27": {
+        "npz_key": "result/idle_alternative/discharge/ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "ESS9": {
+        "npz_key": "result/idle_alternative/discharge/ESS9",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "energy": {
+      "ESS14": {
+        "npz_key": "result/idle_alternative/energy/ESS14",
+        "shape": [
+          97
+        ]
+      },
+      "ESS17": {
+        "npz_key": "result/idle_alternative/energy/ESS17",
+        "shape": [
+          97
+        ]
+      },
+      "ESS27": {
+        "npz_key": "result/idle_alternative/energy/ESS27",
+        "shape": [
+          97
+        ]
+      },
+      "ESS9": {
+        "npz_key": "result/idle_alternative/energy/ESS9",
+        "shape": [
+          97
+        ]
+      }
+    },
+    "generation": {
+      "EXTERNAL33": {
+        "npz_key": "result/idle_alternative/generation/EXTERNAL33",
+        "shape": [
+          96
+        ]
+      },
+      "PV21": {
+        "npz_key": "result/idle_alternative/generation/PV21",
+        "shape": [
+          96
+        ]
+      },
+      "PV23": {
+        "npz_key": "result/idle_alternative/generation/PV23",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS14": {
+        "npz_key": "result/idle_alternative/generation/Q_ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS17": {
+        "npz_key": "result/idle_alternative/generation/Q_ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS27": {
+        "npz_key": "result/idle_alternative/generation/Q_ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS9": {
+        "npz_key": "result/idle_alternative/generation/Q_ESS9",
+        "shape": [
+          96
+        ]
+      },
+      "WIND30": {
+        "npz_key": "result/idle_alternative/generation/WIND30",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "generator_q": {
+      "EXTERNAL33": {
+        "npz_key": "result/idle_alternative/generator_q/EXTERNAL33",
+        "shape": [
+          96
+        ]
+      },
+      "PV21": {
+        "npz_key": "result/idle_alternative/generator_q/PV21",
+        "shape": [
+          96
+        ]
+      },
+      "PV23": {
+        "npz_key": "result/idle_alternative/generator_q/PV23",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS14": {
+        "npz_key": "result/idle_alternative/generator_q/Q_ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS17": {
+        "npz_key": "result/idle_alternative/generator_q/Q_ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS27": {
+        "npz_key": "result/idle_alternative/generator_q/Q_ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS9": {
+        "npz_key": "result/idle_alternative/generator_q/Q_ESS9",
+        "shape": [
+          96
+        ]
+      },
+      "WIND30": {
+        "npz_key": "result/idle_alternative/generator_q/WIND30",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "lmp_cny_mwh": {
+      "npz_key": "result/idle_alternative/lmp_cny_mwh",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "optimal": true,
+    "pcc_mw": {
+      "npz_key": "result/idle_alternative/pcc_mw",
+      "shape": [
+        96
+      ]
+    },
+    "qcc_mvar": {
+      "npz_key": "result/idle_alternative/qcc_mvar",
+      "shape": [
+        96
+      ]
+    },
+    "runtime_seconds": 20.063000000000102,
+    "served_mw": {
+      "npz_key": "result/idle_alternative/served_mw",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "shed_mw": {
+      "npz_key": "result/idle_alternative/shed_mw",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "shed_mwh": 0.0,
+    "shed_q_mvar": {
+      "npz_key": "result/idle_alternative/shed_q_mvar",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "solution_count": 1,
+    "solver_backend": "gurobi-lp-cone-cuts",
+    "solver_status": 2,
+    "solver_status_name": "OPTIMAL",
+    "voltage_sq": {
+      "npz_key": "result/idle_alternative/voltage_sq",
+      "shape": [
+        96,
+        33
+      ]
+    }
+  },
+  "idle_alternative_audit": {
+    "ac": {
+      "converged_periods": 96,
+      "passed": true,
+      "pcc_difference_max_mw": 2.5563995365018854e-10,
+      "voltage_difference_max_pu": 1.2497558543600462e-11,
+      "voltage_max_pu": 1.0339849259499039,
+      "voltage_min_pu": 0.9300000000010036
+    },
+    "capacitive_q_violation_mvar": 0.0,
+    "inverter_circle_violation_max_mva2": 8.56133497428857e-11,
+    "passed": true,
+    "physical": {
+      "bound_violation_max": 0.0,
+      "complementarity_product_max_mw2": 0.0,
+      "cone_tightness_max_mw2": 4.881139936685486e-10,
+      "p_balance_max_mw": 2.9353978557751514e-12,
+      "passed": true,
+      "q_balance_max_mvar": 8.604228440844963e-16,
+      "simultaneous_max_mw": 0.0,
+      "soc_energy_recursion_max_mwh": 2.2967738821932926e-15,
+      "voltage_drop_max_pu2": 8.835409143139079e-16
+    },
+    "shed_bound_violation_mw": 0.0
+  },
+  "idle_direction_stable": true,
+  "idle_price_difference_max_cny_mwh": 7.467302975783241e-05,
+  "mechanism_version": "independent_da_v2",
+  "price_basis": "Direction-conditional active-demand marginal price with Q fixed",
+  "price_probes": [
+    {
+      "bus": 0,
+      "dual_cny_mwh": 30.0,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 29.999990310898283,
+      "period": 0,
+      "right_cny_mwh": 30.00000968313543,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 0,
+      "dual_cny_mwh": 30.0,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 29.999903199495744,
+      "period": 0,
+      "right_cny_mwh": 30.00009692186722,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 9,
+      "dual_cny_mwh": 34.12925703747752,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 34.12903326534433,
+      "period": 0,
+      "right_cny_mwh": 34.12949672565446,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 9,
+      "dual_cny_mwh": 34.12925703747752,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 34.12911573832389,
+      "period": 0,
+      "right_cny_mwh": 34.12939968256978,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 14,
+      "dual_cny_mwh": 35.635513247313796,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 35.63502439646982,
+      "period": 0,
+      "right_cny_mwh": 35.63599168046494,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 14,
+      "dual_cny_mwh": 35.635513247313796,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 35.63547415978974,
+      "period": 0,
+      "right_cny_mwh": 35.63568498066161,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 17,
+      "dual_cny_mwh": 36.41095752375125,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 36.41019808128476,
+      "period": 0,
+      "right_cny_mwh": 36.411718574527185,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 17,
+      "dual_cny_mwh": 36.41095752375125,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 36.41076145868283,
+      "period": 0,
+      "right_cny_mwh": 36.41115727077704,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 27,
+      "dual_cny_mwh": 33.7567936783127,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 33.756681532395305,
+      "period": 0,
+      "right_cny_mwh": 33.7569203475141,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 27,
+      "dual_cny_mwh": 33.7567936783127,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 33.75679298187606,
+      "period": 0,
+      "right_cny_mwh": 33.7568017130252,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 29,
+      "dual_cny_mwh": 34.06768421858803,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 34.067523356497986,
+      "period": 0,
+      "right_cny_mwh": 34.0678468819533,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 29,
+      "dual_cny_mwh": 34.06768421858803,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 34.06754512980115,
+      "period": 0,
+      "right_cny_mwh": 34.06782525416929,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 32,
+      "dual_cny_mwh": 33.91241901453977,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 33.91222198843025,
+      "period": 0,
+      "right_cny_mwh": 33.91261803699308,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 32,
+      "dual_cny_mwh": 33.91241901453977,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 33.91227583051659,
+      "period": 0,
+      "right_cny_mwh": 33.91256359464023,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 0,
+      "dual_cny_mwh": 30.0,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 29.99998709128704,
+      "period": 53,
+      "right_cny_mwh": 30.000009755895007,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 0,
+      "dual_cny_mwh": 30.0,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 29.999902471899983,
+      "period": 53,
+      "right_cny_mwh": 30.000097467564043,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 9,
+      "dual_cny_mwh": 35.03683280391464,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 35.03660944261355,
+      "period": 53,
+      "right_cny_mwh": 35.03706220726599,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 9,
+      "dual_cny_mwh": 35.03683280391464,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 35.03670268401038,
+      "period": 53,
+      "right_cny_mwh": 35.03697553242091,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 14,
+      "dual_cny_mwh": 35.03688279278038,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 35.036587087233784,
+      "period": 53,
+      "right_cny_mwh": 35.03718500724062,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 14,
+      "dual_cny_mwh": 35.03688279278038,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 35.03675579850096,
+      "period": 53,
+      "right_cny_mwh": 35.03701955196448,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 17,
+      "dual_cny_mwh": 35.03691487205558,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 35.036553872487275,
+      "period": 53,
+      "right_cny_mwh": 35.037282195844455,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 17,
+      "dual_cny_mwh": 35.03691487205558,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 35.03677453409182,
+      "period": 53,
+      "right_cny_mwh": 35.03706739138579,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 27,
+      "dual_cny_mwh": 38.466202540673784,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 38.46581230391166,
+      "period": 53,
+      "right_cny_mwh": 38.46660232738941,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 27,
+      "dual_cny_mwh": 38.466202540673784,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 38.466070327558555,
+      "period": 53,
+      "right_cny_mwh": 38.46622221317375,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 29,
+      "dual_cny_mwh": 41.10089603877144,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 41.100220041698776,
+      "period": 53,
+      "right_cny_mwh": 41.101571077888366,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 29,
+      "dual_cny_mwh": 41.10089603877144,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 41.100736598309595,
+      "period": 53,
+      "right_cny_mwh": 41.10105746804038,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 32,
+      "dual_cny_mwh": 41.86513831358929,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 41.86438185570296,
+      "period": 53,
+      "right_cny_mwh": 41.86590702374815,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    },
+    {
+      "bus": 32,
+      "dual_cny_mwh": 41.86513831358929,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 41.86497608316131,
+      "period": 53,
+      "right_cny_mwh": 41.865302227961365,
+      "smooth_pass": true,
+      "statuses": {
+        "left": "OPTIMAL",
+        "right": "OPTIMAL"
+      },
+      "subgradient_pass": true
+    }
+  ],
+  "price_qualification": "SMOOTH_PASS",
+  "pricing": {
+    "branch_p": {
+      "npz_key": "result/pricing/branch_p",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "branch_q": {
+      "npz_key": "result/pricing/branch_q",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "charge": {
+      "ESS14": {
+        "npz_key": "result/pricing/charge/ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "ESS17": {
+        "npz_key": "result/pricing/charge/ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "ESS27": {
+        "npz_key": "result/pricing/charge/ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "ESS9": {
+        "npz_key": "result/pricing/charge/ESS9",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "clearing_objective": 3162.6588816695003,
+    "cone_distance_max": 9.956613311601359e-11,
+    "current_sq": {
+      "npz_key": "result/pricing/current_sq",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "cutting_iterations": 50,
+    "declared_binary_variables": 0,
+    "declared_integer_variables": 0,
+    "discharge": {
+      "ESS14": {
+        "npz_key": "result/pricing/discharge/ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "ESS17": {
+        "npz_key": "result/pricing/discharge/ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "ESS27": {
+        "npz_key": "result/pricing/discharge/ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "ESS9": {
+        "npz_key": "result/pricing/discharge/ESS9",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "energy": {
+      "ESS14": {
+        "npz_key": "result/pricing/energy/ESS14",
+        "shape": [
+          97
+        ]
+      },
+      "ESS17": {
+        "npz_key": "result/pricing/energy/ESS17",
+        "shape": [
+          97
+        ]
+      },
+      "ESS27": {
+        "npz_key": "result/pricing/energy/ESS27",
+        "shape": [
+          97
+        ]
+      },
+      "ESS9": {
+        "npz_key": "result/pricing/energy/ESS9",
+        "shape": [
+          97
+        ]
+      }
+    },
+    "generation": {
+      "EXTERNAL33": {
+        "npz_key": "result/pricing/generation/EXTERNAL33",
+        "shape": [
+          96
+        ]
+      },
+      "PV21": {
+        "npz_key": "result/pricing/generation/PV21",
+        "shape": [
+          96
+        ]
+      },
+      "PV23": {
+        "npz_key": "result/pricing/generation/PV23",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS14": {
+        "npz_key": "result/pricing/generation/Q_ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS17": {
+        "npz_key": "result/pricing/generation/Q_ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS27": {
+        "npz_key": "result/pricing/generation/Q_ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS9": {
+        "npz_key": "result/pricing/generation/Q_ESS9",
+        "shape": [
+          96
+        ]
+      },
+      "WIND30": {
+        "npz_key": "result/pricing/generation/WIND30",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "generator_q": {
+      "EXTERNAL33": {
+        "npz_key": "result/pricing/generator_q/EXTERNAL33",
+        "shape": [
+          96
+        ]
+      },
+      "PV21": {
+        "npz_key": "result/pricing/generator_q/PV21",
+        "shape": [
+          96
+        ]
+      },
+      "PV23": {
+        "npz_key": "result/pricing/generator_q/PV23",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS14": {
+        "npz_key": "result/pricing/generator_q/Q_ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS17": {
+        "npz_key": "result/pricing/generator_q/Q_ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS27": {
+        "npz_key": "result/pricing/generator_q/Q_ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS9": {
+        "npz_key": "result/pricing/generator_q/Q_ESS9",
+        "shape": [
+          96
+        ]
+      },
+      "WIND30": {
+        "npz_key": "result/pricing/generator_q/WIND30",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "lmp_cny_mwh": {
+      "npz_key": "result/pricing/lmp_cny_mwh",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "optimal": true,
+    "pcc_mw": {
+      "npz_key": "result/pricing/pcc_mw",
+      "shape": [
+        96
+      ]
+    },
+    "qcc_mvar": {
+      "npz_key": "result/pricing/qcc_mvar",
+      "shape": [
+        96
+      ]
+    },
+    "runtime_seconds": 27.51599999999962,
+    "served_mw": {
+      "npz_key": "result/pricing/served_mw",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "shed_mw": {
+      "npz_key": "result/pricing/shed_mw",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "shed_mwh": 0.0,
+    "shed_q_mvar": {
+      "npz_key": "result/pricing/shed_q_mvar",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "solution_count": 1,
+    "solver_backend": "gurobi-lp-cone-cuts",
+    "solver_status": 2,
+    "solver_status_name": "OPTIMAL",
+    "voltage_sq": {
+      "npz_key": "result/pricing/voltage_sq",
+      "shape": [
+        96,
+        33
+      ]
+    }
+  },
+  "pricing_audit": {
+    "ac": {
+      "converged_periods": 96,
+      "passed": true,
+      "pcc_difference_max_mw": 2.499116469323326e-10,
+      "voltage_difference_max_pu": 1.2419731909574239e-11,
+      "voltage_max_pu": 1.0339849259500038,
+      "voltage_min_pu": 0.9300000000009159
+    },
+    "capacitive_q_violation_mvar": 0.0,
+    "inverter_circle_violation_max_mva2": 7.275025026842741e-11,
+    "passed": true,
+    "physical": {
+      "bound_violation_max": 0.0,
+      "complementarity_product_max_mw2": 0.0,
+      "cone_tightness_max_mw2": 4.662490393769758e-10,
+      "p_balance_max_mw": 7.494005416219807e-15,
+      "passed": true,
+      "q_balance_max_mvar": 7.416484960887093e-15,
+      "simultaneous_max_mw": 0.0,
+      "soc_energy_recursion_max_mwh": 1.0200174038743626e-15,
+      "voltage_drop_max_pu2": 1.8738488493215627e-15
+    },
+    "shed_bound_violation_mw": 0.0
+  },
+  "pricing_backend": "cutting",
+  "probe_scope": {
+    "all_96_derivatives_tested": false,
+    "buses_zero_based": [
+      0,
+      9,
+      14,
+      17,
+      27,
+      29,
+      32
+    ],
+    "periods": [
+      0,
+      53
+    ]
+  },
+  "qualified_for_settlement": true,
+  "settlement": {
+    "consumer_payment_cny": 6631.972012239679,
+    "currency": "CNY",
+    "dispatch_basis": "Exact complementary dispatched awards",
+    "external_payment_cny": 3162.6588800795976,
+    "generator_payment_cny": 2003.3169436398532,
+    "generators": {
+      "EXTERNAL33": {
+        "real_cost_cny": 0.0,
+        "revenue_cny": 0.0
+      },
+      "PV21": {
+        "real_cost_cny": 0.0,
+        "revenue_cny": 153.20774438796033
+      },
+      "PV23": {
+        "real_cost_cny": 0.0,
+        "revenue_cny": 171.0283743013738
+      },
+      "Q_ESS14": {
+        "real_cost_cny": 0.0,
+        "revenue_cny": 0.0
+      },
+      "Q_ESS17": {
+        "real_cost_cny": 0.0,
+        "revenue_cny": 0.0
+      },
+      "Q_ESS27": {
+        "real_cost_cny": 0.0,
+        "revenue_cny": 0.0
+      },
+      "Q_ESS9": {
+        "real_cost_cny": 0.0,
+        "revenue_cny": 0.0
+      },
+      "WIND30": {
+        "real_cost_cny": 0.0,
+        "revenue_cny": 1679.0808249505192
+      }
+    },
+    "inventory_term_cny": 0.0,
+    "operator_residual_cny": 183.95449906654585,
+    "price_basis": "Direction-conditional active-demand marginal price with Q fixed",
+    "reactive_and_capital_costs_included": false,
+    "real_system_cost_cny": 4041.351835732773,
+    "storage_net_payment_cny": 1282.0416894536825,
+    "units": {
+      "ESS14": {
+        "bus_zero_based": 14,
+        "charge_mwh": 1.9771266540642725,
+        "degradation_cny": 292.04533232514177,
+        "discharge_mwh": 1.6734400000000003,
+        "economic_payoff_cny": 125.09330152143355,
+        "initial_energy_mwh": 0.8,
+        "net_cash_cny": 417.1386338465753,
+        "purchase_cny": 65.07490008362751,
+        "revenue_cny": 482.2135339302028,
+        "terminal_energy_mwh": 0.8
+      },
+      "ESS17": {
+        "bus_zero_based": 17,
+        "charge_mwh": 1.9771266540642731,
+        "degradation_cny": 292.0453323251418,
+        "discharge_mwh": 1.6734400000000003,
+        "economic_payoff_cny": 119.39977118631458,
+        "initial_energy_mwh": 0.8,
+        "net_cash_cny": 411.4451035114564,
+        "purchase_cny": 65.49637143190554,
+        "revenue_cny": 476.941474943362,
+        "terminal_energy_mwh": 0.8
+      },
+      "ESS27": {
+        "bus_zero_based": 27,
+        "charge_mwh": 1.9944370870538055,
+        "degradation_cny": 294.60229100289166,
+        "discharge_mwh": 1.6880915504823402,
+        "economic_payoff_cny": 158.85566109275908,
+        "initial_energy_mwh": 0.8,
+        "net_cash_cny": 453.45795209565074,
+        "purchase_cny": 64.97230604936053,
+        "revenue_cny": 518.4302581450113,
+        "terminal_energy_mwh": 0.8
+      },
+      "ESS9": {
+        "bus_zero_based": 9,
+        "charge_mwh": 0.0,
+        "degradation_cny": 0.0,
+        "discharge_mwh": 0.0,
+        "economic_payoff_cny": 0.0,
+        "initial_energy_mwh": 0.8,
+        "net_cash_cny": 0.0,
+        "purchase_cny": 0.0,
+        "revenue_cny": 0.0,
+        "terminal_energy_mwh": 0.8
+      }
+    }
+  },
+  "status": "SETTLED",
+  "supply_witness": {
+    "audit": {
+      "ac": {
+        "converged_periods": 96,
+        "passed": true,
+        "pcc_difference_max_mw": 2.1949526640696604e-09,
+        "voltage_difference_max_pu": 2.8578937216749978e-08,
+        "voltage_max_pu": 1.004158293568062,
+        "voltage_min_pu": 0.9299999999545367
+      },
+      "capacitive_q_violation_mvar": 0.0,
+      "inverter_circle_violation_max_mva2": 4.936892672446902e-09,
+      "passed": true,
+      "physical": {
+        "bound_violation_max": 0.0,
+        "complementarity_product_max_mw2": 0.0,
+        "cone_tightness_max_mw2": 1.272809380115092e-07,
+        "p_balance_max_mw": 9.919582615836254e-08,
+        "passed": true,
+        "q_balance_max_mvar": 5.1944905016254594e-08,
+        "simultaneous_max_mw": 0.0,
+        "soc_energy_recursion_max_mwh": 0.0,
+        "voltage_drop_max_pu2": 5.7391356056130394e-08
+      },
+      "shed_bound_violation_mw": 0.0
+    },
+    "dispatch": {
+      "branch_p": {
+        "npz_key": "result/supply_witness/dispatch/branch_p",
+        "shape": [
+          96,
+          32
+        ]
+      },
+      "branch_q": {
+        "npz_key": "result/supply_witness/dispatch/branch_q",
+        "shape": [
+          96,
+          32
+        ]
+      },
+      "charge": {
+        "ESS14": {
+          "npz_key": "result/supply_witness/dispatch/charge/ESS14",
+          "shape": [
+            96
+          ]
+        },
+        "ESS17": {
+          "npz_key": "result/supply_witness/dispatch/charge/ESS17",
+          "shape": [
+            96
+          ]
+        },
+        "ESS27": {
+          "npz_key": "result/supply_witness/dispatch/charge/ESS27",
+          "shape": [
+            96
+          ]
+        },
+        "ESS9": {
+          "npz_key": "result/supply_witness/dispatch/charge/ESS9",
+          "shape": [
+            96
+          ]
+        }
+      },
+      "clearing_objective": 4497.032237245567,
+      "current_sq": {
+        "npz_key": "result/supply_witness/dispatch/current_sq",
+        "shape": [
+          96,
+          32
+        ]
+      },
+      "declared_binary_variables": 0,
+      "declared_integer_variables": 0,
+      "discharge": {
+        "ESS14": {
+          "npz_key": "result/supply_witness/dispatch/discharge/ESS14",
+          "shape": [
+            96
+          ]
+        },
+        "ESS17": {
+          "npz_key": "result/supply_witness/dispatch/discharge/ESS17",
+          "shape": [
+            96
+          ]
+        },
+        "ESS27": {
+          "npz_key": "result/supply_witness/dispatch/discharge/ESS27",
+          "shape": [
+            96
+          ]
+        },
+        "ESS9": {
+          "npz_key": "result/supply_witness/dispatch/discharge/ESS9",
+          "shape": [
+            96
+          ]
+        }
+      },
+      "energy": {
+        "ESS14": {
+          "npz_key": "result/supply_witness/dispatch/energy/ESS14",
+          "shape": [
+            97
+          ]
+        },
+        "ESS17": {
+          "npz_key": "result/supply_witness/dispatch/energy/ESS17",
+          "shape": [
+            97
+          ]
+        },
+        "ESS27": {
+          "npz_key": "result/supply_witness/dispatch/energy/ESS27",
+          "shape": [
+            97
+          ]
+        },
+        "ESS9": {
+          "npz_key": "result/supply_witness/dispatch/energy/ESS9",
+          "shape": [
+            97
+          ]
+        }
+      },
+      "generation": {
+        "EXTERNAL33": {
+          "npz_key": "result/supply_witness/dispatch/generation/EXTERNAL33",
+          "shape": [
+            96
+          ]
+        },
+        "PV21": {
+          "npz_key": "result/supply_witness/dispatch/generation/PV21",
+          "shape": [
+            96
+          ]
+        },
+        "PV23": {
+          "npz_key": "result/supply_witness/dispatch/generation/PV23",
+          "shape": [
+            96
+          ]
+        },
+        "Q_ESS14": {
+          "npz_key": "result/supply_witness/dispatch/generation/Q_ESS14",
+          "shape": [
+            96
+          ]
+        },
+        "Q_ESS17": {
+          "npz_key": "result/supply_witness/dispatch/generation/Q_ESS17",
+          "shape": [
+            96
+          ]
+        },
+        "Q_ESS27": {
+          "npz_key": "result/supply_witness/dispatch/generation/Q_ESS27",
+          "shape": [
+            96
+          ]
+        },
+        "Q_ESS9": {
+          "npz_key": "result/supply_witness/dispatch/generation/Q_ESS9",
+          "shape": [
+            96
+          ]
+        },
+        "WIND30": {
+          "npz_key": "result/supply_witness/dispatch/generation/WIND30",
+          "shape": [
+            96
+          ]
+        }
+      },
+      "generator_q": {
+        "EXTERNAL33": {
+          "npz_key": "result/supply_witness/dispatch/generator_q/EXTERNAL33",
+          "shape": [
+            96
+          ]
+        },
+        "PV21": {
+          "npz_key": "result/supply_witness/dispatch/generator_q/PV21",
+          "shape": [
+            96
+          ]
+        },
+        "PV23": {
+          "npz_key": "result/supply_witness/dispatch/generator_q/PV23",
+          "shape": [
+            96
+          ]
+        },
+        "Q_ESS14": {
+          "npz_key": "result/supply_witness/dispatch/generator_q/Q_ESS14",
+          "shape": [
+            96
+          ]
+        },
+        "Q_ESS17": {
+          "npz_key": "result/supply_witness/dispatch/generator_q/Q_ESS17",
+          "shape": [
+            96
+          ]
+        },
+        "Q_ESS27": {
+          "npz_key": "result/supply_witness/dispatch/generator_q/Q_ESS27",
+          "shape": [
+            96
+          ]
+        },
+        "Q_ESS9": {
+          "npz_key": "result/supply_witness/dispatch/generator_q/Q_ESS9",
+          "shape": [
+            96
+          ]
+        },
+        "WIND30": {
+          "npz_key": "result/supply_witness/dispatch/generator_q/WIND30",
+          "shape": [
+            96
+          ]
+        }
+      },
+      "objective_bound": 4497.032237245567,
+      "optimal": true,
+      "optimality_gap": 0.0,
+      "pcc_mw": {
+        "npz_key": "result/supply_witness/dispatch/pcc_mw",
+        "shape": [
+          96
+        ]
+      },
+      "qcc_mvar": {
+        "npz_key": "result/supply_witness/dispatch/qcc_mvar",
+        "shape": [
+          96
+        ]
+      },
+      "runtime_seconds": 2.015000000001237,
+      "served_mw": {
+        "npz_key": "result/supply_witness/dispatch/served_mw",
+        "shape": [
+          96,
+          33
+        ]
+      },
+      "shed_mw": {
+        "npz_key": "result/supply_witness/dispatch/shed_mw",
+        "shape": [
+          96,
+          33
+        ]
+      },
+      "shed_mwh": 0.0,
+      "shed_q_mvar": {
+        "npz_key": "result/supply_witness/dispatch/shed_q_mvar",
+        "shape": [
+          96,
+          33
+        ]
+      },
+      "solution_count": 2,
+      "solver_status": 2,
+      "solver_status_name": "OPTIMAL",
+      "voltage_sq": {
+        "npz_key": "result/supply_witness/dispatch/voltage_sq",
+        "shape": [
+          96,
+          33
+        ]
+      }
+    },
+    "qualified": true
+  },
+  "training_started": false
+}

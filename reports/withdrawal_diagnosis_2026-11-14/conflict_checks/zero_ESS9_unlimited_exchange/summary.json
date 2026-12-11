@@ -1,0 +1,7 @@
+{
+  "case": "zero_ESS9",
+  "mode": "unlimited_exchange",
+  "mutual_exclusion_relaxed": true,
+  "original_status": "SUBOPTIMAL",
+  "status": "NUMERIC"
+}

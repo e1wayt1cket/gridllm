@@ -1,0 +1,21 @@
+{
+  "final_solver_log_zero_binary": true,
+  "real_day_prices_qualified": false,
+  "real_ieee33_day": "INFEASIBLE_EXACT_AND_RELAXED_NO_SETTLEMENT",
+  "synthetic_96_period_cases": [
+    {
+      "cash_residual_cny": 4.547473508864641e-13,
+      "participant_count": 4,
+      "periods": 96,
+      "scenario": "baseline"
+    },
+    {
+      "cash_residual_cny": 4.547473508864641e-13,
+      "participant_count": 4,
+      "periods": 96,
+      "scenario": "ESS0_high_discharge"
+    }
+  ],
+  "verdict": "PASS_ARCHIVE_AND_ACCOUNTING_RECONCILIATION",
+  "verifier_sha256": "938dad3ee8761044341c682e680b69c8c24c211b934d374bb58aaa6a0de563db"
+}

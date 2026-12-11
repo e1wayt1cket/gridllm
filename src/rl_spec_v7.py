@@ -50,6 +50,14 @@ register_action_spec(ACTION_STORAGE_QUOTE_V5)
 #: The shared block keeps V6's opponent features and timing/forecast features;
 #: with the two price features moved, it no longer needs a fleet-average price
 #: at all.
+#:
+#: Three of the twelve leave no information in this market and are kept only
+#: because the spec is shared with the load-and-renewable environments:
+#: `load_feat`, `re_feat` and `slr_norm` read the fleet's load and renewable
+#: forecasts, and the v7 fleet is four batteries with neither, so all three
+#: are identically zero on every block. They are not free variables to be
+#: filled with a proxy; a feature whose value is a constant the market does
+#: not have would teach the actor that the constant predicts something.
 OBS_V7 = ObservationSpec(
     name="v7_12d",
     version=7,

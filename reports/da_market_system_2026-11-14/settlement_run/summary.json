@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "case": "reference",
+      "clearing_objective_cny": 10878.942790301056,
+      "date": "2022-12-22",
+      "external_q_peak_mvar": 0.7814728982252308,
+      "failure": null,
+      "mechanism_version": "independent_da_v2",
+      "payoffs_cny": {
+        "ESS14": 133.674364462021,
+        "ESS17": 126.65647449454832,
+        "ESS27": 199.9827558181708,
+        "ESS9": 148.78520135002412
+      },
+      "pcc_peak_mw": 3.3057275044003953,
+      "price_qualification": "SMOOTH_PASS",
+      "qualified_for_settlement": true,
+      "status": "SETTLED",
+      "voltage_max_pu": 1.05,
+      "voltage_min_pu": 0.93
+    }
+  ],
+  "complete": true,
+  "formal_jiangsu_compliance": false,
+  "mechanism_version": "independent_da_v2",
+  "training_started": false
+}

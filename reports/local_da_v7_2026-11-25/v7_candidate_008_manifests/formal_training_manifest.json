@@ -1,0 +1,22 @@
+{
+  "status": "finalized",
+  "training_readiness_status": "GO_FORMAL_TRAINING",
+  "scope": "formal training on the v3 local day-ahead library; Test and holiday are LEGACY_SEEN_TEST; the 40 H2 price dates were used for price-date adaptation only",
+  "accepted_candidate": "V7_candidate_008",
+  "data_manifest": "formal_training_data_manifest.json",
+  "code_manifest": "formal_training_code_manifest.json",
+  "config_file": "formal_training_config.yaml",
+  "config_sha256": "c7fe0c8aaa5acb2b8407f7448ecf6511bcc4bbfe2b366a7201b9450e7afe30c3",
+  "data_manifest_sha256": "451ed499a6ac77bb3a309538afb6a00f372b9f09d73f325a74ed050e7d61a7f9",
+  "code_manifest_sha256": "a822d99f4f42b96c2938be12751358bc5ef708ea4d8a52ee6b9847228c02e4fd",
+  "checks": {
+    "library_counts": true,
+    "all_disjoint": true,
+    "legacy_label_declared": true,
+    "h2_declared": true,
+    "all_pass": true
+  },
+  "pretraining_validation_results": "reports\\v2_cy_jn_2025\\formal_training_v7\\pretraining_validation_results.json",
+  "training_readiness": "reports\\v2_cy_jn_2025\\formal_training_v7\\training_readiness.md",
+  "finalized_on": "2026-11-24"
+}

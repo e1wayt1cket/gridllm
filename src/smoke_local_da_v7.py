@@ -80,7 +80,7 @@ def _timed_block(pair, *, seconds: float) -> dict:
         exact = time.perf_counter() - start
     finally:
         exact_model.close()
-    directions, _ = choose_directions(dispatch)
+    directions, _ = choose_directions(dispatch, idle_direction=0)
 
     priced_model = ClearingModel(day, directions=directions, exact=False,
                                  seconds=seconds)

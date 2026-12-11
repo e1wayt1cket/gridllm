@@ -1,0 +1,554 @@
+{
+  "acceptance_4": {
+    "criterion": "sign_agreement >= 0.95 and median_rel_gap <= 0.10",
+    "per_day": {
+      "2021-06-04": {
+        "block_failures": [],
+        "cells": 384,
+        "median_rel_gap": 1.196090211390942e-06,
+        "sign_agreement": 1.0
+      },
+      "2021-06-13": {
+        "block_failures": [],
+        "cells": 384,
+        "median_rel_gap": 2.7421920232583833e-06,
+        "sign_agreement": 1.0
+      },
+      "2021-06-17": {
+        "block_failures": [],
+        "cells": 384,
+        "median_rel_gap": 6.193246065034188e-06,
+        "sign_agreement": 1.0
+      }
+    },
+    "verdict": "PASS"
+  },
+  "acceptance_5": {
+    "per_day": {
+      "2021-06-04": {
+        "block_failures": [],
+        "by_bus": {
+          "14": {
+            "blocks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "median": 1.1322941991970787e-06,
+            "p95": 0.10106903882639241,
+            "periods": 96
+          },
+          "17": {
+            "blocks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "median": 1.1419643611795477e-06,
+            "p95": 0.11175547657120019,
+            "periods": 96
+          },
+          "27": {
+            "blocks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "median": 1.196090211390942e-06,
+            "p95": 0.04460604937449297,
+            "periods": 96
+          },
+          "9": {
+            "blocks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "median": 1.1307278167777538e-06,
+            "p95": 0.07560210949312313,
+            "periods": 96
+          }
+        }
+      },
+      "2021-06-13": {
+        "block_failures": [],
+        "by_bus": {
+          "14": {
+            "blocks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "median": 2.740709947296851e-06,
+            "p95": 0.284955749227046,
+            "periods": 96
+          },
+          "17": {
+            "blocks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "median": 2.7421920232583833e-06,
+            "p95": 0.29819786433302453,
+            "periods": 96
+          },
+          "27": {
+            "blocks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "median": 2.771543269936835e-06,
+            "p95": 0.24189381717085773,
+            "periods": 96
+          },
+          "9": {
+            "blocks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "median": 2.7388537810450606e-06,
+            "p95": 0.25883337386293837,
+            "periods": 96
+          }
+        }
+      },
+      "2021-06-17": {
+        "block_failures": [],
+        "by_bus": {
+          "14": {
+            "blocks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "median": 6.763828216974667e-06,
+            "p95": 0.5793011865757013,
+            "periods": 96
+          },
+          "17": {
+            "blocks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "median": 6.754262731503347e-06,
+            "p95": 0.5813130446414356,
+            "periods": 96
+          },
+          "27": {
+            "blocks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "median": 5.692439537918599e-06,
+            "p95": 0.5625333027861307,
+            "periods": 96
+          },
+          "9": {
+            "blocks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "median": 6.784702112354841e-06,
+            "p95": 0.5742061213524134,
+            "periods": 96
+          }
+        }
+      }
+    }
+  },
+  "acceptance_6": {
+    "configured_weight": 0.0,
+    "criterion": "selected_weight == DAV7ExperimentConfig().anchor_weight and gradient_share <= 0.50",
+    "gradient_share": 0.0,
+    "rows": [
+      {
+        "corner_fraction": 0.5,
+        "econ_grad_norm": 0.02164488285779953,
+        "grad_ratio": 0.0,
+        "lambda": 0.0,
+        "mean_deviation_after_probe": 1.5147092044353485,
+        "pen_grad_norm": 0.0
+      },
+      {
+        "corner_fraction": 0.8125,
+        "econ_grad_norm": 0.02164488285779953,
+        "grad_ratio": 0.10850624360613151,
+        "lambda": 0.01,
+        "mean_deviation_after_probe": 0.5476988852024078,
+        "pen_grad_norm": 0.0023486049321945757
+      },
+      {
+        "corner_fraction": 0.8125,
+        "econ_grad_norm": 0.02164488285779953,
+        "grad_ratio": 0.5425311978615737,
+        "lambda": 0.05,
+        "mean_deviation_after_probe": 0.3240330442786217,
+        "pen_grad_norm": 0.011743024224415421
+      },
+      {
+        "corner_fraction": 0.9375,
+        "econ_grad_norm": 0.02164488285779953,
+        "grad_ratio": 1.0850623957231473,
+        "lambda": 0.1,
+        "mean_deviation_after_probe": 0.2499922811985016,
+        "pen_grad_norm": 0.023486048448830843
+      },
+      {
+        "corner_fraction": 0.9375,
+        "econ_grad_norm": 0.02164488285779953,
+        "grad_ratio": 2.7126560215784026,
+        "lambda": 0.25,
+        "mean_deviation_after_probe": 0.24999094009399414,
+        "pen_grad_norm": 0.05871512182056904
+      },
+      {
+        "corner_fraction": 1.0,
+        "econ_grad_norm": 0.02164488285779953,
+        "grad_ratio": 5.425312043156805,
+        "lambda": 0.5,
+        "mean_deviation_after_probe": 0.0,
+        "pen_grad_norm": 0.11743024364113808
+      },
+      {
+        "corner_fraction": 1.0,
+        "econ_grad_norm": 0.02164488285779953,
+        "grad_ratio": 10.85062408631361,
+        "lambda": 1.0,
+        "mean_deviation_after_probe": 0.0,
+        "pen_grad_norm": 0.23486048728227615
+      }
+    ],
+    "selected_weight": 0.0,
+    "selection_reason": "every weight in the grid narrowed the policy past the tolerances, so no penalty is the supported choice",
+    "verdict": "PASS"
+  },
+  "acceptance_7": {
+    "episodes": [
+      {
+        "blocks_cleared": true,
+        "date": "2021-06-04",
+        "declared_point_deviation_zero": true,
+        "inventory_terms_one": true,
+        "no_none_clear": true,
+        "rewards_finite": true,
+        "soc_in_band": true
+      },
+      {
+        "blocks_cleared": true,
+        "date": "2021-06-13",
+        "declared_point_deviation_zero": true,
+        "inventory_terms_one": true,
+        "no_none_clear": true,
+        "rewards_finite": true,
+        "soc_in_band": true
+      },
+      {
+        "blocks_cleared": true,
+        "date": "2021-06-17",
+        "declared_point_deviation_zero": true,
+        "inventory_terms_one": true,
+        "no_none_clear": true,
+        "rewards_finite": true,
+        "soc_in_band": true
+      }
+    ],
+    "verdict": "PASS"
+  },
+  "acceptance_8": {
+    "counts": {
+      "holiday": 10,
+      "test": 18,
+      "train": 90,
+      "train_selected": 90,
+      "validation": 18
+    },
+    "dropped": {}
+  },
+  "construction": {
+    "degradation_cny_mwh": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "generators": [
+      "PV21",
+      "PV23",
+      "WIND30",
+      "SC17",
+      "SC31",
+      "SC32"
+    ],
+    "periods": 96,
+    "terminal_soc_equal": false
+  },
+  "day_failure": {
+    "2021-06-04": null,
+    "2021-06-13": null,
+    "2021-06-17": null
+  },
+  "days": [
+    "2021-06-04",
+    "2021-06-13",
+    "2021-06-17"
+  ],
+  "floor_cny_mwh": 1.0
+}

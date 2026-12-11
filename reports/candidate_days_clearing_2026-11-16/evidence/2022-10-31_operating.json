@@ -1,0 +1,25 @@
+{
+  "dispatch": {
+    "declared_binary_variables": 0,
+    "declared_integer_variables": 0,
+    "optimal": false,
+    "runtime_seconds": 1.7339999999967404,
+    "solution_count": 0,
+    "solver_status": 3,
+    "solver_status_name": "INFEASIBLE"
+  },
+  "failure": "Exact operating dispatch was not proven optimal",
+  "price_qualification": "NOT_TESTED",
+  "qualified_for_settlement": false,
+  "reactive_ratings_mva": {
+    "PV21": 0.33,
+    "PV23": 0.33,
+    "Q_ESS14": 0.44000000000000006,
+    "Q_ESS17": 0.44000000000000006,
+    "Q_ESS27": 0.44000000000000006,
+    "Q_ESS9": 0.44000000000000006,
+    "WIND30": 1.1
+  },
+  "reactive_support_basis": "Historical 1.10 multiplier research assumption; not device evidence",
+  "thermal_limits_qualified": false
+}

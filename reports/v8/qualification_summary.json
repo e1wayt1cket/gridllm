@@ -1,0 +1,165 @@
+{
+  "certificate": {
+    "artifact": "C:\\Projects\\00_WorkSpace\\01_Projects\\MakerB\\reports\\v8\\qualification_certified",
+    "required_days": 136,
+    "measured_days": 136,
+    "missing_days": 0,
+    "incomplete_days": 0,
+    "unexpected_days": [],
+    "complete": true
+  },
+  "overall": {
+    "days": 136,
+    "qualified": 116,
+    "unqualified": 20,
+    "rate": 0.8529
+  },
+  "by_split": {
+    "train": {
+      "days": 90,
+      "qualified": 80,
+      "unqualified": 10,
+      "rate": 0.8889
+    },
+    "validation": {
+      "days": 18,
+      "qualified": 13,
+      "unqualified": 5,
+      "rate": 0.7222
+    },
+    "test": {
+      "days": 18,
+      "qualified": 14,
+      "unqualified": 4,
+      "rate": 0.7778
+    },
+    "holiday": {
+      "days": 10,
+      "qualified": 9,
+      "unqualified": 1,
+      "rate": 0.9
+    }
+  },
+  "by_month": {
+    "2021-06": {
+      "measured": 7,
+      "qualified": 7
+    },
+    "2021-07": {
+      "measured": 8,
+      "qualified": 7
+    },
+    "2021-08": {
+      "measured": 7,
+      "qualified": 6
+    },
+    "2021-09": {
+      "measured": 8,
+      "qualified": 7
+    },
+    "2021-10": {
+      "measured": 16,
+      "qualified": 16
+    },
+    "2021-11": {
+      "measured": 8,
+      "qualified": 6
+    },
+    "2021-12": {
+      "measured": 16,
+      "qualified": 11
+    },
+    "2022-06": {
+      "measured": 7,
+      "qualified": 6
+    },
+    "2022-07": {
+      "measured": 7,
+      "qualified": 6
+    },
+    "2022-08": {
+      "measured": 7,
+      "qualified": 6
+    },
+    "2022-09": {
+      "measured": 8,
+      "qualified": 8
+    },
+    "2022-10": {
+      "measured": 15,
+      "qualified": 13
+    },
+    "2022-11": {
+      "measured": 7,
+      "qualified": 6
+    },
+    "2022-12": {
+      "measured": 15,
+      "qualified": 11
+    }
+  },
+  "by_season": {
+    "DJF": {
+      "measured": 31,
+      "unqualified": 9
+    },
+    "MAM": {
+      "measured": 0,
+      "unqualified": 0
+    },
+    "JJA": {
+      "measured": 43,
+      "unqualified": 5
+    },
+    "SON": {
+      "measured": 62,
+      "unqualified": 6
+    },
+    "unqualified_counts": {
+      "JJA": 5,
+      "SON": 6,
+      "DJF": 9
+    }
+  },
+  "failure_reasons": {
+    "NONSMOOTH_OR_FAILED": 16,
+    "PHYSICAL_AUDIT_FAILED": 6
+  },
+  "unqualified_days": [
+    "2021-07-21",
+    "2021-08-07",
+    "2021-09-18",
+    "2021-11-16",
+    "2021-11-29",
+    "2021-12-04",
+    "2021-12-05",
+    "2021-12-08",
+    "2021-12-21",
+    "2021-12-25",
+    "2022-06-03",
+    "2022-07-31",
+    "2022-08-01",
+    "2022-10-02",
+    "2022-10-07",
+    "2022-11-04",
+    "2022-12-02",
+    "2022-12-10",
+    "2022-12-30",
+    "2022-12-31"
+  ],
+  "price_pass_but_not_settled": [
+    "2021-12-05",
+    "2021-12-08",
+    "2021-12-25",
+    "2022-10-02"
+  ],
+  "fixed_calendar_budget": {
+    "blocks_per_day": 24,
+    "qualified_train_days": 80,
+    "train_days_unmeasured": 0,
+    "effective_block_steps_per_round": 1920,
+    "effective_floor": 21600,
+    "rounds_needed": 12,
+    "nominal_block_steps_per_round": 2160
+  }
+}

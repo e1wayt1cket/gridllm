@@ -1,0 +1,361 @@
+{
+  "ac_replay": {
+    "converged_periods": 96,
+    "passed": true,
+    "pcc_difference_max_mw": 6.661338147750939e-16,
+    "voltage_difference_max_pu": 0.0,
+    "voltage_max_pu": 1.0,
+    "voltage_min_pu": 1.0
+  },
+  "conditional_objective_difference_cny": 0.0,
+  "conditional_schedule_difference_mw": 0.4,
+  "dispatch": {
+    "branch_p": {
+      "npz_key": "result/dispatch/branch_p",
+      "shape": [
+        96,
+        0
+      ]
+    },
+    "branch_q": {
+      "npz_key": "result/dispatch/branch_q",
+      "shape": [
+        96,
+        0
+      ]
+    },
+    "charge": {
+      "ESS0": {
+        "npz_key": "result/dispatch/charge/ESS0",
+        "shape": [
+          96
+        ]
+      },
+      "ESS1": {
+        "npz_key": "result/dispatch/charge/ESS1",
+        "shape": [
+          96
+        ]
+      },
+      "ESS2": {
+        "npz_key": "result/dispatch/charge/ESS2",
+        "shape": [
+          96
+        ]
+      },
+      "ESS3": {
+        "npz_key": "result/dispatch/charge/ESS3",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "clearing_objective": 5777.071304347826,
+    "current_sq": {
+      "npz_key": "result/dispatch/current_sq",
+      "shape": [
+        96,
+        0
+      ]
+    },
+    "declared_binary_variables": 0,
+    "declared_integer_variables": 0,
+    "discharge": {
+      "ESS0": {
+        "npz_key": "result/dispatch/discharge/ESS0",
+        "shape": [
+          96
+        ]
+      },
+      "ESS1": {
+        "npz_key": "result/dispatch/discharge/ESS1",
+        "shape": [
+          96
+        ]
+      },
+      "ESS2": {
+        "npz_key": "result/dispatch/discharge/ESS2",
+        "shape": [
+          96
+        ]
+      },
+      "ESS3": {
+        "npz_key": "result/dispatch/discharge/ESS3",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "energy": {
+      "ESS0": {
+        "npz_key": "result/dispatch/energy/ESS0",
+        "shape": [
+          97
+        ]
+      },
+      "ESS1": {
+        "npz_key": "result/dispatch/energy/ESS1",
+        "shape": [
+          97
+        ]
+      },
+      "ESS2": {
+        "npz_key": "result/dispatch/energy/ESS2",
+        "shape": [
+          97
+        ]
+      },
+      "ESS3": {
+        "npz_key": "result/dispatch/energy/ESS3",
+        "shape": [
+          97
+        ]
+      }
+    },
+    "generation": {
+      "PV": {
+        "npz_key": "result/dispatch/generation/PV",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "generator_q": {
+      "PV": {
+        "npz_key": "result/dispatch/generator_q/PV",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "objective_bound": 5777.071304347826,
+    "optimal": true,
+    "optimality_gap": 0.0,
+    "pcc_mw": {
+      "npz_key": "result/dispatch/pcc_mw",
+      "shape": [
+        96
+      ]
+    },
+    "qcc_mvar": {
+      "npz_key": "result/dispatch/qcc_mvar",
+      "shape": [
+        96
+      ]
+    },
+    "runtime_seconds": 0.0779999999977008,
+    "solution_count": 1,
+    "solver_status": 2,
+    "voltage_sq": {
+      "npz_key": "result/dispatch/voltage_sq",
+      "shape": [
+        96,
+        1
+      ]
+    }
+  },
+  "exact_physical_audit": {
+    "bound_violation_max": 0.0,
+    "complementarity_product_max_mw2": 0.0,
+    "cone_tightness_max_mw2": 0.0,
+    "p_balance_max_mw": 4.996003610813204e-16,
+    "passed": true,
+    "q_balance_max_mvar": 0.0,
+    "simultaneous_max_mw": 0.0,
+    "soc_energy_recursion_max_mwh": 6.938893903907228e-17,
+    "voltage_drop_max_pu2": 0.0
+  },
+  "idle_direction_alternative": {
+    "clearing_objective": 5777.071304347833,
+    "optimal": true,
+    "solver_status": 2
+  },
+  "idle_direction_price_max_difference_cny_mwh": 0.0,
+  "idle_direction_stable": true,
+  "physical_audit": {
+    "bound_violation_max": 2.220446049250313e-16,
+    "complementarity_product_max_mw2": 0.0,
+    "cone_tightness_max_mw2": 0.0,
+    "p_balance_max_mw": 7.216449660063518e-16,
+    "passed": true,
+    "q_balance_max_mvar": 0.0,
+    "simultaneous_max_mw": 0.0,
+    "soc_energy_recursion_max_mwh": 2.914335439641036e-16,
+    "voltage_drop_max_pu2": 0.0
+  },
+  "price_probes": [
+    {
+      "bus": 0,
+      "dual_cny_mwh": 20.0,
+      "epsilon_mw": 0.0001,
+      "left_cny_mwh": 20.000000040454324,
+      "period": 4,
+      "right_cny_mwh": 19.999999967694748,
+      "smooth_pass": true,
+      "subgradient_bracket": true
+    },
+    {
+      "bus": 0,
+      "dual_cny_mwh": 20.0,
+      "epsilon_mw": 1e-05,
+      "left_cny_mwh": 20.000000586151145,
+      "period": 4,
+      "right_cny_mwh": 19.999999494757503,
+      "smooth_pass": true,
+      "subgradient_bracket": true
+    }
+  ],
+  "price_qualification": "SMOOTH_PASS",
+  "pricing": {
+    "branch_p": {
+      "npz_key": "result/pricing/branch_p",
+      "shape": [
+        96,
+        0
+      ]
+    },
+    "branch_q": {
+      "npz_key": "result/pricing/branch_q",
+      "shape": [
+        96,
+        0
+      ]
+    },
+    "charge": {
+      "ESS0": {
+        "npz_key": "result/pricing/charge/ESS0",
+        "shape": [
+          96
+        ]
+      },
+      "ESS1": {
+        "npz_key": "result/pricing/charge/ESS1",
+        "shape": [
+          96
+        ]
+      },
+      "ESS2": {
+        "npz_key": "result/pricing/charge/ESS2",
+        "shape": [
+          96
+        ]
+      },
+      "ESS3": {
+        "npz_key": "result/pricing/charge/ESS3",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "clearing_objective": 5777.071304347826,
+    "current_sq": {
+      "npz_key": "result/pricing/current_sq",
+      "shape": [
+        96,
+        0
+      ]
+    },
+    "declared_binary_variables": 0,
+    "declared_integer_variables": 0,
+    "discharge": {
+      "ESS0": {
+        "npz_key": "result/pricing/discharge/ESS0",
+        "shape": [
+          96
+        ]
+      },
+      "ESS1": {
+        "npz_key": "result/pricing/discharge/ESS1",
+        "shape": [
+          96
+        ]
+      },
+      "ESS2": {
+        "npz_key": "result/pricing/discharge/ESS2",
+        "shape": [
+          96
+        ]
+      },
+      "ESS3": {
+        "npz_key": "result/pricing/discharge/ESS3",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "energy": {
+      "ESS0": {
+        "npz_key": "result/pricing/energy/ESS0",
+        "shape": [
+          97
+        ]
+      },
+      "ESS1": {
+        "npz_key": "result/pricing/energy/ESS1",
+        "shape": [
+          97
+        ]
+      },
+      "ESS2": {
+        "npz_key": "result/pricing/energy/ESS2",
+        "shape": [
+          97
+        ]
+      },
+      "ESS3": {
+        "npz_key": "result/pricing/energy/ESS3",
+        "shape": [
+          97
+        ]
+      }
+    },
+    "generation": {
+      "PV": {
+        "npz_key": "result/pricing/generation/PV",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "generator_q": {
+      "PV": {
+        "npz_key": "result/pricing/generator_q/PV",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "lmp_cny_mwh": {
+      "npz_key": "result/pricing/lmp_cny_mwh",
+      "shape": [
+        96,
+        1
+      ]
+    },
+    "optimal": true,
+    "pcc_mw": {
+      "npz_key": "result/pricing/pcc_mw",
+      "shape": [
+        96
+      ]
+    },
+    "qcc_mvar": {
+      "npz_key": "result/pricing/qcc_mvar",
+      "shape": [
+        96
+      ]
+    },
+    "runtime_seconds": 0.0,
+    "solution_count": 1,
+    "solver_status": 2,
+    "voltage_sq": {
+      "npz_key": "result/pricing/voltage_sq",
+      "shape": [
+        96,
+        1
+      ]
+    }
+  },
+  "qualified_for_settlement": true,
+  "thermal_limits_qualified": false
+}

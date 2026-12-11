@@ -1,0 +1,71 @@
+{
+  "day": "2021-06-04|2025-06-02",
+  "seconds": 30.0,
+  "seed": 71,
+  "aborted_days": [],
+  "blocks": 24,
+  "reward_version": "settlement_v1",
+  "per_unit": {
+    "ESS9": {
+      "settlement_cash_profit_cny": 167.88308661407424,
+      "degradation_cny": 78.65249425291047,
+      "terminal_inventory_cny": -198.4,
+      "settlement_payoff_cny": -109.16940763883623,
+      "raw_lmp_counterfactual_cny": -109.17065678807141,
+      "training_return_cny": -109.16940500028431
+    },
+    "ESS14": {
+      "settlement_cash_profit_cny": 167.27607648404597,
+      "degradation_cny": 109.65784138580324,
+      "terminal_inventory_cny": -186.08365151176167,
+      "settlement_payoff_cny": -128.46541641351894,
+      "raw_lmp_counterfactual_cny": -122.29838644013434,
+      "training_return_cny": -128.46540957689285
+    },
+    "ESS17": {
+      "settlement_cash_profit_cny": 160.14404082547122,
+      "degradation_cny": 140.37764026268948,
+      "terminal_inventory_cny": -198.39999999512642,
+      "settlement_payoff_cny": -178.63359943234468,
+      "raw_lmp_counterfactual_cny": -178.6338878120439,
+      "training_return_cny": -178.6335937678814
+    },
+    "ESS27": {
+      "settlement_cash_profit_cny": 196.7240180605593,
+      "degradation_cny": 185.39368635035441,
+      "terminal_inventory_cny": -198.4,
+      "settlement_payoff_cny": -187.06966828979512,
+      "raw_lmp_counterfactual_cny": -182.9197731821593,
+      "training_return_cny": -187.0696635916829
+    }
+  },
+  "max_errors": {
+    "block_ledger_cny": 0.0,
+    "day_ledger_cny": 1.4210854715202004e-14,
+    "reward_cny": 3.242492681465592e-06
+  },
+  "inventory_blocks": {
+    "ESS9": [
+      23
+    ],
+    "ESS14": [
+      23
+    ],
+    "ESS17": [
+      23
+    ],
+    "ESS27": [
+      23
+    ]
+  },
+  "checks": {
+    "blocks_in_order": true,
+    "twenty_four_blocks": true,
+    "buffer_len_24": true,
+    "done_last_only": true,
+    "block_ledger_equals_rebuild": true,
+    "day_ledger_equals_block_sum": true,
+    "buffer_equals_block_ledger": true,
+    "inventory_once_at_last_block": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "conditional_objective_difference_cny": 4.28979292337317e-05,
+      "failure": "Objective or physical audit failed",
+      "price_qualification": "NOT_TESTED",
+      "prices_extracted": true,
+      "qualified_for_settlement": false,
+      "solver_status": "OPTIMAL"
+    }
+  ],
+  "price_qualification": "NOT_TESTED",
+  "qualified_for_settlement": false,
+  "selected_attempt": 1
+}

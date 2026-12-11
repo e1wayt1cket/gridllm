@@ -1,0 +1,41 @@
+{
+  "certification": {
+    "periods": 96,
+    "scope": "all periods at the gateway and storage buses",
+    "version": "per_period_v1"
+  },
+  "sample": [
+    {
+      "ac_replay_passed": true,
+      "certification": {
+        "all_smooth_or_bracketed": true,
+        "buses": [
+          0,
+          9,
+          14,
+          17,
+          27
+        ],
+        "magnitude": {
+          "bound_cny_mwh": 1340.0,
+          "max_abs_cny_mwh": 431.0497249250808,
+          "passed": true,
+          "violations": []
+        },
+        "periods": 96,
+        "probe_count": 480,
+        "version": "per_period_v1"
+      },
+      "date": "2021-06-17",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "exact_physical_audit_passed": true,
+      "failure": null,
+      "physical_audit_passed": true,
+      "price_qualification": "SUBGRADIENT_PASS",
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "qualified_for_settlement": true
+    }
+  ]
+}

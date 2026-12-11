@@ -1,0 +1,33 @@
+{
+  "acceptance_read": "clear_window accepts a solve as certified when dispatch['optimal'] is true or MIPGap <= GAP_TOLERANCE; a zero incumbent with a nonzero bound is not classified by zero_branch alone",
+  "cases": [
+    {
+      "case": "ObjVal_zero_ObjBound_zero",
+      "dispatch_optimal_read": true,
+      "is_mip": true,
+      "mip_gap": 0.0,
+      "obj_bound": 0.0,
+      "obj_val": 0.0,
+      "status": "OPTIMAL"
+    },
+    {
+      "case": "ObjVal_zero_ObjBound_nonzero",
+      "dispatch_optimal_read": true,
+      "is_mip": true,
+      "mip_gap": Infinity,
+      "note": "status may read OPTIMAL while the relative gap is infinite",
+      "obj_bound": -10.0,
+      "obj_val": 0.0,
+      "solution_count": 1,
+      "status": "OPTIMAL"
+    }
+  ],
+  "version": {
+    "gurobi": [
+      13,
+      0,
+      1
+    ],
+    "gurobipy": "13.0.1"
+  }
+}

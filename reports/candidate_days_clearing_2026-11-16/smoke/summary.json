@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "case": "exact",
+      "clearing_objective": 8664.159960227576,
+      "date": "2022-12-22",
+      "failure": "Direction-conditional prices unavailable or solve not optimal",
+      "optimal": true,
+      "pcc_peak_mw": 2.3393605080321858,
+      "physical_operating_qualified": false,
+      "price_qualification": "NOT_TESTED",
+      "qualified_for_settlement": false,
+      "runtime_seconds": 5.10899999999674,
+      "solution_count": 1,
+      "solver_status": 2,
+      "voltage_at_lower_bound": true,
+      "voltage_band_ok": true,
+      "voltage_max_pu": 1.0279609577066722,
+      "voltage_min_pu": 0.93
+    },
+    {
+      "case": "operating",
+      "clearing_objective": 8343.440201072639,
+      "date": "2022-12-22",
+      "optimal": true,
+      "pcc_peak_mw": 3.00920929118025,
+      "physical_operating_qualified": true,
+      "price_qualification": "NOT_TESTED",
+      "qualified_for_settlement": false,
+      "runtime_seconds": 9.35899999999674,
+      "served_fraction": 1.0,
+      "shed_mwh": 0.0,
+      "shed_peak_mw": 0.0,
+      "shed_periods": 0,
+      "solution_count": 1,
+      "solver_status": 2,
+      "voltage_at_lower_bound": true,
+      "voltage_band_ok": true,
+      "voltage_max_pu": 1.0445075000104682,
+      "voltage_min_pu": 0.93
+    }
+  ],
+  "dates": [
+    "2022-12-22"
+  ],
+  "library": "reports\\candidate_days_2026-11-16\\evidence"
+}

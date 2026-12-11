@@ -1,0 +1,20 @@
+{
+  "first_status": 3,
+  "fixed_generation": false,
+  "iis": {
+    "bound_count": 47,
+    "iis_minimal": false,
+    "linear_count": 81,
+    "quadratic_count": 0
+  },
+  "initial_soc": 0.5,
+  "label": "window46_48",
+  "mode": "baseline",
+  "original_periods": [
+    46,
+    47,
+    48
+  ],
+  "storage_complementarity": "relaxed; overlap explicitly audited",
+  "terminal_soc_equal": false
+}

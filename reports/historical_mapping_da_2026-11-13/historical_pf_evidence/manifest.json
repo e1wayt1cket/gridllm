@@ -1,0 +1,34 @@
+{
+  "diagnostic_only": true,
+  "inputs": {
+    "config\\scenarios.yaml": "990bd065d92dc6436b02f5d2465cd0f2a3a587e20c94a212a75bd394c8a8b8f9",
+    "data\\processed\\industry_meter_bus_map_v2.csv": "a5fae0850b2bd6a4d0f9db7412e71b1aac2c6771a867f11cb1f4c426386eb38b",
+    "reports\\historical_mapping_da_2026-11-13\\run_q_basis_comparison.py": "aff3110cc9460e0e8f74718b052a2129286b65f1d52a3ec4e9fe40370c1cd9c5",
+    "reports\\multi_user_load_2026-11-13\\evidence\\bus_active_load_mw.npz": "49ea171ec4c11744473c28684f075862d5937ab038259b9c80c6354957dc6921",
+    "src\\grid.py": "088969980fad15f2299a02ccaac9c8f616a58f7250ba916f2b144490e0c8b614",
+    "src\\local_da_accounting.py": "991a7ade6e2918737ef154387bc8ae9b4c7b4c094b95eb437bd85e311cfb7d28",
+    "src\\local_da_clearing.py": "01cc589846ff3563cf7f7ba58ff23d240c2669ee59091648b909bfa74e0d1e47",
+    "src\\local_da_contracts.py": "8e0a1afe998840dd7e1177a6839a6e8c6a31c2edc5610e6e073a964f49f33036",
+    "src\\local_da_operating.py": "8a9cb285a9960c9134d9d089c31745c0bfa5472f960928f5f9bcd7388e8b6b49",
+    "src\\run_historical_da.py": "376fb186a0931f52b83d865bf8f925b1c8c42f4d203eb78ee7c27fa771f47996",
+    "src\\run_local_da.py": "744348e3e0894eb704d7595ace99ec29b34e0060b8174853741b469885afa49d"
+  },
+  "outputs": {
+    "context.json": "825573af5742973697f1c34b740b35700ecb7d182e06855fe4b20c3cb7f1c4ec",
+    "emergency_q0.json": "bf6671ee442b353d272858189c2bbf6bdd28582f2eae965ef6de95d833220496",
+    "emergency_q0.log": "8bc0ee1e1f15855dbee5bc6b5529596703feb677cfda591a8973f26a1367ee83",
+    "emergency_q0.npz": "c1159043b839ce8e191a160a0a663df60df2c1ca0700cfb91099ef534dcd0edf",
+    "emergency_qbounded.json": "da5831a3f0b4f7b21e3e32b401369826ddfa96b9725f3bf8413bc75ff04ae3b8",
+    "emergency_qbounded.log": "d2187325bb40934d5729065f71620e76b60e59d9fb39ef8906c0d4b5f997d784",
+    "emergency_qbounded.npz": "b40b5e38a4edfd29995a2c9e190e6c3586a0e7468606f0356c69379d04bfae4c",
+    "full_q0.json": "888f380fb097b10523dc42a7fbacae5b648565655b253fffb38d0f50709c1aca",
+    "full_q0.log": "7ebf223ded281f321639c389bd4062a01c0bd0661c63ed340bfffbb720cf61f0",
+    "full_q0.npz": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+    "full_qbounded.json": "b254068c42ee003852bc7a98b5fe5307e1bb85f18ebed47da761cafd7dab42cd",
+    "full_qbounded.log": "4328adc9c9913ee9abf2c58446b23160fef58bb986af824a2815bfae5744d578",
+    "full_qbounded.npz": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+    "historical_source_mapping.json": "f3c4c7eed6fc7281893ca18c9757f2f824c75a9a8d59bbfd4e0aeb4ea4036be9",
+    "loads.npz": "9bd547ed336b7ba6c9b08da5041078cb031aaf494d4bf60d1fb3809bcd3e43e6",
+    "summary.json": "df6a01f4e24fa0148aa94684c446ff4bb3f9e425ce1f9247e494866978aa9646"
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "audit": {
+    "ac": {
+      "converged_periods": 96,
+      "passed": true,
+      "pcc_difference_max_mw": 7.770042831367618e-09,
+      "voltage_difference_max_pu": 4.755783544752035e-10,
+      "voltage_max_pu": 1.00415974624434,
+      "voltage_min_pu": 0.9299999999622628
+    },
+    "capacitive_q_violation_mvar": 0.0,
+    "inverter_circle_violation_max_mva2": 4.936892672446902e-09,
+    "passed": true,
+    "physical": {
+      "bound_violation_max": 0.0,
+      "complementarity_product_max_mw2": 0.0,
+      "cone_tightness_max_mw2": 8.96126826866947e-08,
+      "p_balance_max_mw": 5.210844958650207e-09,
+      "passed": true,
+      "q_balance_max_mvar": 1.130717149820876e-10,
+      "simultaneous_max_mw": 0.0,
+      "soc_energy_recursion_max_mwh": 0.0,
+      "voltage_drop_max_pu2": 4.759720693696887e-11
+    },
+    "shed_bound_violation_mw": 0.0
+  },
+  "context": {
+    "active_load_scaled": false,
+    "bid_price_bounds": "0..600 CNY/MWh research interval, not verified Jiangsu formal limits",
+    "excluded_energy_mwh": 0.07928279999999877,
+    "excluded_sources": [
+      {
+        "bus_one_based": "16",
+        "bus_zero_based": "15",
+        "industry": "5G\u57fa\u7ad9",
+        "reason": "the user's industry is listed in `excluded_industries` and must not shape a load bus",
+        "source_id": "M7487316405f3",
+        "source_kind": "individual_meter",
+        "user_id": "U007aebb8ae8c"
+      }
+    ],
+    "external_q_bus_one_based": 33,
+    "external_q_capacity_mvar": 1.2,
+    "formal_jiangsu_compliance": false,
+    "generator_q_limits_mvar": "Declared bounded inverter capabilities",
+    "historical_energy_mwh": 59.997992675,
+    "historical_mapping_sha256": "a5fae0850b2bd6a4d0f9db7412e71b1aac2c6771a867f11cb1f4c426386eb38b",
+    "historical_peak_mw": 3.5368866000000003,
+    "inverter_rating_basis": "1.10 nameplate multiplier research assumption",
+    "load_date": "2022-12-18",
+    "load_power_factor": 0.8503,
+    "mapping_path": "data\\processed\\industry_meter_bus_map_v2.csv",
+    "mapping_rule": "U1_user_round_robin",
+    "mapping_version": "industry-bus-map-v2/a5fae0850b2b",
+    "mechanism_version": "independent_da_v2",
+    "native_background_added": false,
+    "network": "Native case33bw R/X, slack 1.0 pu, no thermal rating inference",
+    "original_peak_mw": 3.5402319,
+    "pair_key": "2022-12-18|2025-12-20",
+    "populated_load_buses": 15,
+    "price_date": "2025-12-20",
+    "price_unit_status": "Historical inferred CNY/MWh; not externally confirmed",
+    "q_basis": "Uniform PF research assumption",
+    "quote_reference": "zero-price, full-quantity reference",
+    "reactive_and_capital_costs_included": false,
+    "reactive_obligation": "Retained independently of active-energy bids",
+    "renewables": "Existing synthetic profile formulas; PV .3 MW at 21/23, wind 1 MW at 30; clipped to declared nameplate",
+    "retained_sources": 31,
+    "scenario_kind": "Cross-year perfect-forecast research diagnostic",
+    "selected_sources": 32,
+    "terminal_soc": "equal",
+    "thermal_limits_qualified": false,
+    "training_protocol_compatible": false
+  },
+  "dispatch": {
+    "branch_p": {
+      "npz_key": "result/dispatch/branch_p",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "branch_q": {
+      "npz_key": "result/dispatch/branch_q",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "charge": {
+      "ESS14": {
+        "npz_key": "result/dispatch/charge/ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "ESS17": {
+        "npz_key": "result/dispatch/charge/ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "ESS27": {
+        "npz_key": "result/dispatch/charge/ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "ESS9": {
+        "npz_key": "result/dispatch/charge/ESS9",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "clearing_objective": 4497.03317935764,
+    "current_sq": {
+      "npz_key": "result/dispatch/current_sq",
+      "shape": [
+        96,
+        32
+      ]
+    },
+    "declared_binary_variables": 0,
+    "declared_integer_variables": 0,
+    "discharge": {
+      "ESS14": {
+        "npz_key": "result/dispatch/discharge/ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "ESS17": {
+        "npz_key": "result/dispatch/discharge/ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "ESS27": {
+        "npz_key": "result/dispatch/discharge/ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "ESS9": {
+        "npz_key": "result/dispatch/discharge/ESS9",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "energy": {
+      "ESS14": {
+        "npz_key": "result/dispatch/energy/ESS14",
+        "shape": [
+          97
+        ]
+      },
+      "ESS17": {
+        "npz_key": "result/dispatch/energy/ESS17",
+        "shape": [
+          97
+        ]
+      },
+      "ESS27": {
+        "npz_key": "result/dispatch/energy/ESS27",
+        "shape": [
+          97
+        ]
+      },
+      "ESS9": {
+        "npz_key": "result/dispatch/energy/ESS9",
+        "shape": [
+          97
+        ]
+      }
+    },
+    "generation": {
+      "EXTERNAL33": {
+        "npz_key": "result/dispatch/generation/EXTERNAL33",
+        "shape": [
+          96
+        ]
+      },
+      "PV21": {
+        "npz_key": "result/dispatch/generation/PV21",
+        "shape": [
+          96
+        ]
+      },
+      "PV23": {
+        "npz_key": "result/dispatch/generation/PV23",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS14": {
+        "npz_key": "result/dispatch/generation/Q_ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS17": {
+        "npz_key": "result/dispatch/generation/Q_ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS27": {
+        "npz_key": "result/dispatch/generation/Q_ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS9": {
+        "npz_key": "result/dispatch/generation/Q_ESS9",
+        "shape": [
+          96
+        ]
+      },
+      "WIND30": {
+        "npz_key": "result/dispatch/generation/WIND30",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "generator_q": {
+      "EXTERNAL33": {
+        "npz_key": "result/dispatch/generator_q/EXTERNAL33",
+        "shape": [
+          96
+        ]
+      },
+      "PV21": {
+        "npz_key": "result/dispatch/generator_q/PV21",
+        "shape": [
+          96
+        ]
+      },
+      "PV23": {
+        "npz_key": "result/dispatch/generator_q/PV23",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS14": {
+        "npz_key": "result/dispatch/generator_q/Q_ESS14",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS17": {
+        "npz_key": "result/dispatch/generator_q/Q_ESS17",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS27": {
+        "npz_key": "result/dispatch/generator_q/Q_ESS27",
+        "shape": [
+          96
+        ]
+      },
+      "Q_ESS9": {
+        "npz_key": "result/dispatch/generator_q/Q_ESS9",
+        "shape": [
+          96
+        ]
+      },
+      "WIND30": {
+        "npz_key": "result/dispatch/generator_q/WIND30",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "objective_bound": 4497.03317935764,
+    "optimal": true,
+    "optimality_gap": 0.0,
+    "pcc_mw": {
+      "npz_key": "result/dispatch/pcc_mw",
+      "shape": [
+        96
+      ]
+    },
+    "qcc_mvar": {
+      "npz_key": "result/dispatch/qcc_mvar",
+      "shape": [
+        96
+      ]
+    },
+    "runtime_seconds": 2.375,
+    "served_mw": {
+      "npz_key": "result/dispatch/served_mw",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "shed_mw": {
+      "npz_key": "result/dispatch/shed_mw",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "shed_mwh": 0.0,
+    "shed_q_mvar": {
+      "npz_key": "result/dispatch/shed_q_mvar",
+      "shape": [
+        96,
+        33
+      ]
+    },
+    "solution_count": 2,
+    "solver_status": 2,
+    "solver_status_name": "OPTIMAL",
+    "voltage_sq": {
+      "npz_key": "result/dispatch/voltage_sq",
+      "shape": [
+        96,
+        33
+      ]
+    }
+  }
+}

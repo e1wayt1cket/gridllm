@@ -1,0 +1,12 @@
+{
+  "mechanism_version": "independent_da_v2",
+  "external_q_capacity_mvar": 2.0,
+  "external_q_bus": 32,
+  "objective_scale": 100.0,
+  "cone_form": "rotated",
+  "seconds": 120.0,
+  "external_price_exogenous": true,
+  "import_cost_form": "linear_w_buy_times_p_imp",
+  "import_export_same_price": true,
+  "local_lmp_formation": "balance_dual_direction_conditional"
+}

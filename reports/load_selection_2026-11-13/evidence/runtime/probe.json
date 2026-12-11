@@ -1,0 +1,11 @@
+{
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "gurobi_version": [
+    13,
+    0,
+    1
+  ],
+  "error_type": "GurobiError",
+  "error": "User name mismatch (licensed to '26036', current user is 'codexsandboxoffline')",
+  "continuous_complementarity_solved": false
+}

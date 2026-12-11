@@ -1,0 +1,76 @@
+{
+  "counts": {
+    "arms": 24,
+    "fixed_reference_classes": {
+      "UNCERTAIN_LABEL": 12
+    },
+    "pairs": 12,
+    "pilot_states": 8,
+    "signed_bound_classes": {
+      "UNCERTAIN_LABEL": 12
+    },
+    "solver_certified_to_1e-4": 75,
+    "solves": 140
+  },
+  "frozen": {
+    "gap_tolerance": 0.01,
+    "reference_quote": 375.0,
+    "small_cny": 10.0,
+    "tie_cny": 0.1
+  },
+  "limits": [
+    "Bounds fix one arm's observed LMP vector; LMP is an endogenous dual.",
+    "Repricing probes are sensitivity measurements, not certificates.",
+    "The clearing MIP gap bounds the clearing objective, never profit.",
+    "No market-wide profit bound is claimed."
+  ],
+  "market_wide_certificate": false,
+  "runtime_seconds": {
+    "max_single": 6.703000000001339,
+    "median_single": 0.6485000000029686,
+    "total": 74.18499999997584
+  },
+  "scope": "PRICE_CONDITIONAL_ON_OBSERVED_LMP",
+  "seconds_per_solve": 120.0,
+  "status": "PILOT_COMPLETE_STOP_FOR_REVIEW",
+  "tight_band": {
+    "composite": [
+      {
+        "agent": "ESS27",
+        "delta_hi_cny": 5.698391628229526,
+        "delta_lo_cny": -36.84766542939203,
+        "pair": "325_vs_484",
+        "state_id": "2021-12-24|20",
+        "straddles_zero": true
+      }
+    ],
+    "note": "1e-4 band around certified awards; price-conditional.",
+    "rows": [
+      {
+        "agent": "ESS9",
+        "max_cny": 2.0796819478153354,
+        "min_cny": -0.5904696961916954,
+        "quote": 484.0,
+        "state_id": "2021-12-24|14",
+        "width_cny": 2.670151644007031
+      },
+      {
+        "agent": "ESS27",
+        "max_cny": 36.49100251426236,
+        "min_cny": -0.3756285560407802,
+        "quote": 325.0,
+        "state_id": "2021-12-24|20",
+        "width_cny": 36.86663107030314
+      },
+      {
+        "agent": "ESS27",
+        "max_cny": 5.322763072188746,
+        "min_cny": -0.35666291512966874,
+        "quote": 484.0,
+        "state_id": "2021-12-24|20",
+        "width_cny": 5.679425987318415
+      }
+    ],
+    "status": "RUN"
+  }
+}

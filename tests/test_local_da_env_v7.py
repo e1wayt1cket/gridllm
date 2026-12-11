@@ -16,6 +16,13 @@ def truthful(env):
     return {nm: TRUTHFUL.copy() for nm in env.agent_names}
 
 
+def use_clearing(monkeypatch, model):
+    """Install a fake for both the window and the idle-alternative solve."""
+    import local_da_clearing
+    monkeypatch.setattr(rl_da_env, "ClearingModel", model)
+    monkeypatch.setattr(local_da_clearing, "ClearingModel", model)
+
+
 class BelowBandClearingModel:
     """A solve that leaves every unit just below its declared SOC band."""
 
@@ -144,10 +151,73 @@ def test_an_unpriced_block_names_its_failure(monkeypatch):
     assert caught.value.failure_code == "PRICE_SOLVE_FAILED"
 
 
+class FlippedLegModel:
+    """Exact dispatch opens one leg; the conditional re-solve opens the other."""
+
+    def __init__(self, day, *, directions=None, exact=True, seconds=120.0,
+                 mip_gap=1e-6):
+        self.day = day
+        self.exact = exact
+
+    def solve(self, prices=False):
+        names = [unit.name for unit in self.day.storage]
+        periods = self.day.periods
+        charge, discharge = (0., 0.1) if self.exact else (0.1, 0.)
+        result = {"optimal": True, "clearing_objective": 0.0,
+                  "charge": {nm: np.full(periods, charge) for nm in names},
+                  "discharge": {nm: np.full(periods, discharge) for nm in names},
+                  "energy": {nm: np.full(periods + 1, 0.8) for nm in names}}
+        if prices:
+            result["lmp_cny_mwh"] = np.zeros((periods, self.day.network.buses))
+        return result
+
+    def close(self):
+        pass
+
+
+def test_a_priced_leg_that_flips_is_recorded_and_not_fatal(monkeypatch):
+    # The award's quantities are the exact dispatch's, and the pricing model's
+    # feasible set contains the award, so a priced optimum that opens the
+    # other leg is an alternate optimum rather than a different award. The
+    # flag is recorded; the block settles the award anyway.
+    use_clearing(monkeypatch, FlippedLegModel)
+    result = rl_da_env.clear_window(window(), gap_tolerance=0.0)
+    assert result["direction_unstable"] is True
+    assert result["failure"] is None
+
+
+def test_the_step_settles_the_dispatched_legs_at_the_priced_prices(monkeypatch):
+    # The award is the exact dispatch's quantities; pricing only prices. The
+    # two arms deliberately disagree here so reading the priced solution's
+    # legs would fail the charge assertion.
+    def fake(day, **kw):
+        names = [unit.name for unit in day.storage]
+        periods = day.periods
+        lmp = np.full((periods, day.network.buses), 100.)
+        dispatch = {"charge": {nm: np.full(periods, 0.1) for nm in names},
+                    "discharge": {nm: np.zeros(periods) for nm in names},
+                    "energy": {nm: np.full(periods + 1, 0.8) for nm in names}}
+        pricing = {"lmp_cny_mwh": lmp,
+                   "charge": {nm: np.full(periods, 0.3) for nm in names},
+                   "discharge": {nm: np.zeros(periods) for nm in names},
+                   "energy": {nm: np.full(periods + 1, 0.8) for nm in names}}
+        return {"dispatch": dispatch, "pricing": pricing, "directions": {},
+                "idle": {}, "failure": None, "direction_unstable": False,
+                "gap_solved": False, "price_retried": False}
+
+    monkeypatch.setattr(rl_da_env, "clear_window", fake)
+    env = LocalDABiddingEnv()
+    env.reset(load_pair(PAIR))
+    _, _, _, info = env.step(truthful(env))
+    assert info["charge_mwh"]["ESS9"] == pytest.approx(0.1 * 0.25 * 4)
+    assert info["soc_raw"]["ESS9"] == pytest.approx(0.5)
+    assert info["lmp"][0, 0] == pytest.approx(100.)
+
+
 def test_a_conditional_objective_that_drifts_names_the_price_failure(monkeypatch):
     env = LocalDABiddingEnv()
     env.reset(load_pair(PAIR))
-    monkeypatch.setattr(rl_da_env, "ClearingModel", DriftingClearingModel)
+    use_clearing(monkeypatch, DriftingClearingModel)
     with pytest.raises(EpisodeClearingError) as caught:
         env.step(truthful(env))
     assert caught.value.failure_code == "PRICE_SOLVE_FAILED"
@@ -197,7 +267,7 @@ def test_the_step_stores_a_solve_below_the_band_at_the_band_edge(monkeypatch):
     # must fail this test even though every truthful walk stays in band.
     env = LocalDABiddingEnv()
     env.reset(load_pair(PAIR))
-    monkeypatch.setattr(rl_da_env, "ClearingModel", BelowBandClearingModel)
+    use_clearing(monkeypatch, BelowBandClearingModel)
     _, _, _, info = env.step(truthful(env))
     units = {agent.name: agent for agent in env.rl_agents}
     for name in env.agent_names:
@@ -217,8 +287,7 @@ def test_an_incumbent_inside_the_gap_bound_clears_and_records_the_gap(
     # incumbent and says so, the strict arm refuses the same solve, and the
     # env counts the accepted block itself, once, so the episode row can show
     # how many of its blocks were read off an incumbent rather than a proof.
-    monkeypatch.setattr(rl_da_env, "ClearingModel",
-                        gap_clearing_model(gap=5e-3, count=3))
+    use_clearing(monkeypatch, gap_clearing_model(gap=5e-3, count=3))
     accepted = rl_da_env.clear_window(window(), gap_tolerance=0.01)
     assert accepted["failure"] is None
     assert accepted["gap_solved"] is True
@@ -233,8 +302,7 @@ def test_an_incumbent_inside_the_gap_bound_clears_and_records_the_gap(
 
 
 def test_a_solve_without_an_incumbent_is_infeasible_not_unproven(monkeypatch):
-    monkeypatch.setattr(rl_da_env, "ClearingModel",
-                        gap_clearing_model(gap=np.inf, count=0))
+    use_clearing(monkeypatch, gap_clearing_model(gap=np.inf, count=0))
     result = rl_da_env.clear_window(window(), gap_tolerance=0.01)
     assert result["failure"] == "CLEAR_INFEASIBLE"
     assert result["gap_solved"] is False

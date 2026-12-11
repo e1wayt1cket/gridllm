@@ -1,0 +1,97 @@
+{
+  "consumer_payment_cny": 6630.12794182896,
+  "currency": "CNY",
+  "dispatch_basis": "Exact complementary dispatched awards",
+  "external_payment_cny": 3152.3760366813876,
+  "generator_payment_cny": 2003.0210220421793,
+  "generators": {
+    "EXTERNAL33": {
+      "real_cost_cny": 0.0,
+      "revenue_cny": 0.0
+    },
+    "PV21": {
+      "real_cost_cny": 0.0,
+      "revenue_cny": 153.2039884062143
+    },
+    "PV23": {
+      "real_cost_cny": 0.0,
+      "revenue_cny": 171.00205090191156
+    },
+    "Q_ESS14": {
+      "real_cost_cny": 0.0,
+      "revenue_cny": 0.0
+    },
+    "Q_ESS17": {
+      "real_cost_cny": 0.0,
+      "revenue_cny": 0.0
+    },
+    "Q_ESS27": {
+      "real_cost_cny": 0.0,
+      "revenue_cny": 0.0
+    },
+    "Q_ESS9": {
+      "real_cost_cny": 0.0,
+      "revenue_cny": 0.0
+    },
+    "WIND30": {
+      "real_cost_cny": 0.0,
+      "revenue_cny": 1678.8149827340535
+    }
+  },
+  "inventory_term_cny": 0.0,
+  "operator_residual_cny": 173.9646065134084,
+  "price_basis": "Direction-conditional active-demand marginal price with Q fixed",
+  "reactive_and_capital_costs_included": false,
+  "real_system_cost_cny": 4030.9707949179865,
+  "storage_net_payment_cny": 1300.7662765919838,
+  "units": {
+    "ESS14": {
+      "bus_zero_based": 14,
+      "charge_mwh": 0.0,
+      "degradation_cny": 0.0,
+      "discharge_mwh": 0.0,
+      "economic_payoff_cny": 0.0,
+      "initial_energy_mwh": 0.8,
+      "net_cash_cny": 0.0,
+      "purchase_cny": 0.0,
+      "revenue_cny": 0.0,
+      "terminal_energy_mwh": 0.8
+    },
+    "ESS17": {
+      "bus_zero_based": 17,
+      "charge_mwh": 1.9771266540642722,
+      "degradation_cny": 292.0453323251417,
+      "discharge_mwh": 1.6734399999999994,
+      "economic_payoff_cny": 125.44827585322463,
+      "initial_energy_mwh": 0.8,
+      "net_cash_cny": 417.49360817836634,
+      "purchase_cny": 64.94744115766801,
+      "revenue_cny": 482.4410493360344,
+      "terminal_energy_mwh": 0.8
+    },
+    "ESS27": {
+      "bus_zero_based": 27,
+      "charge_mwh": 1.9937722973510321,
+      "degradation_cny": 294.50409358631566,
+      "discharge_mwh": 1.6875288724779136,
+      "economic_payoff_cny": 158.61965702252013,
+      "initial_energy_mwh": 0.8,
+      "net_cash_cny": 453.1237506088358,
+      "purchase_cny": 64.98871895403722,
+      "revenue_cny": 518.112469562873,
+      "terminal_energy_mwh": 0.8
+    },
+    "ESS9": {
+      "bus_zero_based": 9,
+      "charge_mwh": 1.9771266540642725,
+      "degradation_cny": 292.04533232514177,
+      "discharge_mwh": 1.67344,
+      "economic_payoff_cny": 138.10358547963983,
+      "initial_energy_mwh": 0.8,
+      "net_cash_cny": 430.1489178047816,
+      "purchase_cny": 64.04506686854813,
+      "revenue_cny": 494.19398467332974,
+      "terminal_energy_mwh": 0.8
+    }
+  }
+}

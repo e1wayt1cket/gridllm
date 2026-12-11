@@ -1,0 +1,7 @@
+{
+  "case": "zero_ESS27",
+  "mode": "unlimited_exchange",
+  "mutual_exclusion_relaxed": true,
+  "original_status": "NUMERIC",
+  "status": "NUMERIC"
+}

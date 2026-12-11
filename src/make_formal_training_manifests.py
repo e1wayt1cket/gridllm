@@ -25,7 +25,7 @@ ROOT = Path(".")
 LIBRARY = ROOT / "reports/candidate_days_v3_2026-11-17/evidence"
 PRICE_DIR = ROOT / "data/processed/v2_cy_jn_2025"
 OUT = ROOT / "reports/v2_cy_jn_2025/formal_training_v7"
-CANDIDATE = "V7_candidate_004"
+CANDIDATE = "V7_candidate_009"
 INPUTS = (
     ("manifest.json", LIBRARY),
     ("split.json", LIBRARY),
@@ -63,6 +63,7 @@ TESTS = (
     "tests/test_rl_da_gate_v7.py",
     "tests/test_rl_spec_v7.py",
     "tests/test_local_da_market.py",
+    "tests/test_local_da_v7_training.py",
     "tests/test_smoke_local_da_v7.py",
     "tests/test_training_contract_v7.py",
     "tests/test_frozen_guard.py",
@@ -215,18 +216,36 @@ def config_payload(data: dict, code: dict) -> dict:
                           "buffer_capacity": 6000, "start_steps": 480,
                           "actor_weight_decay": 1e-5,
                           "calibration_interval": 8},
-            "anchor": {"weight": 0.05,
+            "anchor": {"weight": 0.01,
                        "form": "sum over a unit's quotes of squared "
-                               "box-normalised deviations from truthful, "
-                               "averaged over the batch",
+                               "box-normalised deviations from truthful plus "
+                               "the sum of its squared gate probabilities, "
+                               "averaged over the batch; the gate term is "
+                               "exactly zero at a closed gate and keeps a "
+                               "gradient where a saturated price logit has "
+                               "none",
                        "calibrated_by":
-                           "reports/local_da_v7_2026-11-18/audit/"
+                           "reports/local_da_v7_2026-11-25/audit/"
                            "summary.json (acceptance_6)",
-                       "selection_rule": "largest weight whose gradient share "
-                                         "stays at or below one half",
-                       "note": "not a profit-selected hyperparameter"},
+                       "selection_rule": "largest weight that keeps the "
+                                         "probed quote spread within 30% of "
+                                         "the no-penalty row, quotes at least "
+                                         "0.20 MW on average, and claims at "
+                                         "most half the economic gradient",
+                       "note": "not a profit-selected hyperparameter; a "
+                               "quantity's truthful point is the full offer, "
+                               "so the rule guards the quantity leg on the "
+                               "quoted level and the price legs on the "
+                               "spread. Without it the critic's near-flat "
+                               "quantity gradient drives the quote to zero"},
             "hinge": {"advantage_hinge_delta": 0.10,
-                      "twin_gap_weight": 1.0},
+                      "twin_gap_weight": 1.0,
+                      "floor": "the larger of advantage_hinge_delta and "
+                               "that agent's critic TD residual on the same "
+                               "batch; a twin pair sharing data, "
+                               "initialisation and target network agrees on "
+                               "its own lag, so the twin gap alone reports "
+                               "confidence the critic has not earned"},
             "sampler": {"uniform_fraction": 0.5, "beta": 0.5,
                         "max_upweight": 5.0},
             "exploration": {"epsilon_start": 0.20, "epsilon_end": 0.05,
@@ -263,7 +282,11 @@ def config_payload(data: dict, code: dict) -> dict:
                 "passes": "after each full pass over the 90 training days",
                 "metric": "mean fleet delta G over the 18 validation days "
                           "(settlement, not reward)",
-                "best_checkpoint": "highest validation mean fleet delta G",
+                "best_checkpoint": "highest worst-case block mean fleet "
+                                   "delta G: the cleared-day mean with every "
+                                   "aborted day carried at that round's own "
+                                   "worst cleared delta, over the full 18-day "
+                                   "block",
                 "resume_checkpoint": "every round",
                 "final_checkpoint": "end of budget or early stop",
                 "early_stop_patience": 3,

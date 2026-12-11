@@ -73,7 +73,14 @@ def test_a_raise_in_the_timing_path_still_leaves_a_report(monkeypatch):
 def test_a_raw_soc_outside_the_band_fails_the_acceptance_flag(monkeypatch):
     # The record must read the solve's raw state, not the clamped handoff the
     # next window inherits, or soc_in_band is true by construction.
+    import local_da_clearing
+
+    # The idle-direction check re-solves through `local_da_clearing`'s own
+    # `ClearingModel`, so patching only `rl_da_env` would leave a real solve in
+    # the walk.
     monkeypatch.setattr(rl_da_env, "ClearingModel", BelowBandClearingModel)
+    monkeypatch.setattr(local_da_clearing, "ClearingModel",
+                        BelowBandClearingModel)
     monkeypatch.setattr(rl_da_env, "clear_day",
                         lambda day, **kw: {"qualified_for_settlement": True})
     walked = _walk(load_pair("2021-06-04"), seconds=1.0,

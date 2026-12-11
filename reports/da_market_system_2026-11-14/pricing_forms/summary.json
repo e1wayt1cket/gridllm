@@ -1,0 +1,74 @@
+[
+  {
+    "audit": {
+      "ac": {
+        "converged_periods": 96,
+        "passed": true,
+        "pcc_difference_max_mw": 6.594881973853717e-09,
+        "voltage_difference_max_pu": 3.1282276768962447e-10,
+        "voltage_max_pu": 1.049999999678753,
+        "voltage_min_pu": 0.9300000000094897
+      },
+      "capacitive_q_violation_mvar": 0.0,
+      "inverter_circle_violation_max_mva2": 0.0,
+      "passed": true,
+      "physical": {
+        "bound_violation_max": 0.0,
+        "complementarity_product_max_mw2": 0.0,
+        "cone_tightness_max_mw2": 2.0606028182012495e-07,
+        "p_balance_max_mw": 2.8736615309554736e-09,
+        "passed": true,
+        "q_balance_max_mvar": 2.967331935721518e-10,
+        "simultaneous_max_mw": 0.0,
+        "soc_energy_recursion_max_mwh": 2.8852614741836646e-12,
+        "voltage_drop_max_pu2": 2.6255628097007766e-11
+      },
+      "shed_bound_violation_mw": 0.0
+    },
+    "form": "rotated",
+    "objective_difference_cny": 8.97302379598841e-06,
+    "prices_available": true,
+    "scale": 100.0,
+    "status": "OPTIMAL"
+  },
+  {
+    "audit": null,
+    "form": "standard",
+    "objective_difference_cny": null,
+    "prices_available": false,
+    "scale": 1.0,
+    "status": "NUMERIC"
+  },
+  {
+    "audit": {
+      "ac": {
+        "converged_periods": 96,
+        "passed": true,
+        "pcc_difference_max_mw": 8.61238191873781e-10,
+        "voltage_difference_max_pu": 1.69256830773179e-11,
+        "voltage_max_pu": 1.049999999977552,
+        "voltage_min_pu": 0.9300000000014111
+      },
+      "capacitive_q_violation_mvar": 0.0,
+      "inverter_circle_violation_max_mva2": 3.6482372678392494e-11,
+      "passed": true,
+      "physical": {
+        "bound_violation_max": 5.977518480193567e-11,
+        "complementarity_product_max_mw2": 0.0,
+        "cone_tightness_max_mw2": 3.04410312823068e-08,
+        "p_balance_max_mw": 2.685655697831635e-09,
+        "passed": true,
+        "q_balance_max_mvar": 3.2841596109278726e-10,
+        "simultaneous_max_mw": 0.0,
+        "soc_energy_recursion_max_mwh": 1.4565793016174666e-11,
+        "voltage_drop_max_pu2": 2.4727748982548287e-11
+      },
+      "shed_bound_violation_mw": 0.0
+    },
+    "form": "standard",
+    "objective_difference_cny": 5.518582838703878e-06,
+    "prices_available": true,
+    "scale": 100.0,
+    "status": "OPTIMAL"
+  }
+]

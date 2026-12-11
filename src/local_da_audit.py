@@ -19,15 +19,16 @@ SCREEN = "reports/local_da_v7_2026-11-18/qualification/screen"
 def compare_stacks(training_lmp, audit_lmp, *, floor=1.0):
     """Sign agreement and relative gap where the audit price clears a floor.
 
-    A cell is compared only where the audit price exceeds `floor` in magnitude:
-    a relative gap against a near-zero price is a ratio of two noises, and a
-    sign on such a cell carries no information.
+    A cell is compared only where both prices are finite and the audit price
+    exceeds `floor` in magnitude: a relative gap against a near-zero price is a
+    ratio of two noises, and a missing training cell is not a disagreement in
+    magnitude that a sign can describe.
     """
     training = np.asarray(training_lmp, dtype=float)
     audit = np.asarray(audit_lmp, dtype=float)
     if training.shape != audit.shape:
         raise ValueError("the two price stacks must cover the same cells")
-    mask = np.abs(audit) > floor
+    mask = np.isfinite(training) & np.isfinite(audit) & (np.abs(audit) > floor)
     cells = int(mask.sum())
     if cells == 0:
         return {"cells": 0, "sign_agreement": None, "median_rel_gap": None}

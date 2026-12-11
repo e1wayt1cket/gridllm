@@ -25,10 +25,13 @@ import sys
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-# The first directory is the live protocol; the rest are historical and are
-# frozen as directories and run/snapshot trees, not as source pins.
+# The first directory is the sealed protocol; the rest are historical and are
+# frozen as directories and run/snapshot trees, not as source pins. The
+# superseded v7 candidate 008 archive is listed so its interrupted formal run
+# stays frozen.
 MANIFEST_DIRS = (
     PROJECT_ROOT / "reports/v2_cy_jn_2025/formal_training_v7",
+    PROJECT_ROOT / "reports/local_da_v7_2026-11-25/v7_candidate_008_manifests",
     PROJECT_ROOT / "reports/v2_cy_jn_2025/formal_training_v6",
     PROJECT_ROOT / "reports/v2_cy_jn_2025/formal_training_v5",
     PROJECT_ROOT / "reports/v2_cy_jn_2025/formal_training_v4",
@@ -127,7 +130,7 @@ def match(target: Path) -> tuple[str | None, str | None]:
     key = _norm(resolved)
     if key in files:
         return str(resolved), (
-            "file is pinned by the live formal-training code manifest")
+            "file is pinned by the sealed formal-training code manifest")
     for directory in dirs:
         base = _norm(directory)
         if key == base or key.startswith(base + os.sep):

@@ -22,7 +22,8 @@ import pytest
 import money
 import select_industry_user_subset as subset
 from config_loader import get_scenario_cfg, load_defaults
-from grid import build_base_network, native_nominal_demand_mw
+from grid import build_base_network, create_agents_from_network, \
+    native_nominal_demand_mw
 from models import MarketConfig
 from scenarios import get_scenario, list_scenarios, scenario_scale, \
     typical_day_config
@@ -353,3 +354,12 @@ def test_the_scale_spec_is_read_whole_from_the_scenario():
                     "shape": "native",
                     "pv_bus_mw": {21: 0.3, 23: 0.3},
                     "wind_bus_mw": {30: 1.0}}
+
+
+def test_industrial_prosumer_buses_without_wind_are_refused():
+    """A flag that drops the bus would drop its load, not just its turbine."""
+    net = build_base_network(typical_day_config())
+    with pytest.raises(ValueError, match="with_wind=False"):
+        create_agents_from_network(
+            net, money.PERIODS_PER_DAY, with_wind=False,
+            scale={"mode": "native_peak", "shape": "native"})

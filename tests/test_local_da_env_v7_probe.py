@@ -24,7 +24,6 @@ def test_a_failed_probe_is_recorded_and_does_not_abort(monkeypatch):
     env.reset(load_pair("2021-06-04"))
     monkeypatch.setattr(rl_da_env, "clear_day",
                         lambda day, **kw: {"price_qualification": "FAILED",
-                                           "idle_direction_stable": False,
                                            "qualified_for_settlement": False})
     record = env.probe_block()
     assert record["failure"] == "PROBE_FAILED"
@@ -39,7 +38,6 @@ def test_a_qualified_probe_reaches_clear_day_and_records_success(monkeypatch):
     def fake(day, **kw):
         calls.append(kw)
         return {"price_qualification": "SMOOTH_PASS",
-                "idle_direction_stable": True,
                 "qualified_for_settlement": True}
 
     monkeypatch.setattr(rl_da_env, "clear_day", fake)
@@ -48,7 +46,6 @@ def test_a_qualified_probe_reaches_clear_day_and_records_success(monkeypatch):
     assert record["qualified_for_settlement"] is True
     # The record must carry the pipeline's own verdicts, not stand-ins.
     assert record["price_qualification"] == "SMOOTH_PASS"
-    assert record["idle_direction_stable"] is True
     assert len(calls) == 1
     assert calls[0]["price_probes"] is True
 

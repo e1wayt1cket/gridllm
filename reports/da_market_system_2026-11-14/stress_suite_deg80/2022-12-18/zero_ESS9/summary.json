@@ -1,0 +1,20 @@
+{
+  "case": "zero_ESS9",
+  "clearing_objective_cny": 3162.658880079598,
+  "date": "2022-12-18",
+  "external_q_peak_mvar": 1.1478920239476926,
+  "failure": null,
+  "mechanism_version": "independent_da_v2",
+  "payoffs_cny": {
+    "ESS14": 125.09330152143355,
+    "ESS17": 119.39977118631458,
+    "ESS27": 158.85566109275908,
+    "ESS9": 0.0
+  },
+  "pcc_peak_mw": 3.1701736278844512,
+  "price_qualification": "SMOOTH_PASS",
+  "qualified_for_settlement": true,
+  "status": "SETTLED",
+  "voltage_max_pu": 1.033986353337216,
+  "voltage_min_pu": 0.93
+}

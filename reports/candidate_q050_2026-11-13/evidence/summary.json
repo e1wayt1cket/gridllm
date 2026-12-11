@@ -1,0 +1,251 @@
+{
+  "cases": [
+    {
+      "binary_variables": 0,
+      "case": "reference",
+      "external_q_peak_mvar": 0.5,
+      "initial_inventory_change_mwh": {
+        "ESS14": -0.64,
+        "ESS17": -0.64,
+        "ESS27": -0.64,
+        "ESS9": -0.64
+      },
+      "integer_variables": 0,
+      "optimal": true,
+      "physical_qualified": true,
+      "shed_mwh": 0.0,
+      "solution_count": 2,
+      "status": "OPTIMAL",
+      "total_storage_discharge_mwh": 7.095039999999999,
+      "voltage_max_pu": 1.05,
+      "voltage_min_pu": 0.93
+    },
+    {
+      "case": "zero_ESS9",
+      "emergency": {
+        "binary_variables": 0,
+        "case": "zero_ESS9",
+        "external_q_peak_mvar": 0.5,
+        "initial_inventory_change_mwh": {
+          "ESS14": -0.64,
+          "ESS17": -0.64,
+          "ESS27": -0.64,
+          "ESS9": 0.0
+        },
+        "integer_variables": 0,
+        "optimal": true,
+        "physical_qualified": true,
+        "shed_mwh": 0.019009639619768565,
+        "solution_count": 3,
+        "status": "OPTIMAL",
+        "total_storage_discharge_mwh": 5.32128,
+        "voltage_max_pu": 1.0395308516075348,
+        "voltage_min_pu": 0.93
+      },
+      "optimal": false,
+      "physical_qualified": false,
+      "solution_count": 0,
+      "status": "INFEASIBLE"
+    },
+    {
+      "case": "zero_ESS14",
+      "emergency": {
+        "binary_variables": 0,
+        "case": "zero_ESS14",
+        "external_q_peak_mvar": 0.5,
+        "initial_inventory_change_mwh": {
+          "ESS14": 0.0,
+          "ESS17": -0.64,
+          "ESS27": -0.64,
+          "ESS9": -0.64
+        },
+        "integer_variables": 0,
+        "optimal": true,
+        "physical_qualified": true,
+        "shed_mwh": 0.018430652081479065,
+        "solution_count": 3,
+        "status": "OPTIMAL",
+        "total_storage_discharge_mwh": 5.321280000000001,
+        "voltage_max_pu": 1.032053530390724,
+        "voltage_min_pu": 0.93
+      },
+      "optimal": false,
+      "physical_qualified": false,
+      "solution_count": 0,
+      "status": "INFEASIBLE"
+    },
+    {
+      "case": "zero_ESS17",
+      "emergency": {
+        "binary_variables": 0,
+        "case": "zero_ESS17",
+        "external_q_peak_mvar": 0.5,
+        "initial_inventory_change_mwh": {
+          "ESS14": -0.64,
+          "ESS17": 0.0,
+          "ESS27": -0.64,
+          "ESS9": -0.64
+        },
+        "integer_variables": 0,
+        "optimal": true,
+        "physical_qualified": true,
+        "shed_mwh": 0.018433494792345656,
+        "solution_count": 3,
+        "status": "OPTIMAL",
+        "total_storage_discharge_mwh": 5.321280000000002,
+        "voltage_max_pu": 1.0254021826427981,
+        "voltage_min_pu": 0.93
+      },
+      "optimal": false,
+      "physical_qualified": false,
+      "solution_count": 0,
+      "status": "INFEASIBLE"
+    },
+    {
+      "case": "zero_ESS27",
+      "emergency": {
+        "binary_variables": 0,
+        "case": "zero_ESS27",
+        "external_q_peak_mvar": 0.5,
+        "initial_inventory_change_mwh": {
+          "ESS14": -0.64,
+          "ESS17": -0.64,
+          "ESS27": 0.0,
+          "ESS9": -0.64
+        },
+        "integer_variables": 0,
+        "optimal": true,
+        "physical_qualified": true,
+        "shed_mwh": 0.041447565369347,
+        "solution_count": 3,
+        "status": "OPTIMAL",
+        "total_storage_discharge_mwh": 5.32128,
+        "voltage_max_pu": 1.0463713285424217,
+        "voltage_min_pu": 0.93
+      },
+      "optimal": false,
+      "physical_qualified": false,
+      "solution_count": 0,
+      "status": "INFEASIBLE"
+    },
+    {
+      "case": "all_zero_quantity",
+      "emergency": {
+        "binary_variables": 0,
+        "case": "all_zero_quantity",
+        "external_q_peak_mvar": 0.5,
+        "initial_inventory_change_mwh": {
+          "ESS14": 0.0,
+          "ESS17": 0.0,
+          "ESS27": 0.0,
+          "ESS9": 0.0
+        },
+        "integer_variables": 0,
+        "optimal": true,
+        "physical_qualified": true,
+        "shed_mwh": 0.41682799722124586,
+        "solution_count": 3,
+        "status": "OPTIMAL",
+        "total_storage_discharge_mwh": 0.0,
+        "voltage_max_pu": 1.0069099910997452,
+        "voltage_min_pu": 0.93
+      },
+      "optimal": false,
+      "physical_qualified": false,
+      "solution_count": 0,
+      "status": "INFEASIBLE"
+    },
+    {
+      "binary_variables": 0,
+      "case": "high_discharge_low_charge",
+      "external_q_peak_mvar": 0.5,
+      "initial_inventory_change_mwh": {
+        "ESS14": -0.29610323185807874,
+        "ESS17": -0.2974874887521445,
+        "ESS27": -0.64,
+        "ESS9": -0.2892552239031181
+      },
+      "integer_variables": 0,
+      "optimal": true,
+      "physical_qualified": true,
+      "shed_mwh": 0.0,
+      "solution_count": 2,
+      "status": "OPTIMAL",
+      "total_storage_discharge_mwh": 1.5794315031211603,
+      "voltage_max_pu": 1.035389576093748,
+      "voltage_min_pu": 0.93
+    },
+    {
+      "binary_variables": 0,
+      "case": "terminal_soc_equal",
+      "external_q_peak_mvar": 0.5,
+      "initial_inventory_change_mwh": {
+        "ESS14": 0.0,
+        "ESS17": 0.0,
+        "ESS27": 0.0,
+        "ESS9": 0.0
+      },
+      "integer_variables": 0,
+      "optimal": true,
+      "physical_qualified": true,
+      "shed_mwh": 0.0,
+      "solution_count": 2,
+      "status": "OPTIMAL",
+      "total_storage_discharge_mwh": 7.095040000000001,
+      "voltage_max_pu": 1.05,
+      "voltage_min_pu": 0.93
+    }
+  ],
+  "context": {
+    "active_load_scaled": false,
+    "bid_price_bounds": "0..600 CNY/MWh research interval, not verified Jiangsu formal limits",
+    "candidate_only": true,
+    "excluded_energy_mwh": 0.07928659999999871,
+    "excluded_sources": [
+      {
+        "bus_one_based": "16",
+        "bus_zero_based": "15",
+        "industry": "5G\u57fa\u7ad9",
+        "reason": "the user's industry is listed in `excluded_industries` and must not shape a load bus",
+        "source_id": "M7487316405f3",
+        "source_kind": "individual_meter",
+        "user_id": "U007aebb8ae8c"
+      }
+    ],
+    "external_q_bus_one_based": 33,
+    "external_q_capacity_mvar": 0.5,
+    "external_q_control": "Continuous capacitive injection 0..0.50 MVAr",
+    "generator_q_limits_mvar": 0.0,
+    "historical_energy_mwh": 61.931855275000004,
+    "historical_mapping_sha256": "a5fae0850b2bd6a4d0f9db7412e71b1aac2c6771a867f11cb1f4c426386eb38b",
+    "historical_peak_mw": 3.7116977000000007,
+    "load_date": "2022-12-22",
+    "load_power_factor": 0.8503,
+    "mapping_path": "data\\processed\\industry_meter_bus_map_v2.csv",
+    "mapping_rule": "U1_user_round_robin",
+    "mapping_version": "industry-bus-map-v2/a5fae0850b2b",
+    "native_background_added": false,
+    "network": "Native case33bw R/X, slack 1.0 pu, no thermal rating inference",
+    "original_peak_mw": 3.7150003000000003,
+    "pair_key": "2022-12-22|2025-12-23",
+    "populated_load_buses": 15,
+    "price_date": "2025-12-23",
+    "price_unit_status": "Historical inferred CNY/MWh; not externally confirmed",
+    "q_basis": "Historical uniform PF=0.8503 research assumption",
+    "quote_reference": "zero-price, full-quantity reference",
+    "reactive_cost_status": "Reactive service and capital costs not evidenced or included",
+    "renewables": "Existing synthetic profile formulas; PV .3 MW at 21/23, wind 1 MW at 30; clipped to declared nameplate",
+    "retained_sources": 31,
+    "scenario_kind": "Cross-year perfect-forecast research diagnostic",
+    "selected_sources": 32,
+    "storage_zero_quantity": "Active-market withdrawal with retained reactive-service obligation",
+    "terminal_soc": "free",
+    "thermal_limits_qualified": false
+  },
+  "pricing": {
+    "failure": "Conditional prices unavailable",
+    "price_qualification": "NOT_TESTED",
+    "qualified_for_settlement": false
+  },
+  "training_started": false
+}

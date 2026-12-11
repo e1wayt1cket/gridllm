@@ -25,10 +25,13 @@ try {
         exit 13
     }
     # A failed run still carries audit evidence, so only a run that has not
-    # terminated is refused.
+    # terminated is refused. The local-DA manifests record `stopped`; the
+    # older ones record `finished_at`.
     $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
     $finished = $manifest.PSObject.Properties.Name -contains "finished_at"
-    if (-not $finished -or [string]::IsNullOrWhiteSpace($manifest.finished_at)) {
+    $stopped = $manifest.PSObject.Properties.Name -contains "stopped"
+    $stamp = if ($finished) { $manifest.finished_at } elseif ($stopped) { $manifest.stopped } else { $null }
+    if ([string]::IsNullOrWhiteSpace($stamp)) {
         [Console]::Error.WriteLine("Run is not finished; refusing to finalize")
         exit 13
     }

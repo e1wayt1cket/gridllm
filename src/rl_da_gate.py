@@ -22,7 +22,7 @@ import random
 from collections import Counter
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Dict, Mapping, Optional, Sequence
+from typing import ClassVar, Dict, Mapping, Optional, Sequence
 
 import numpy as np
 import torch
@@ -120,6 +120,11 @@ class DAExperimentConfig:
     hinge_twin_gap_weight: float = 1.0
     gate_logit_bound: float = 4.0
     action_schema: str = "storage_quote_v4"
+    #: The schemas a trainer built from this config accepts. A subclass that
+    #: builds a different box extends the tuple; the inherited
+    #: `__post_init__` then validates against the subclass's set instead of
+    #: being restated field by field in a second `__post_init__`.
+    ALLOWED_ACTION_SCHEMAS: ClassVar[tuple] = ("storage_quote_v4",)
     quote_map: str = "linear_core_v1"
     gate_temperature_start: float = 4.0
     gate_temperature_end: float = 1.0
@@ -146,8 +151,9 @@ class DAExperimentConfig:
             raise ValueError("exploration epsilon must be in [0,1]")
         if not 0.0 <= self.uniform_fraction <= 1.0:
             raise ValueError("uniform_fraction must be in [0,1]")
-        if self.action_schema != "storage_quote_v4":
-            raise ValueError("this trainer only builds storage_quote_v4")
+        if self.action_schema not in self.ALLOWED_ACTION_SCHEMAS:
+            raise ValueError(
+                f"this trainer only builds {self.ALLOWED_ACTION_SCHEMAS}")
         if self.anchor_weight < 0.0:
             raise ValueError("anchor_weight must be non-negative")
         if self.advantage_hinge_delta < 0.0:

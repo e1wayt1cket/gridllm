@@ -1,0 +1,20 @@
+{
+  "all_32_load_buses_covered": true,
+  "bus_matrices_checked": 3,
+  "date_coverage_rows_checked": 53,
+  "market_clearing_verified": false,
+  "max_raw_to_output_difference_mw": 0.0,
+  "method": "Independent raw XML conversion and source-to-bus reconciliation; no extraction conversion helper",
+  "no_non_train_arrays_materialized": true,
+  "no_rescaling_duplication_imputation_or_synthetic_background": true,
+  "power_flow_verified": false,
+  "raw_meter_days_reconciled": 96,
+  "raw_slots_reconciled": 9216,
+  "reactive_power_verified": false,
+  "selection_manifest_sha256": "39bd63765c8016010562836ccbd5ac07d49b5218da1c5baedfc0cd23cd9a476b",
+  "unique_selected_users": 32,
+  "unit_external_verification": false,
+  "unit_status": "unit_basis_ruling",
+  "verdict": "PASS_DATA_ONLY",
+  "verifier_sha256": "3a225cdc91750e54fd3252a90e594335dbdd9fe9de57cb28a19521fb3b261a58"
+}

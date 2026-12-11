@@ -1,0 +1,266 @@
+{
+  "experiment": {
+    "experiment_id": "V8_direct_matd3_001",
+    "reward_mode": "B",
+    "gamma": 1.0,
+    "fixed_scale": 100.0,
+    "gate_temperature": 1.0,
+    "price_noise_std": 0.5,
+    "target_policy_noise": 0.1,
+    "target_noise_clip": 0.3,
+    "lr": 0.0003,
+    "tau": 0.005,
+    "policy_delay": 2,
+    "batch_size": 256,
+    "buffer_capacity": 100000,
+    "start_steps": 96,
+    "anchor_weight": 0.0,
+    "advantage_hinge_delta": 0.0,
+    "calibration_interval": 8,
+    "hinge_twin_gap_weight": 1.0,
+    "gate_logit_bound": 4.0,
+    "action_schema": "storage_quote_direct_v8",
+    "quote_map": "storage_quote_v8",
+    "gate_temperature_start": 4.0,
+    "gate_temperature_end": 1.0,
+    "gate_warmup_episodes": 106,
+    "exploration_epsilon_start": 0.2,
+    "exploration_epsilon_end": 0.05,
+    "exploration_decay_episodes": 159,
+    "exploration_charge_scale": 0.5,
+    "exploration_high_fraction": 0.5,
+    "uniform_fraction": 0.5,
+    "sampling_beta": 0.5,
+    "sampling_max_upweight": 5.0,
+    "actor_lr": 0.0001,
+    "critic_lr": 0.0003
+  },
+  "seed": 71,
+  "seconds": 60.0,
+  "days_used": 14,
+  "aborted_days": [
+    {
+      "day": "2021-06-23",
+      "error": "CLEAR_UNPROVEN on 2021-06-23 block 1"
+    },
+    {
+      "day": "2021-06-24",
+      "error": "CLEAR_UNPROVEN on 2021-06-24 block 0"
+    },
+    {
+      "day": "2021-07-21",
+      "error": "CLEAR_UNPROVEN on 2021-07-21 block 0"
+    }
+  ],
+  "transitions": 264,
+  "updates": 9,
+  "actor_updates": 4,
+  "losses_finite": true,
+  "grads_finite": true,
+  "td_target_finite": true,
+  "online_moved": {
+    "actor": true,
+    "critic": true
+  },
+  "targets_moved": true,
+  "target_formula": {
+    "actor": 0.0,
+    "critic": 0.0
+  },
+  "replay_shapes_ok": true,
+  "replay_within_bounds": true,
+  "replay_matches_cleared": true,
+  "replay_mismatch": null,
+  "rss": [
+    {
+      "day": "2021-06-04",
+      "rss_mb": 536.9,
+      "transitions": 24,
+      "updates": 0
+    },
+    {
+      "day": "2021-06-13",
+      "rss_mb": 537.3,
+      "transitions": 48,
+      "updates": 0
+    },
+    {
+      "day": "2021-06-17",
+      "rss_mb": 535.7,
+      "transitions": 72,
+      "updates": 0
+    },
+    {
+      "day": "2021-06-18",
+      "rss_mb": 539.4,
+      "transitions": 96,
+      "updates": 0
+    },
+    {
+      "day": "2021-06-23",
+      "rss_mb": 531.0,
+      "transitions": 96,
+      "updates": 0
+    },
+    {
+      "day": "2021-06-24",
+      "rss_mb": 532.1,
+      "transitions": 96,
+      "updates": 0
+    },
+    {
+      "day": "2021-06-29",
+      "rss_mb": 560.0,
+      "transitions": 120,
+      "updates": 0
+    },
+    {
+      "day": "2021-07-02",
+      "rss_mb": 559.2,
+      "transitions": 144,
+      "updates": 0
+    },
+    {
+      "day": "2021-07-18",
+      "rss_mb": 551.8,
+      "transitions": 168,
+      "updates": 0
+    },
+    {
+      "day": "2021-07-19",
+      "rss_mb": 548.4,
+      "transitions": 192,
+      "updates": 0
+    },
+    {
+      "day": "2021-07-21",
+      "rss_mb": 533.7,
+      "transitions": 192,
+      "updates": 0
+    },
+    {
+      "day": "2021-07-26",
+      "rss_mb": 553.1,
+      "transitions": 216,
+      "updates": 0
+    },
+    {
+      "day": "2021-07-27",
+      "rss_mb": 555.9,
+      "transitions": 240,
+      "updates": 0
+    },
+    {
+      "day": "2021-07-28",
+      "rss_mb": 601.9,
+      "transitions": 264,
+      "updates": 9
+    }
+  ],
+  "update_rows": [
+    {
+      "total_steps": 257,
+      "updates": 1,
+      "critic_loss": 52.833134174346924,
+      "actor_loss": null,
+      "q1_mean": -2.1598119884729385,
+      "q2_mean": 1.527415420860052,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 258,
+      "updates": 2,
+      "critic_loss": 31.278055906295776,
+      "actor_loss": 1.8399806171655655,
+      "q1_mean": -0.20575988292694092,
+      "q2_mean": -0.824743777513504,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 259,
+      "updates": 3,
+      "critic_loss": 24.54960298538208,
+      "actor_loss": null,
+      "q1_mean": 0.8235612660646439,
+      "q2_mean": -1.4202591851353645,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 260,
+      "updates": 4,
+      "critic_loss": 16.35353457927704,
+      "actor_loss": 1.2711886800825596,
+      "q1_mean": 1.045325644314289,
+      "q2_mean": -1.149330623447895,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 261,
+      "updates": 5,
+      "critic_loss": 9.859711289405823,
+      "actor_loss": null,
+      "q1_mean": -0.10944106429815292,
+      "q2_mean": -0.8065257221460342,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 262,
+      "updates": 6,
+      "critic_loss": 8.193236827850342,
+      "actor_loss": 2.170934349298477,
+      "q1_mean": -1.6900116503238678,
+      "q2_mean": -0.5223664939403534,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 263,
+      "updates": 7,
+      "critic_loss": 9.209109544754028,
+      "actor_loss": null,
+      "q1_mean": -2.0928783416748047,
+      "q2_mean": -0.43657276034355164,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 264,
+      "updates": 8,
+      "critic_loss": 6.76834511756897,
+      "actor_loss": 1.0299995839595795,
+      "q1_mean": -1.3497036322951317,
+      "q2_mean": -0.4369360040873289,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 265,
+      "updates": 9,
+      "critic_loss": 4.137315392494202,
+      "actor_loss": null,
+      "q1_mean": -0.30635780096054077,
+      "q2_mean": -0.790820362046361,
+      "grads_finite": true,
+      "target_moved": true
+    }
+  ],
+  "checks": {
+    "buffer_at_least_256": true,
+    "critic_updates_positive": true,
+    "actor_updates_positive": true,
+    "losses_finite": true,
+    "grads_finite": true,
+    "td_target_finite": true,
+    "online_moved": true,
+    "targets_moved": true,
+    "target_soft_update_formula": true,
+    "replay_shapes_ok": true,
+    "replay_within_bounds": true,
+    "replay_matches_cleared": true
+  }
+}

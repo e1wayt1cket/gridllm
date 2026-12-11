@@ -20,23 +20,64 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+from training_contract_v7 import EXPECTED_COUNTS
+
 V7 = Path("reports/v2_cy_jn_2025/formal_training_v7")
-REPORT = Path("reports/local_da_v7_2026-11-18")
-QUALIFICATION = Path("reports/local_da_v7_2026-11-20/qualification_cone_tol")
-SMOKE_RUN = Path("runs/SMOKE_local_da_v7_bundle")
-SMOKE_ROUND = Path("snapshots/SMOKE_local_da_v7_bundle/round_001.json")
+REPORT = Path("reports/local_da_v7_2026-11-23")
+AUDIT = Path("reports/local_da_v7_2026-11-24/audit/summary.json")
+QUALIFICATION = Path("reports/local_da_v7_2026-11-23/qualification_cone_tol")
+SMOKE_RUN = Path("runs/SMOKE_local_da_v7_c005")
+SMOKE_ROUND = Path("snapshots/SMOKE_local_da_v7_c005/round_001.json")
 QUALIFIED_LABELS = ("SMOOTH_PASS", "SUBGRADIENT_PASS")
+EXCEPTION_MEASUREMENT = Path(
+    "reports/local_da_v7_2026-11-23/qualification/cone_exceptions.json")
 DECLARED_EXCEPTIONS = {
-    "2022-10-30": "exact-model cone residual 1.81e-5 against a 1e-5 bound; its "
-                  "dispatch audit reads 4.29e-8, every other item on both "
-                  "models 1e-10, ac_replay 3.3e-11 pu. In the training block; "
-                  "rl_da_env.block_payoffs settles the window anyway and does "
-                  "not gate reward on qualification.",
+    "2022-10-02": "pricing-model cone residual 1.32e-5 against a 1e-5 bound; "
+                  "the exact model's audit passes (cone 1.5e-7), every other "
+                  "item on both models at or below 2.7e-8, ac_replay 7.4e-9 pu. "
+                  "In the holiday block.",
+    "2021-12-05": "pricing-model cone residual 1.33e-5 against a 1e-5 bound; "
+                  "the exact model's audit passes (cone 1.2e-6, inside the 1e-5 "
+                  "cone bound), every other item at or below 2.8e-9, ac_replay "
+                  "3.3e-9 pu. In the training block.",
+    "2022-11-04": "pricing-model cone residual 1.51e-5 against a 1e-5 bound; "
+                  "the exact model's audit passes (cone 3.3e-7), every other "
+                  "item at or below 8.5e-9, ac_replay 1.9e-9 pu. In the "
+                  "training block.",
+    "2022-12-02": "pricing-model cone residual 6.03e-5 against a 1e-5 bound; "
+                  "the exact model's audit passes (cone 1.8e-7), every other "
+                  "item at or below 1.7e-9, ac_replay 3.7e-9 pu. In the "
+                  "training block.",
+    "2021-12-25": "pricing-model cone residual 1.05e-5 against a 1e-5 bound; "
+                  "the exact model's audit passes (cone 4.0e-7), every other "
+                  "item at or below 2.3e-9, ac_replay 1.7e-9 pu. In the "
+                  "validation block.",
+    "2021-12-08": "pricing-model cone residual 1.15e-5 against a 1e-5 bound; "
+                  "the exact model's audit passes (cone 8.2e-7), every other "
+                  "item at or below 8.4e-10, ac_replay 2.7e-9 pu. In the "
+                  "validation block.",
 }
 
 
 def load(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def flag_values(value):
+    """Every boolean at any depth. A nested false must reach `all_pass`.
+
+    The evidence groups nest at different depths (a check's dict, a per-day
+    record, a per-split comparison), so a two-level walk would silently drop
+    the deepest failures.
+    """
+    if isinstance(value, bool):
+        yield value
+    elif isinstance(value, dict):
+        for item in value.values():
+            yield from flag_values(item)
+    elif isinstance(value, (list, tuple)):
+        for item in value:
+            yield from flag_values(item)
 
 
 def sha(path: Path) -> str:
@@ -56,7 +97,7 @@ def qualification() -> dict:
     exceptions = labelled - settled
     return {
         "days_measured": len(rows),
-        "all_days_measured": len(rows) == 136,
+        "all_days_measured": len(rows) == sum(EXPECTED_COUNTS.values()),
         "smooth_pass": labels["SMOOTH_PASS"],
         "subgradient_pass": labels["SUBGRADIENT_PASS"],
         "nonsmooth_or_failed": labels["NONSMOOTH_OR_FAILED"],
@@ -65,6 +106,26 @@ def qualification() -> dict:
         "settle_qualified_without_label": sorted(settled - labelled),
         "declared_exceptions": sorted(exceptions & DECLARED_EXCEPTIONS.keys()),
         "no_undeclared_exception": not (exceptions - DECLARED_EXCEPTIONS.keys()),
+    }
+
+
+def exceptions() -> dict:
+    """The declared days, checked against their own measurement.
+
+    A declaration is only worth its file: the exact model must audit clean and
+    the nonlinear replay must pass, so the pricing model's cone residual is the
+    one item standing between the day and settlement qualification.
+    """
+    rows = {row["date"]: row for row in load(EXCEPTION_MEASUREMENT)["days"]}
+    return {
+        "measured": sorted(rows),
+        "covers_declared": set(rows) == set(DECLARED_EXCEPTIONS),
+        "pricing_audit_failed": {date: not row["pricing_audit_passed"]
+                                 for date, row in sorted(rows.items())},
+        "exact_audit_passed": {date: row["exact_audit_passed"]
+                               for date, row in sorted(rows.items())},
+        "ac_replay_passed": {date: row["ac_replay_passed"]
+                             for date, row in sorted(rows.items())},
     }
 
 
@@ -111,18 +172,23 @@ def main(argv=None) -> int:
                         help="the full default test suite passed apart from "
                              "the named pre-existing failure")
     parser.add_argument("--tests-summary", default="")
+    parser.add_argument("--manifests", type=Path, default=V7,
+                        help="manifest directory the record is written beside")
+    parser.add_argument("--audit", type=Path, default=AUDIT,
+                        help="the audit summary the acceptance flags read")
     args = parser.parse_args(argv)
+    manifests, audit = args.manifests, args.audit
 
     from run_formal_training import verify
     from checkpoint_loader_v2 import load_checkpoint
 
-    manifest = load(V7 / "formal_training_manifest.json")
-    data_manifest = load(V7 / "formal_training_data_manifest.json")
-    summary = load(REPORT / "audit" / "summary.json")
+    manifest = load(manifests / "formal_training_manifest.json")
+    data_manifest = load(manifests / "formal_training_data_manifest.json")
+    summary = load(audit)
     smoke = load(REPORT / "smoke.json")
     bundle = load_checkpoint(SMOKE_RUN / "final")
 
-    gate = verify(V7)["checks"]
+    gate = verify(manifests)["checks"]
     checks = {
         # The gate already carries the data checks: payload and manifest
         # hashes, split counts, disjointness, the legacy label and the H2
@@ -130,6 +196,7 @@ def main(argv=None) -> int:
         # same file, not a second check.
         "gate": dict(gate),
         "qualification": qualification(),
+        "declared_exceptions_measured": exceptions(),
         "acceptance": acceptance(summary, data_manifest),
         "launcher": launcher(bundle),
         "tests": {
@@ -137,18 +204,15 @@ def main(argv=None) -> int:
             "summary": args.tests_summary or "not recorded",
         },
     }
-    booleans = [value for group in checks.values() for value in group.values()
-                if isinstance(value, bool)]
-    booleans += [value for group in checks.values() for value in group.values()
-                 if isinstance(value, dict)
-                 for value in value.values() if isinstance(value, bool)]
+    booleans = list(flag_values(checks))
     all_pass = bool(booleans) and all(booleans)
 
-    evidence = [V7 / "formal_training_manifest.json",
-                V7 / "formal_training_data_manifest.json",
+    evidence = [manifests / "formal_training_manifest.json",
+                manifests / "formal_training_data_manifest.json",
                 REPORT / "smoke.json",
-                REPORT / "audit" / "summary.json",
+                audit,
                 REPORT / "RESULTS.md",
+                EXCEPTION_MEASUREMENT,
                 *sorted(QUALIFICATION.glob("library_*.json")),
                 SMOKE_ROUND]
     payload = {
@@ -162,7 +226,7 @@ def main(argv=None) -> int:
             "price-date holdout stays sealed; no independent-generalisation "
             "claim"),
         "protocol_version": 7,
-        "candidate": "V7_candidate_004",
+        "candidate": manifest.get("accepted_candidate"),
         "config_sha256": manifest.get("config_sha256"),
         "checks": checks,
         "declared_exceptions": DECLARED_EXCEPTIONS,
@@ -176,24 +240,36 @@ def main(argv=None) -> int:
             "The launcher's reduced-round path is exercised on two training "
             "days; `run_formal_training.py --seed` itself has not started a "
             "formal run, because the status gate is what this record sets.",
-            "The full suite has one pre-existing failure that touches no file "
-            "this protocol pins, and one failure that is the interpreter's "
-            "matplotlib rather than the tree.",
+            "The full suite has one failure, `matplotlib.use` raising in "
+            "`make_rot_comparison_figures` under the energy_env interpreter, "
+            "whose matplotlib is a namespace package with no module: the same "
+            "test passes under the base interpreter, so it is the environment "
+            "rather than the tree.",
+            "The pricing solve retries once at a relaxed barrier tolerance "
+            "when a barrier stops short of its certificate while holding a "
+            "point. On the final sources the 136-day measurement needed no "
+            "retry, while the launcher smoke needed one block in one training "
+            "episode and two in one validation day. The retry is not "
+            "sufficient: a 60-episode run on the same sources lost one of 16 "
+            "evaluated validation days to a pricing solve that stayed at "
+            "Gurobi status 13 after the retry, with its own bounds 1.5e-7 apart "
+            "and the objective within 1.4e-7 of the award's "
+            "(reports/local_da_v7_2026-11-23/MIN_training_report.md).",
             "`wall_clock` is a projection from one measured day, not a "
             "bounded cost.",
         ],
         "evidence": {str(path): sha(path) for path in evidence
                      if path.exists()},
-        "manifest": str(V7 / "formal_training_manifest.json"),
-        "config": str(V7 / "formal_training_config.yaml"),
+        "manifest": str(manifests / "formal_training_manifest.json"),
+        "config": str(manifests / "formal_training_config.yaml"),
         "notes": {
             "split_counts": data_manifest["counts"],
             "h2_opened": data_manifest.get("h2_opened"),
             "h2_use": data_manifest.get("h2_use"),
             "smoke_days": smoke["days"],
-            "dispatch_status": summary["dispatch_status"]},
+            "day_failure": summary.get("day_failure")},
     }
-    out = V7 / "pretraining_validation_results.json"
+    out = manifests / "pretraining_validation_results.json"
     out.write_text(json.dumps(payload, indent=2), encoding="utf-8")
     failed = [key for group, values in checks.items() for key, value in
               values.items() if value is False]

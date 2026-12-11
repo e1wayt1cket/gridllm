@@ -1,0 +1,182 @@
+{
+  "ac_validated_recovery": true,
+  "audit": {
+    "ac": {
+      "converged_periods": 96,
+      "passed": true,
+      "pcc_difference_max_mw": 2.126926634815618e-09,
+      "voltage_difference_max_pu": 1.4802248315959332e-10,
+      "voltage_max_pu": 1.0254003731194687,
+      "voltage_min_pu": 0.9273914093470913
+    },
+    "inverter_circle_violation_max_mva2": 9.644531728802974e-09,
+    "passed": true,
+    "physical": {
+      "bound_violation_max": 6.661338147750939e-16,
+      "complementarity_product_max_mw2": 0.0,
+      "cone_tightness_max_mw2": 9.921485669139862e-08,
+      "p_balance_max_mw": 1.1513753080534558e-09,
+      "passed": true,
+      "q_balance_max_mvar": 1.5345964472313154e-09,
+      "simultaneous_max_mw": 0.0,
+      "soc_energy_recursion_max_mwh": 4.440892098500626e-16,
+      "voltage_drop_max_pu2": 1.4102385925696126e-11
+    },
+    "shed_bound_violation_mw": 0.0
+  },
+  "diagnostic_only": true,
+  "dispatch_status": "OPTIMAL",
+  "external_q_peak_mvar": 0.5,
+  "minimum_lower_bound_pu": 0.9273914147791826,
+  "minimum_status": "OPTIMAL",
+  "mode": "voltage_lower",
+  "pandapower": {
+    "passed": true,
+    "pcc_difference_mw": 9.109895060532835e-10,
+    "period": 43,
+    "time": "10:45",
+    "voltage_difference_max_pu": 3.3702929336243415e-11,
+    "voltage_min_pu": 0.9273914093652642,
+    "weak_bus_one_based": 32
+  },
+  "pcc_peak_mw": 2.8094177356847174,
+  "primary_optimum": 0.004845163793866078,
+  "qualified_for_settlement": false,
+  "used_lower_bound_pu": 0.9273914093877159,
+  "voltage_min_pu": 0.9273914093877152,
+  "voltage_relaxation_pu": 0.0026085852208174165,
+  "weak_points": [
+    {
+      "bus_one_based": 32,
+      "period": 43,
+      "time": "10:45",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 47,
+      "time": "11:45",
+      "voltage_pu": 0.9273914093877159
+    },
+    {
+      "bus_one_based": 32,
+      "period": 48,
+      "time": "12:00",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 49,
+      "time": "12:15",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 50,
+      "time": "12:30",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 51,
+      "time": "12:45",
+      "voltage_pu": 0.9273914093877159
+    },
+    {
+      "bus_one_based": 32,
+      "period": 52,
+      "time": "13:00",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 53,
+      "time": "13:15",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 54,
+      "time": "13:30",
+      "voltage_pu": 0.9273914093877159
+    },
+    {
+      "bus_one_based": 32,
+      "period": 55,
+      "time": "13:45",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 56,
+      "time": "14:00",
+      "voltage_pu": 0.9273914093877159
+    },
+    {
+      "bus_one_based": 32,
+      "period": 57,
+      "time": "14:15",
+      "voltage_pu": 0.9273914093877159
+    },
+    {
+      "bus_one_based": 32,
+      "period": 58,
+      "time": "14:30",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 59,
+      "time": "14:45",
+      "voltage_pu": 0.9273914093877159
+    },
+    {
+      "bus_one_based": 32,
+      "period": 60,
+      "time": "15:00",
+      "voltage_pu": 0.9273914093877159
+    },
+    {
+      "bus_one_based": 32,
+      "period": 61,
+      "time": "15:15",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 62,
+      "time": "15:30",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 63,
+      "time": "15:45",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 64,
+      "time": "16:00",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 65,
+      "time": "16:15",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 66,
+      "time": "16:30",
+      "voltage_pu": 0.9273914093877152
+    },
+    {
+      "bus_one_based": 32,
+      "period": 67,
+      "time": "16:45",
+      "voltage_pu": 0.9273914093877159
+    }
+  ]
+}

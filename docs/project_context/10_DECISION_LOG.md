@@ -169,6 +169,57 @@
 
 ---
 
+## D-014 封存 v7，v8 为当前开发协议
+
+- **日期**：2026-12-02
+- **决定**：v7（`07ab27f7`，`V7_candidate_009`）封存为历史只读，不再作为
+  正式训练目标，也不启动新的 v7 运行。v8（`302fd4c3`，`V8_candidate_001`）
+  设为当前开发协议；它仍是 `PENDING_PRETRAINING_VALIDATION`，
+  `training_readiness_status` 为 null，没有
+  `pretraining_validation_results.json`，因此**不授权正式训练**。v8 源码与
+  清单暂不加入冻结集，开发期可继续修改；达到 GO 后再冻结。
+- **来源**：用户指令（"将v7封存 现在主用v8"），并明确选择治理层主用，而不是
+  正式转正。
+- **影响**：`.claude/rules/training_contract.md`、`CLAUDE.md`、
+  `data_governance.md`、`model_constraints.md` 的 active 集改为 v8；v7 的
+  re-freeze 记录与运行证据保持原样，不追溯修改。封存记录：
+  `reports/audit_remediation_2026-11-15/SUPERSEDE_V7.md`。
+- **未决**：v8 的 pretraining validation、critic 稳定性门槛
+  （`reports/v8/M8_phase4b_acceptance.md` 判 BLOCKED）、以及 M1 的
+  Q-D1…Q-E1 仍未闭环。
+- **状态更新**：本条中「v8 仍是 PENDING、未授权正式训练」的部分已由
+  D-015 取代（2026-12-02 finalize 为 `GO_FORMAL_TRAINING`）。
+
+## D-015 v8 改为 direct MATD3 并授权正式训练
+
+- **日期**：2026-12-02
+- **决定**：v8 正式协议改为 direct MATD3（`V8_candidate_002`，config hash
+  `858a0b9d`）：动作 `storage_quote_direct_v8` 执行规则声明的
+  `[0, 1500]` CNY/MWh 价格带；奖励为当日结算收益（`B`，`gamma = 1.0`），
+  去掉固定 375 参考出清、差分奖励、anchor 与 advantage hinge。manifest 已
+  finalize 为 `GO_FORMAL_TRAINING`，正式训练授权成立；授权不等于启动，
+  本决定不创建任何 run 目录。`V8_candidate_001` 在任何正式运行前作废，其
+  manifest 归档于 `reports/local_da_v8_2026-12-02/v8_candidate_001_manifests/`。
+- **来源**：用户口述（"v8授权正式训练"），并在澄清中选择"改协议为 direct
+  MATD3"，而不是 finalize 现有 gate trainer 候选。
+- **影响**：`.claude/rules/training_contract.md`、`model_constraints.md`、
+  `CLAUDE.md`、`09_CURRENT_STATE.md` 更新为 v8 direct；新增
+  `reports/audit_remediation_2026-11-15/V8_GO_DIRECT.md`；v8 validation 记录
+  由 `tools/make_pretraining_validation_v8.py` 生成。M8 的 critic `FAIL`
+  不是被改判为 PASS，而是由本决定作为残余风险接受，并写入 validation 记录
+  的 `known_gaps`。
+- **后续 re-freeze**：manifest 由 `V8_candidate_002`（`858a0b9d`）换为
+  `V8_candidate_003`（`1e8b9f3b`），原因是 direct 训练器改为在 CUDA 上放置
+  网络与采样批次；奖励、网络、学习率、batch size、探索参数与协议字段均未
+  改变，本决定的授权原样继承，见
+  `reports/audit_remediation_2026-11-15/REFREEZE_V8.md`。
+- **未决**：direct critic 能否把小的报价效应与自身 TD 残差分开仍未测量；
+  600 CNY/MWh 以上的结算资格未测；利润空间未测；M1 的 Q-D1…Q-E1 未闭环；
+  v8 源码由 gate 的 pin 约束，但尚未加入 `.claude/hooks/protect_frozen.py`
+  的编辑时保护（需用户另行指示）。
+
+---
+
 ## 历史决定的索引（不在此重复内容）
 
 以下内容早已生效，**本文件不重述**，只给可核对的位置：
@@ -179,7 +230,7 @@
 | 数据切分、泄漏、H2 封存 | `.claude/rules/data_governance.md` |
 | Episode / 记账 / 冻结接口 | `.claude/rules/model_constraints.md` |
 | 报告的证据词表 | `.claude/rules/reporting.md` |
-| 典型日物理基线（native_peak 3.715 MW + 4×0.4MW） | `TYPICAL_DAY_PHYSICAL_BASELINE.md`、`docs/2026-09-18-scenario-revision.md` |
+| 典型日物理基线（native_peak 3.715 MW + 4×0.4MW） | `docs/archive/TYPICAL_DAY_PHYSICAL_BASELINE.md`、`docs/2026-09-18-scenario-revision.md` |
 | 收口轮裁决与数据边界 | `reports/final_research_summary.md` |
 | 单日诊断算例（负荷日与价格日不必同日） | `reports/single_day_diagnostic_case.md` |
 | v4 冻结与协议变更内容 | `reports/v2_cy_jn_2025/formal_training_v4/phase25_v4_freeze.md` |

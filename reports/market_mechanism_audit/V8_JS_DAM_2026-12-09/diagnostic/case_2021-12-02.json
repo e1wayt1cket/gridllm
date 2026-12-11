@@ -1,0 +1,242 @@
+[
+  {
+    "load_date": "2021-12-02",
+    "price_date": "2025-12-01",
+    "scope": "static 96-period window, truthful quote, one clear",
+    "status": "cleared",
+    "failure": null,
+    "price_status": "OPTIMAL",
+    "price_qualification": "SMOOTH_PASS",
+    "physical_audit": {
+      "p_balance_max_mw": 6.395370899525687e-10,
+      "q_balance_max_mvar": 3.979554463739987e-10,
+      "soc_energy_recursion_max_mwh": 2.858628611601688e-11,
+      "bound_violation_max": 2.0771845354872198e-10,
+      "simultaneous_max_mw": 0.0,
+      "complementarity_product_max_mw2": 0.0,
+      "cone_tightness_max_mw2": 9.044452168871508e-07,
+      "voltage_drop_max_pu2": 3.1755528244998237e-11,
+      "passed": true
+    },
+    "ac_replay": {
+      "passed": true,
+      "converged_periods": 96,
+      "voltage_min_pu": 0.9300000105344824,
+      "voltage_max_pu": 1.0597457878230718,
+      "voltage_difference_max_pu": 1.1967400403989359e-09,
+      "pcc_difference_max_mw": 3.0541049189647396e-08
+    },
+    "seconds": 180.0,
+    "lmp": {
+      "min": 28.614936706483007,
+      "mean": 165.9124838187848,
+      "max": 389.56189726059495
+    },
+    "nodal_raw": {
+      "min": 28.614936706483007,
+      "mean": 165.9124838187848,
+      "max": 389.56189726059495
+    },
+    "nodal_post": {
+      "min": 200.0,
+      "mean": 261.79551826920874,
+      "max": 389.56189726059495
+    },
+    "node_periods_below_floor": 1881,
+    "node_periods_above_ceiling": 0,
+    "secondary": {
+      "triggered": false,
+      "direction": null,
+      "target": null,
+      "replaced_count": 0,
+      "hitting_value": null,
+      "mean_before": 261.1806847880392,
+      "mean_after": 261.1806847880392,
+      "status": "inside_band"
+    },
+    "secondary_band": [
+      234.6,
+      547.4
+    ],
+    "floor": {
+      "ESS9": {
+        "charge_mwh": 1.168241953449726,
+        "charge_mwh_raw_below_floor": 1.1682419534497257,
+        "charge_avg_price_raw": 43.3121386935796,
+        "charge_avg_price_settled": 200.0,
+        "discharge_mwh": 1.5775999894883315,
+        "discharge_avg_price_raw": 352.68009482438515,
+        "discharge_avg_price_settled": 352.68009482438515
+      },
+      "ESS14": {
+        "charge_mwh": 1.1682419275806748,
+        "charge_mwh_raw_below_floor": 1.1682419275806746,
+        "charge_avg_price_raw": 49.1885684553936,
+        "charge_avg_price_settled": 199.99999999999994,
+        "discharge_mwh": 1.577599967669085,
+        "discharge_avg_price_raw": 347.78728091961267,
+        "discharge_avg_price_settled": 347.78728091961267
+      },
+      "ESS17": {
+        "charge_mwh": 1.1222861461471811,
+        "charge_mwh_raw_below_floor": 1.122286146147181,
+        "charge_avg_price_raw": 57.75995562722065,
+        "charge_avg_price_settled": 199.99999999999997,
+        "discharge_mwh": 1.5387029942658592,
+        "discharge_avg_price_raw": 346.42488579463424,
+        "discharge_avg_price_settled": 346.42488579463424
+      },
+      "ESS27": {
+        "charge_mwh": 1.168241956820283,
+        "charge_mwh_raw_below_floor": 1.168241956820283,
+        "charge_avg_price_raw": 51.510080085434296,
+        "charge_avg_price_settled": 200.00000000000003,
+        "discharge_mwh": 1.5775999923250041,
+        "discharge_avg_price_raw": 358.550486654449,
+        "discharge_avg_price_settled": 358.550486654449
+      }
+    },
+    "raw_units": {
+      "ESS9": {
+        "bus": 9,
+        "revenue_cny": 556.3881138876937,
+        "purchase_cny": 50.599057515472886,
+        "net_cash_cny": 505.78905637222084,
+        "degradation_cny": 274.58419429380575,
+        "inventory_change_mwh": -0.6400000001247638,
+        "inventory_value_cny": -176.00000003431003,
+        "economic_payoff_cny": 55.204862044105056,
+        "charge_mwh": 1.168241953449726,
+        "discharge_mwh": 1.5775999894883315
+      },
+      "ESS14": {
+        "bus": 14,
+        "revenue_cny": 548.6692031345001,
+        "purchase_cny": 57.46414802726299,
+        "net_cash_cny": 491.2050551072371,
+        "degradation_cny": 274.58418952497595,
+        "inventory_change_mwh": -0.6400000002077184,
+        "inventory_value_cny": -176.00000005712258,
+        "economic_payoff_cny": 40.62086552513858,
+        "charge_mwh": 1.1682419275806748,
+        "discharge_mwh": 1.577599967669085
+      },
+      "ESS17": {
+        "bus": 17,
+        "revenue_cny": 533.045009060412,
+        "purchase_cny": 64.82319800250565,
+        "net_cash_cny": 468.22181105790634,
+        "degradation_cny": 266.09891404130406,
+        "inventory_change_mwh": -0.6400000002027019,
+        "inventory_value_cny": -176.00000005574302,
+        "economic_payoff_cny": 26.122896960859265,
+        "charge_mwh": 1.1222861461471811,
+        "discharge_mwh": 1.5387029942658592
+      },
+      "ESS27": {
+        "bus": 27,
+        "revenue_cny": 565.6492449941852,
+        "purchase_cny": 60.17623675497725,
+        "net_cash_cny": 505.47300823920796,
+        "degradation_cny": 274.5841949145287,
+        "inventory_change_mwh": -0.6400000001071908,
+        "inventory_value_cny": -176.0000000294775,
+        "economic_payoff_cny": 54.88881329520174,
+        "charge_mwh": 1.168241956820283,
+        "discharge_mwh": 1.5775999923250041
+      }
+    },
+    "settled_units": {
+      "ESS9": {
+        "bus": 9,
+        "revenue_cny": 556.3881138876937,
+        "purchase_cny": 233.64839068994516,
+        "net_cash_cny": 322.7397231977486,
+        "degradation_cny": 274.58419429380575,
+        "inventory_change_mwh": -0.6400000001247638,
+        "inventory_value_cny": -176.00000003431003,
+        "economic_payoff_cny": -127.84447113036717,
+        "charge_mwh": 1.168241953449726,
+        "discharge_mwh": 1.5775999894883315
+      },
+      "ESS14": {
+        "bus": 14,
+        "revenue_cny": 548.6692031345001,
+        "purchase_cny": 233.64838551613494,
+        "net_cash_cny": 315.0208176183652,
+        "degradation_cny": 274.58418952497595,
+        "inventory_change_mwh": -0.6400000002077184,
+        "inventory_value_cny": -176.00000005712258,
+        "economic_payoff_cny": -135.56337196373335,
+        "charge_mwh": 1.1682419275806748,
+        "discharge_mwh": 1.577599967669085
+      },
+      "ESS17": {
+        "bus": 17,
+        "revenue_cny": 533.045009060412,
+        "purchase_cny": 224.45722922943622,
+        "net_cash_cny": 308.58777983097576,
+        "degradation_cny": 266.09891404130406,
+        "inventory_change_mwh": -0.6400000002027019,
+        "inventory_value_cny": -176.00000005574302,
+        "economic_payoff_cny": -133.5111342660713,
+        "charge_mwh": 1.1222861461471811,
+        "discharge_mwh": 1.5387029942658592
+      },
+      "ESS27": {
+        "bus": 27,
+        "revenue_cny": 565.6492449941852,
+        "purchase_cny": 233.6483913640566,
+        "net_cash_cny": 332.00085363012863,
+        "degradation_cny": 274.5841949145287,
+        "inventory_change_mwh": -0.6400000001071908,
+        "inventory_value_cny": -176.0000000294775,
+        "economic_payoff_cny": -118.58334131387758,
+        "charge_mwh": 1.168241956820283,
+        "discharge_mwh": 1.5775999923250041
+      }
+    },
+    "legality": {
+      "ESS9": {
+        "truthful_min_discharge_gt_max_charge": false,
+        "declared_quantity_below_25pct_rated": false,
+        "positive_leg_below_25pct_rated": true,
+        "simultaneous_max_mw": 0.0,
+        "terminal_soc": 0.10000000000379286,
+        "initial_soc": 0.5,
+        "transitions": 30,
+        "cycles": 0.8580756071681429
+      },
+      "ESS14": {
+        "truthful_min_discharge_gt_max_charge": false,
+        "declared_quantity_below_25pct_rated": false,
+        "positive_leg_below_25pct_rated": true,
+        "simultaneous_max_mw": 0.0,
+        "terminal_soc": 0.09999999999453277,
+        "initial_soc": 0.5,
+        "transitions": 21,
+        "cycles": 0.8580755922655499
+      },
+      "ESS17": {
+        "truthful_min_discharge_gt_max_charge": false,
+        "declared_quantity_below_25pct_rated": false,
+        "positive_leg_below_25pct_rated": false,
+        "simultaneous_max_mw": 0.0,
+        "terminal_soc": 0.10000000003970987,
+        "initial_soc": 0.5,
+        "transitions": 15,
+        "cycles": 0.8315591063790752
+      },
+      "ESS27": {
+        "truthful_min_discharge_gt_max_charge": false,
+        "declared_quantity_below_25pct_rated": false,
+        "positive_leg_below_25pct_rated": true,
+        "simultaneous_max_mw": 0.0,
+        "terminal_soc": 0.09999999998737646,
+        "initial_soc": 0.5,
+        "transitions": 19,
+        "cycles": 0.8580756091079023
+      }
+    }
+  }
+]

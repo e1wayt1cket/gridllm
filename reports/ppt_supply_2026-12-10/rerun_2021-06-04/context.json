@@ -1,0 +1,30 @@
+{
+  "bid_price_bounds": "0..600 CNY/MWh research interval, not verified Jiangsu formal limits",
+  "generator_q_limits_mvar": 0.0,
+  "library": "candidate_days_v3_2026-11-17",
+  "load_date": "2021-06-04",
+  "network": "Native case33bw R/X, slack 1.0 pu, no thermal rating inference",
+  "price_date": "2025-06-02",
+  "price_unit_status": "Historical inferred CNY/MWh; not externally confirmed",
+  "q_basis": "Library's own Q = 0.6190 P at PF 0.8503",
+  "quote_reference": "zero-price, full-quantity reference",
+  "reactive_support_mvar": [
+    [
+      17,
+      1.0
+    ],
+    [
+      31,
+      0.5
+    ],
+    [
+      32,
+      1.0
+    ]
+  ],
+  "reactive_support_price": "No price is declared for reactive power, so the clearing objective treats it as free",
+  "renewables": "Existing synthetic profile formulas; PV .3 MW at 21/23, wind 1 MW at 30; clipped to declared nameplate",
+  "scenario_kind": "Cross-year perfect-forecast research diagnostic",
+  "terminal_soc": "free",
+  "thermal_limits_qualified": false
+}

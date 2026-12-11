@@ -1,0 +1,5 @@
+{
+  "allow_emergency_shedding": false,
+  "label": "all_zero_quantity",
+  "terminal_soc_equal": false
+}

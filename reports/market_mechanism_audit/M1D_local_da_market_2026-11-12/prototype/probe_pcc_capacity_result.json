@@ -1,0 +1,82 @@
+{
+  "pair": {
+    "pair_key": "2022-07-23|2025-07-13",
+    "load_date": "2022-07-23",
+    "price_date": "2025-07-13"
+  },
+  "voll": 1500.0,
+  "records": [
+    {
+      "pcc_cap_mw": null,
+      "periods_at_cap": 0,
+      "pcc_import_max": 7.280159887668672,
+      "lmp_max": 233.5040027058103,
+      "lmp_mean": 122.29933259158248,
+      "swing_vs_external_max": 5.994077909120392,
+      "total_unserved_mwh": 8.550589596316996e-07,
+      "storage_discharge_mwh": 11.466908341265393,
+      "storage_charge_mwh": 10.765251072442293,
+      "cash_total": 1375.457615043308
+    },
+    {
+      "pcc_cap_mw": 8.0,
+      "periods_at_cap": 0,
+      "pcc_import_max": 7.280150897365813,
+      "lmp_max": 233.50734039502657,
+      "lmp_mean": 122.3338722734273,
+      "swing_vs_external_max": 6.014423120956366,
+      "total_unserved_mwh": 1.443791591910396e-07,
+      "storage_discharge_mwh": 11.466881265204375,
+      "storage_charge_mwh": 10.765218887657372,
+      "cash_total": 1374.4846088344138
+    },
+    {
+      "pcc_cap_mw": 6.0,
+      "periods_at_cap": 6,
+      "pcc_import_max": 5.999999994003625,
+      "lmp_max": 233.50564673148176,
+      "lmp_mean": 126.39359840647276,
+      "swing_vs_external_max": 103.14982353455261,
+      "total_unserved_mwh": 5.36843400441916e-07,
+      "storage_discharge_mwh": 11.065604012706043,
+      "storage_charge_mwh": 10.291120056286179,
+      "cash_total": 1227.639830952598
+    },
+    {
+      "pcc_cap_mw": 5.0,
+      "periods_at_cap": 25,
+      "pcc_import_max": 4.9999999984817,
+      "lmp_max": 233.50812247777458,
+      "lmp_mean": 140.21217168087037,
+      "swing_vs_external_max": 129.85630432659352,
+      "total_unserved_mwh": 1.7024295698582279e-07,
+      "storage_discharge_mwh": 10.128066197936255,
+      "storage_charge_mwh": 9.18344305200485,
+      "cash_total": 733.8200923988546
+    },
+    {
+      "pcc_cap_mw": 4.0,
+      "periods_at_cap": 51,
+      "pcc_import_max": 3.999999999725203,
+      "lmp_max": 233.50849591888587,
+      "lmp_mean": 159.1536428632396,
+      "swing_vs_external_max": 156.84431500941653,
+      "total_unserved_mwh": 2.4667026925745572e-08,
+      "storage_discharge_mwh": 6.940862211029787,
+      "storage_charge_mwh": 5.41784287644215,
+      "cash_total": 594.6465529528839
+    },
+    {
+      "pcc_cap_mw": 3.5,
+      "periods_at_cap": 94,
+      "pcc_import_max": 3.5000000035150283,
+      "lmp_max": 1500.0002583674664,
+      "lmp_mean": 1376.0423290956812,
+      "swing_vs_external_max": 1470.0001753142494,
+      "total_unserved_mwh": 3.5697687312389172,
+      "storage_discharge_mwh": 5.88275820949234,
+      "storage_charge_mwh": 4.167719976684433,
+      "cash_total": 3963.9526578500427
+    }
+  ]
+}

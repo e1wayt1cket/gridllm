@@ -32,7 +32,8 @@ import torch
 import grid  # noqa: F401  ortools must load before pandas on this platform
 from local_da_audit import SCREEN
 from local_da_days import LIBRARY, load_pair, train_pairs
-from rl_da_env import N_BLOCKS, EpisodeClearingError, LocalDABiddingEnv
+from rl_da_env import (GAP_TOLERANCE, N_BLOCKS, EpisodeClearingError,
+                       LocalDABiddingEnv)
 from rl_da_gate_v7 import DAGateTrainerV7, DAV7ExperimentConfig
 from run_local_da import PRICE_CURVES
 
@@ -48,6 +49,29 @@ def now() -> str:
 
 def sha(path: Path) -> str:
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def json_safe(value):
+    """Non-finite floats as None, so every record stays valid JSON.
+
+    A validation round with no cleared day scores `-inf`; written verbatim it
+    is `-Infinity`, which a strict reader rejects and which no consumer can
+    compare against.
+    """
+    if isinstance(value, dict):
+        return {key: json_safe(item) for key, item in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [json_safe(item) for item in value]
+    if isinstance(value, (float, np.floating)) and not math.isfinite(value):
+        return None
+    return value
+
+
+def write_json(path: Path, payload) -> None:
+    Path(path).write_text(
+        json.dumps(json_safe(payload), indent=2, default=str,
+                   allow_nan=False),
+        encoding="utf-8")
 
 
 def bundle_data() -> dict:
@@ -76,12 +100,33 @@ def code_revision() -> str:
 # Stop rule. The same functions `train_da_gate` freezes; a partial round
 # never satisfies the round floor, and the cap permits `max_rounds` rounds.
 # ----------------------------------------------------------------------
+def selection_key(row: dict) -> tuple:
+    """Rank a validation round by its worst-case mean over the block.
+
+    An aborted day contributes no value to the cleared-day mean, so two rounds
+    with different abort counts are not directly comparable. `evaluate` charges
+    each aborted day at the round's own worst cleared delta on the full day
+    count, and this key ranks on that. The abort count is a tie-break only: a
+    lexicographic "fewest aborts first" rule let a round that aborts one day
+    outrank a round hundreds of CNY/day better on every day both of them
+    cleared. A record written before the worst-case metric existed, and one
+    read back from disk with a `null` score, fall back to the cleared-day mean
+    and are ranked below any scored round when it is absent.
+    """
+    score = row.get("worst_case_mean_fleet_delta")
+    if score is None:
+        score = row.get("mean_fleet_delta", row.get("value"))
+    score = -math.inf if score is None else float(score)
+    aborted = row.get("aborted_days")
+    aborted = math.inf if aborted is None else float(aborted)
+    return (-score, aborted)
+
+
 def no_improvement_streak(evaluations: Sequence[dict]) -> int:
     if not evaluations:
         return 0
-    best_idx = max(range(len(evaluations)),
-                   key=lambda i: evaluations[i].get("mean_fleet_delta",
-                                                    -math.inf))
+    best_idx = min(range(len(evaluations)),
+                   key=lambda i: selection_key(evaluations[i]))
     return len(evaluations) - 1 - best_idx
 
 
@@ -117,12 +162,29 @@ def round_cap_reached(round_idx: int, max_rounds: int) -> bool:
 
 
 def resume_rule_checks(saved: dict, patience: int, min_rounds: int,
-                       max_rounds: int) -> dict:
+                       max_rounds: int, exposures: int, max_episodes: int,
+                       seconds: float) -> dict:
+    """Every bound a resume restores instead of re-reading, plus the env."""
     return {
         "early_stop_patience": saved.get("early_stop_patience") == patience,
         "min_rounds": saved.get("min_rounds") == min_rounds,
         "max_rounds": saved.get("max_rounds") == max_rounds,
+        "exposures": saved.get("exposures") == exposures,
+        "max_episodes": saved.get("max_episodes") == max_episodes,
+        "seconds": saved.get("env", {}).get("seconds") == seconds,
     }
+
+
+def budget_problems(min_rounds: int, max_rounds: int, exposures: int) -> list:
+    """The contract's round rules, checked before a directory is created."""
+    problems = []
+    if min_rounds < 1:
+        problems.append("min_rounds must be at least 1")
+    if exposures < min_rounds:
+        problems.append("exposures must be at least min_rounds")
+    if max_rounds and not (min_rounds <= exposures <= max_rounds):
+        problems.append("rounds must satisfy min_rounds <= exposures <= max_rounds")
+    return problems
 
 
 # ----------------------------------------------------------------------
@@ -176,17 +238,34 @@ def eval_day(trainer, env, pair) -> dict:
         return {"pair_id": pair_id, "status": "aborted", "failure": failure,
                 "G_policy": None, "G_b1": None, "delta": None,
                 "delta_fleet": None, "soc_min": None, "soc_max": None,
-                "gap_solved_blocks": env.gap_solved_blocks}
+                "gap_solved_blocks": env.gap_solved_blocks,
+                "price_retried_blocks": env.price_retried_blocks}
     delta = {nm: policy[nm] - baseline[nm] for nm in trainer.agent_names}
     return {"pair_id": pair_id, "status": "cleared", "failure": "",
             "G_policy": policy, "G_b1": baseline, "delta": delta,
             "delta_fleet": float(sum(delta.values())),
             "soc_min": soc_min, "soc_max": soc_max,
-            "gap_solved_blocks": env.gap_solved_blocks}
+            "gap_solved_blocks": env.gap_solved_blocks,
+            "price_retried_blocks": env.price_retried_blocks}
+
+
+def worst_case_mean(fleet: Sequence[float], aborted: int,
+                    n_days: int) -> float:
+    """Block mean with every aborted day carried at the worst cleared delta."""
+    if not fleet:
+        return -math.inf
+    return float((sum(fleet) + float(np.min(fleet)) * aborted) / n_days)
 
 
 def evaluate(trainer, env, pairs: Sequence[dict]) -> dict:
-    """Mean fleet delta over the days that cleared; aborted days are counted."""
+    """Mean fleet delta over the days that cleared; aborted days are counted.
+
+    `worst_case_mean_fleet_delta` carries every aborted day at this round's own
+    worst cleared delta over the whole validation block, so a round that fails
+    to deliver a day is still charged for it on the same day count as every
+    other round. It is the ranking metric; `mean_fleet_delta` stays the
+    measured one.
+    """
     days = [eval_day(trainer, env, pair) for pair in pairs]
     units = trainer.agent_names
     cleared = [day for day in days if day["status"] == "cleared"]
@@ -195,6 +274,8 @@ def evaluate(trainer, env, pairs: Sequence[dict]) -> dict:
         "days": days,
         "aborted_days": len(days) - len(cleared),
         "mean_fleet_delta": float(np.mean(fleet)) if fleet else -math.inf,
+        "worst_case_mean_fleet_delta": worst_case_mean(
+            fleet, len(days) - len(cleared), len(days)),
         "median_fleet_delta": float(np.median(fleet)) if fleet else -math.inf,
         "mean_delta_by_unit": {nm: (float(np.mean([d["delta"][nm]
                                                    for d in cleared]))
@@ -234,6 +315,12 @@ def main(argv: Sequence[str] | None = None) -> int:
                         help="per-window solver limit, from the frozen config")
     args = parser.parse_args(argv)
 
+    problems = budget_problems(args.min_rounds, args.max_rounds,
+                               args.exposures)
+    if problems:
+        print("refused: " + "; ".join(problems), file=sys.stderr)
+        return 3
+
     run_dir = RUNS / args.run_id
     snap_dir = SNAPSHOTS / args.run_id
     populated = run_dir.exists() and any(run_dir.iterdir())
@@ -251,7 +338,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         saved_manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         mismatches = [key for key, ok in resume_rule_checks(
             saved_manifest, args.early_stop_patience, args.min_rounds,
-            args.max_rounds).items() if not ok]
+            args.max_rounds, args.exposures, args.max_episodes,
+            args.seconds).items() if not ok]
         if mismatches:
             print("refused: the stop rule differs from the started run: "
                   + ", ".join(mismatches), file=sys.stderr)
@@ -313,19 +401,19 @@ def main(argv: Sequence[str] | None = None) -> int:
         "screen": SCREEN,
         "config_sha256": config_hash,
         "experiment": trainer.experiment.as_dict(),
-        "env": {"name": ENV_NAME, "blocks": N_BLOCKS},
+        "env": {"name": ENV_NAME, "blocks": N_BLOCKS,
+                "seconds": args.seconds, "gap_tolerance": GAP_TOLERANCE},
         "code_revision": code_revision(),
         "started": saved_manifest.get("started") or now(),
         "stopped": None,
         "best": saved_manifest.get("best") or {"value": -math.inf,
+                                               "aborted_days": math.inf,
                                                "round": -1,
                                                "checkpoint": ""},
         "resume": {"resumed": bool(resume_from),
                    "from_episode": (resume_from or {}).get("resume_episode")},
     }
-    (run_dir / "run_manifest.json").write_text(
-        json.dumps(manifest_provenance, indent=2, default=str),
-        encoding="utf-8")
+    write_json(run_dir / "run_manifest.json", manifest_provenance)
 
     best = dict(manifest_provenance["best"])
     episode = trainer.episodes
@@ -336,7 +424,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     started = time.monotonic()
     episode_fields = ["episode", "round", "status", "failure", "pair_id",
                       "delta_fleet", "updates", "total_steps",
-                      "anchor_weight", "gap_solved_blocks"]
+                      "anchor_weight", "gap_solved_blocks",
+                      "price_retried_blocks"]
     for nm in trainer.agent_names:
         episode_fields += [f"reward_{nm}", f"soc_end_{nm}"]
 
@@ -362,18 +451,20 @@ def main(argv: Sequence[str] | None = None) -> int:
             start = (resume_from["resume_episode"] % order_size
                      if resume_from else 0)
             for pair in order[start:]:
-                if episode >= budget:
+                if trainer.episodes >= budget:
                     break
                 try:
                     out = trainer.train_day(env, pair)
                 except EpisodeClearingError as error:
                     # The episode is atomic: a window the market cannot clear
                     # leaves the buffer untouched and the day is recorded, not
-                    # retried. Three in a row means the data or the mechanism
-                    # is broken, not the day.
+                    # retried. An attempt consumes its slot whether or not it
+                    # clears, and `train_day` has already counted it. Three in
+                    # a row means the data or the mechanism is broken, not the
+                    # day.
+                    episode = trainer.episodes
                     consecutive_clearing_failures += 1
                     aborted_days += 1
-                    episode += 1
                     write_episode({
                         "episode": episode, "round": rounds,
                         "status": "aborted", "failure": str(error),
@@ -381,7 +472,8 @@ def main(argv: Sequence[str] | None = None) -> int:
                         "delta_fleet": "", "updates": trainer.updates,
                         "total_steps": trainer.total_steps,
                         "anchor_weight": "",
-                        "gap_solved_blocks": env.gap_solved_blocks})
+                        "gap_solved_blocks": env.gap_solved_blocks,
+                        "price_retried_blocks": env.price_retried_blocks})
                     log(f"ep {episode}/{budget} r{rounds} aborted: {error} "
                         f"({consecutive_clearing_failures} consecutive)")
                     if consecutive_clearing_failures >= 3:
@@ -390,7 +482,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                             "stops") from error
                     continue
                 consecutive_clearing_failures = 0
-                episode += 1
+                episode = trainer.episodes
                 row = {"episode": episode, "round": rounds, "status": "cleared",
                        "failure": "", "pair_id": out["pair_id"],
                        "delta_fleet": float(sum(
@@ -399,7 +491,8 @@ def main(argv: Sequence[str] | None = None) -> int:
                        "updates": trainer.updates,
                        "total_steps": trainer.total_steps,
                        "anchor_weight": out["anchor_weight"],
-                       "gap_solved_blocks": env.gap_solved_blocks}
+                       "gap_solved_blocks": env.gap_solved_blocks,
+                       "price_retried_blocks": env.price_retried_blocks}
                 for nm, values in out["per_block"].items():
                     row[f"reward_{nm}"] = float(np.sum(values))
                     row[f"soc_end_{nm}"] = out["soc_end"][nm]
@@ -415,24 +508,28 @@ def main(argv: Sequence[str] | None = None) -> int:
             validation_rows.update({"round": round_idx, "episode": episode,
                                     "timestamp": now()})
             evaluations.append(validation_rows)
-            (run_dir / "eval_history.json").write_text(
-                json.dumps(evaluations, indent=2, default=str),
-                encoding="utf-8")
+            write_json(run_dir / "eval_history.json", evaluations)
             checkpoint = trainer.save(
                 run_dir, level="resume", dataset=ENV_NAME, seed=args.seed,
                 config_hash_value=config_hash, code_revision=code_revision(),
                 exposure_log=str(run_dir / "exposure.json"),
                 eval_provenance=str(run_dir / "eval_history.json"))
-            (snap_dir / f"round_{round_idx:03d}.json").write_text(
-                json.dumps({"round": round_idx, "episode": episode,
-                            "checkpoint": str(checkpoint),
-                            "validation": validation_rows,
-                            "timestamp": now()}, indent=2, default=str),
-                encoding="utf-8")
+            write_json(snap_dir / f"round_{round_idx:03d}.json",
+                       {"round": round_idx, "episode": episode,
+                        "checkpoint": str(checkpoint),
+                        "validation": validation_rows,
+                        "timestamp": now()})
             log(f"val r{round_idx}: mean fleet delta="
                 f"{validation_rows['mean_fleet_delta']:.1f}")
-            if validation_rows["mean_fleet_delta"] > best["value"]:
-                best = {"value": validation_rows["mean_fleet_delta"],
+            candidate = {"value": validation_rows["mean_fleet_delta"],
+                         "aborted_days": validation_rows["aborted_days"],
+                         "worst_case_mean_fleet_delta":
+                             validation_rows["worst_case_mean_fleet_delta"]}
+            if selection_key(candidate) < selection_key(best):
+                best = {"value": candidate["value"],
+                        "aborted_days": candidate["aborted_days"],
+                        "worst_case_mean_fleet_delta":
+                            candidate["worst_case_mean_fleet_delta"],
                         "round": round_idx,
                         "checkpoint": str(trainer.save(
                             run_dir / "best", level="resume",
@@ -442,7 +539,9 @@ def main(argv: Sequence[str] | None = None) -> int:
                             exposure_log=str(run_dir / "best/exposure.json"),
                             eval_provenance=str(
                                 run_dir / "eval_history.json")))}
-                log(f"new best {best['value']:.1f} round={round_idx}")
+                log(f"new best mean={best['value']:.1f} "
+                    f"worst-case={best['worst_case_mean_fleet_delta']:.1f} "
+                    f"aborted={best['aborted_days']} round={round_idx}")
             rounds = round_idx
             if should_early_stop(round_idx, evaluations,
                                  args.early_stop_patience, args.min_rounds):
@@ -469,9 +568,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             "best": best,
             "final_checkpoint": str(final),
         })
-        (run_dir / "run_manifest.json").write_text(
-            json.dumps(manifest_provenance, indent=2, default=str),
-            encoding="utf-8")
+        write_json(run_dir / "run_manifest.json", manifest_provenance)
         log(f"stop {stop_reason} episodes={episode} aborted={aborted_days} "
             f"best={best['value']:.1f}")
     print(json.dumps({"run_dir": str(run_dir), "episodes": episode,

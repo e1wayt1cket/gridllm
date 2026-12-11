@@ -1,0 +1,158 @@
+{
+  "all_pass": true,
+  "training_readiness_status": "GO_FORMAL_TRAINING",
+  "scope": "formal training under protocol_version 8, direct MATD3 on the settled day payoff, on the 90-day training block of the frozen library; Test and holiday are legacy-seen and never enter training or model selection; the H2 price-date holdout is open for price-date adaptation only; no independent-generalisation claim",
+  "protocol_version": 8,
+  "candidate": "V8_candidate_002",
+  "config_sha256": "858a0b9dad87d5936843ce3f602ff01dc2e40be3a7b5e4a3686fb9c51603d2fe",
+  "checks": {
+    "gate": {
+      "data_payload_matches": true,
+      "code_sources_match": true,
+      "code_tests_match": true,
+      "config_hash_matches": true,
+      "data_manifest_hash_matches": true,
+      "code_manifest_hash_matches": true,
+      "budget_contract_ok": true,
+      "library_counts": true,
+      "all_disjoint": true,
+      "legacy_label_declared": true,
+      "h2_declared": true,
+      "all_pass": true
+    },
+    "direct_update_path": {
+      "all_checks": true,
+      "checks": {
+        "buffer_at_least_256": true,
+        "critic_updates_positive": true,
+        "actor_updates_positive": true,
+        "losses_finite": true,
+        "grads_finite": true,
+        "td_target_finite": true,
+        "online_moved": true,
+        "targets_moved": true,
+        "target_soft_update_formula": true,
+        "replay_shapes_ok": true,
+        "replay_within_bounds": true,
+        "replay_matches_cleared": true
+      }
+    },
+    "direct_day_ledger": {
+      "all_checks": true,
+      "checks": {
+        "blocks_in_order": true,
+        "twenty_four_blocks": true,
+        "buffer_len_24": true,
+        "done_last_only": true,
+        "reward_equals_payoff": true,
+        "ledger_identity_per_block": true,
+        "degradation_matches": true,
+        "throughput_matches": true,
+        "inventory_formula": true,
+        "inventory_once_at_last_block": true,
+        "day_ledger_equals_training_return": true
+      }
+    },
+    "direct_pairs_plumbing": {
+      "days": 1,
+      "all_arms_cleared": true
+    },
+    "quote_diagnostics": {
+      "units": 4,
+      "records": 96,
+      "complete": true
+    },
+    "clearing_qualification_inherited": {
+      "shared_sources": [
+        "local_da_clearing.py",
+        "local_da_days.py",
+        "local_da_contracts.py",
+        "local_da_accounting.py",
+        "local_da_operating.py",
+        "run_local_da.py"
+      ],
+      "shared_sources_identical": true,
+      "days_measured": 136,
+      "all_days_measured": true,
+      "no_undeclared_exception": true,
+      "declared_exceptions_measured": true,
+      "declared_exceptions_exact_audit": true,
+      "declared_exceptions_ac_replay": true
+    },
+    "tests": {
+      "full_default_suite": true,
+      "summary": "1765 passed, 59 deselected in 923.88s, exit 0; log reports/local_da_v8_2026-12-02/pytest_full_direct.log"
+    }
+  },
+  "known_gaps": [
+    {
+      "id": "critic-quote-stability",
+      "verdict": "FAIL",
+      "evidence": "reports/v8/M8_phase4b_acceptance.md section 2.2",
+      "carried": "the gate trainer's critic cannot stably separate the adjacent quotes 325/375/484 on a supervised fit; the direct protocol removes the differential reward but not the critic architecture, so the same instability is unmeasured here, not disproved",
+      "authority": "user decision D-015: authorise anyway"
+    },
+    {
+      "id": "settlement-qualification-above-600",
+      "verdict": "NOT_TESTED",
+      "evidence": "reports/local_da_v7_2026-11-23/qualification_cone_tol",
+      "carried": "the 136-day qualification measured quotes inside the v7 0-600 band; the v8 execution band is 0-1500 and the shared clearing sources are byte-identical, so the measured range carries and the extension does not"
+    },
+    {
+      "id": "profit-space",
+      "verdict": "NOT_TESTED",
+      "evidence": "reports/v8/D_direct_matd3_design.md section Risks",
+      "carried": "no run measures whether direct MATD3 earns more than the baselines; the measured fleet headroom is +9.3/+8.6 CNY/day for fixed-375 over truthful"
+    },
+    {
+      "id": "kpi-equality",
+      "verdict": "NOT_TESTED",
+      "evidence": "reports/v8/D_direct_matd3_design.md NOT_TESTED",
+      "carried": "the training ledger is the rolling-window settlement; counterfactual_eval clears the whole day once; the two are not claimed to agree"
+    },
+    {
+      "id": "learned-policy-diagnostics",
+      "verdict": "NOT_TESTED",
+      "evidence": "reports/v8/D_direct_matd3_design.md NOT_TESTED",
+      "carried": "quote diagnostics were read on an untrained actor; whether quotes collapse after training is what the first formal seed answers"
+    },
+    {
+      "id": "formal-run",
+      "verdict": "NOT_TESTED",
+      "evidence": "no v8 run directory exists",
+      "carried": "this record authorises a launch; it is not one"
+    }
+  ],
+  "residual_risks": [
+    "The load is 2022 metered and the price is a 2025 Jiangnan curve: a cross-year controlled simulation, not same-period settlement.",
+    "The cone bound is 1e-5, looser than the 1e-6 it replaced; a measured limit, not a proof that no clearance is a relaxation.",
+    "A day that fails CLEAR_UNPROVEN can take minutes of retries; the training order keeps it, so a formal seed pays that cost.",
+    "One seed at a time: each seed holds its own buffer, networks and solver process.",
+    "A populated run directory for the same id is a refusal, not a prompt to delete."
+  ],
+  "user_decisions": {
+    "D-015": "the user authorised formal training under the direct MATD3 protocol on 2026-12-02, with M8's critic FAIL recorded as an accepted residual risk"
+  },
+  "evidence": {
+    "reports\\v2_cy_jn_2025\\formal_training_v8\\formal_training_manifest.json": "41e357c2aafccfb543fe9bddf31a8c936a6636a32a4a5ba26b19939ae442001b",
+    "reports\\v2_cy_jn_2025\\formal_training_v8\\formal_training_data_manifest.json": "62b526fcba6a96413418f703da4ebf5dff55aa65293ee15980c742e73efb4716",
+    "reports\\v8\\direct_update_gate.json": "63c7b5248b372aa9b63c6fc5a890a12b9922455410975d5235113510000367a4",
+    "reports\\v8\\direct_day_ledger.json": "ae1ca38a9574f85a0aca184059320129f229af2faf9e95fe8b644f7dbe84a092",
+    "reports\\v8\\direct_pairs_plumbing.json": "0e605f1c9475f5fd1e8778744bd5bbbd070dea6310e0144047749ea158960eac",
+    "reports\\v8\\quote_diagnostics_smoke.json": "1f130e5d37c5e66ef296a7a2a8cffb1453d9eb81007fbff751c81b61149ca750",
+    "reports\\v8\\M8_phase4b_acceptance.md": "8c1382862020734730c5e8766d73d8662030ef7ca08f47cbd411ea4ceebf501c",
+    "reports\\v8\\D_direct_matd3_design.md": "04f32e4e1f95edf67211cecbeb7c21a16f941180947ca1042a50c529045cc3c3"
+  },
+  "manifest": "reports\\v2_cy_jn_2025\\formal_training_v8\\formal_training_manifest.json",
+  "config": "reports\\v2_cy_jn_2025\\formal_training_v8\\formal_training_config.yaml",
+  "notes": {
+    "split_counts": {
+      "holiday": 10,
+      "test": 18,
+      "train": 90,
+      "validation": 18
+    },
+    "h2_opened": true,
+    "h2_use": "price-date adaptation only: the 40 unpaired 2025 price dates the H2 definition enumerates also entered training, so no result supports joint source-load generalisation"
+  }
+}

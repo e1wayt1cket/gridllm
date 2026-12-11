@@ -1,0 +1,15 @@
+{
+  "case": "all_zero_quantity",
+  "conflict": {
+    "iis_minimal": false,
+    "linear_count": 77,
+    "quadratic_count": 0,
+    "voltage_lower_buses_one_based": [
+      32
+    ]
+  },
+  "mode": "snapshot",
+  "mutual_exclusion_relaxed": true,
+  "original_status": "NUMERIC",
+  "status": "INFEASIBLE"
+}

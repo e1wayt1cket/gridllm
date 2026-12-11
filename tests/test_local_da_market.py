@@ -11,7 +11,7 @@ from local_da_contracts import (DayAheadInput, GATEWAY_IMPORT_LIMIT_MW, Generato
                                 validate_day)
 from local_da_accounting import ac_replay, physical_audit, settle_day
 from local_da_clearing import (ClearingModel, choose_directions, clear_day,
-                               qualification_label)
+                               price_retry_needed, qualification_label)
 
 
 def small_day(periods=2, *, storage=True):
@@ -66,10 +66,24 @@ class ContractTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 validate_day(replace(day, bids={"ESS": bid}))
 
-    def test_idle_direction_always_opens_one_leg(self):
-        direction, idle = choose_directions({"charge": {"ESS": np.array([0., .2, 0.])},
-                                             "discharge": {"ESS": np.array([0., 0., .2])}})
-        np.testing.assert_array_equal(direction["ESS"], [1, 1, -1])
+    def test_only_a_priced_stall_with_a_point_is_retried(self):
+        from gurobipy import GRB
+        stalled = dict(prices=True, exact=False, status=GRB.SUBOPTIMAL,
+                       solution_count=1)
+        self.assertTrue(price_retry_needed(**stalled))
+        # Nothing to re-optimize from, a certificate already reached, and the
+        # dispatch's own binary model are not stalls of the pricing solve.
+        for change in ({"solution_count": 0}, {"status": GRB.OPTIMAL},
+                       {"exact": True}, {"prices": False}):
+            self.assertFalse(price_retry_needed(**{**stalled, **change}))
+
+    def test_an_idle_period_can_close_both_legs(self):
+        # The pricing construction closes both legs where the award used
+        # neither, so the price is the award's own marginal price.
+        direction, idle = choose_directions(
+            {"charge": {"ESS": np.array([0., .2, 0.])},
+             "discharge": {"ESS": np.array([0., 0., .2])}}, idle_direction=0)
+        np.testing.assert_array_equal(direction["ESS"], [0, 1, -1])
         np.testing.assert_array_equal(idle["ESS"], [True, False, False])
 
     def test_soc_and_invalid_radial_network_rejected(self):
@@ -91,6 +105,7 @@ class SolverTests(unittest.TestCase):
         # that reads the duals must stay continuous.
         self.assertGreater(result["dispatch"]["declared_binary_variables"], 0)
         self.assertEqual(result["pricing"]["declared_integer_variables"], 0)
+        self.assertFalse(result["pricing"]["price_retried"])
         np.testing.assert_allclose(result["pricing"]["charge"]["ESS"], [.4, 0], atol=1e-6)
         np.testing.assert_allclose(result["pricing"]["discharge"]["ESS"], [0, .4], atol=1e-6)
         np.testing.assert_allclose(result["pricing"]["lmp_cny_mwh"][:, 0], [20, 200], atol=1e-6)

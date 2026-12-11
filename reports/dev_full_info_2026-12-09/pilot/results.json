@@ -1,0 +1,80 @@
+{
+ "days": [
+  {
+   "load_date": "2021-06-04",
+   "price_date": "2025-06-02",
+   "block": "train",
+   "inventory_price": 310.0,
+   "absent_lmp_range": [
+    106.76351095176838,
+    627.4224647578645
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw": 39.994045729648406,
+     "lp_bound_v8": 0.0,
+     "truthful_raw": -51.723585080889166,
+     "truthful_v8": -51.723585080889166,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_discharge_mwh": 0.5887999999984004,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS14": {
+     "lp_bound_raw": 40.1081270788095,
+     "lp_bound_v8": 0.0,
+     "truthful_raw": -56.13688565367315,
+     "truthful_v8": -56.13688565367315,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_discharge_mwh": 0.5887999999983601,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS17": {
+     "lp_bound_raw": 40.13949963256687,
+     "lp_bound_v8": 0.0,
+     "truthful_raw": -57.89185759193316,
+     "truthful_v8": -57.89185759193316,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_discharge_mwh": 0.5887999999983422,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS27": {
+     "lp_bound_raw": 42.020100656246484,
+     "lp_bound_v8": 0.0,
+     "truthful_raw": -45.58189938787913,
+     "truthful_v8": -54.540995233343466,
+     "ask375_raw": 2.643850248714333,
+     "ask375_v8": 2.643850248714333,
+     "truthful_discharge_mwh": 0.6734399964881258,
+     "ask375_discharge_mwh": 0.0694954923716579
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9479650008799773,
+    "voltage_max_pu": 1.0496017772041721,
+    "import_max_mw": 2.9999999998719535,
+    "import_limit_mw": 4.0,
+    "lmp_min": 108.69050899910553,
+    "lmp_max": 395.58625202916846,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "absent": 2.390000000001237,
+    "truthful": 4.734000000000378,
+    "ask375": 3.5780000000013388
+   }
+  }
+ ]
+}

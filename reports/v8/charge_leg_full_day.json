@@ -1,0 +1,111 @@
+Set parameter Username
+Set parameter LicenseID to value 2813462
+Set parameter Threads to value 6
+Read parameters from file gurobi.env
+Academic license - for non-commercial use only - expires 2027-04-26
+{
+  "date": "2021-06-04",
+  "block": null,
+  "truthful": {
+    "failure": null,
+    "block": null,
+    "quotes": [
+      0.0,
+      0.4,
+      0.0,
+      0.4
+    ],
+    "price_status": "OPTIMAL",
+    "units": [
+      {
+        "unit": "ESS9",
+        "charge_mwh": 0.0,
+        "discharge_mwh": 0.5888000001374281,
+        "simultaneous_periods": 0,
+        "clearing_charge_term_cny": 0.0,
+        "nodal_charge_cost_cny": 0.0,
+        "difference_cny": 0.0
+      },
+      {
+        "unit": "ESS14",
+        "charge_mwh": 0.0,
+        "discharge_mwh": 0.5888000001561466,
+        "simultaneous_periods": 0,
+        "clearing_charge_term_cny": 0.0,
+        "nodal_charge_cost_cny": 0.0,
+        "difference_cny": 0.0
+      },
+      {
+        "unit": "ESS17",
+        "charge_mwh": 0.0,
+        "discharge_mwh": 0.5887999999449645,
+        "simultaneous_periods": 0,
+        "clearing_charge_term_cny": 0.0,
+        "nodal_charge_cost_cny": 0.0,
+        "difference_cny": 0.0
+      },
+      {
+        "unit": "ESS27",
+        "charge_mwh": 0.1,
+        "discharge_mwh": 0.6734399999148514,
+        "simultaneous_periods": 0,
+        "clearing_charge_term_cny": 10.0,
+        "nodal_charge_cost_cny": 11.040903782974274,
+        "difference_cny": 1.040903782974274
+      }
+    ],
+    "simultaneous_total": 0,
+    "difference_total_cny": 1.040903782974274
+  },
+  "reference_375": {
+    "failure": null,
+    "block": null,
+    "quotes": [
+      0.0,
+      0.4,
+      375.0,
+      0.4
+    ],
+    "price_status": "OPTIMAL",
+    "units": [
+      {
+        "unit": "ESS9",
+        "charge_mwh": 0.0,
+        "discharge_mwh": 0.0,
+        "simultaneous_periods": 0,
+        "clearing_charge_term_cny": 0.0,
+        "nodal_charge_cost_cny": 0.0,
+        "difference_cny": 0.0
+      },
+      {
+        "unit": "ESS14",
+        "charge_mwh": 0.0,
+        "discharge_mwh": 0.0,
+        "simultaneous_periods": 0,
+        "clearing_charge_term_cny": 0.0,
+        "nodal_charge_cost_cny": 0.0,
+        "difference_cny": 0.0
+      },
+      {
+        "unit": "ESS17",
+        "charge_mwh": 0.0,
+        "discharge_mwh": 0.0,
+        "simultaneous_periods": 0,
+        "clearing_charge_term_cny": 0.0,
+        "nodal_charge_cost_cny": 0.0,
+        "difference_cny": 0.0
+      },
+      {
+        "unit": "ESS27",
+        "charge_mwh": 0.0,
+        "discharge_mwh": 0.06949549049353466,
+        "simultaneous_periods": 0,
+        "clearing_charge_term_cny": 0.0,
+        "nodal_charge_cost_cny": 0.0,
+        "difference_cny": 0.0
+      }
+    ],
+    "simultaneous_total": 0,
+    "difference_total_cny": 0.0
+  }
+}

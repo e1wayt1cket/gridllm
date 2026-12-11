@@ -1,0 +1,68 @@
+{
+  "cash_closure_residual_cny": 0.0,
+  "clearing_objective": 5238.761739130446,
+  "common_external_inventory_price_cny_mwh": 200.0,
+  "consumer_payment_cny": 7920.0,
+  "ess_net_payment_cny": 2803.867826086956,
+  "external_net_payment_cny": 4588.132173913044,
+  "generator_payment_cny": 528.0,
+  "generators": {
+    "PV": {
+      "curtailment_mwh": 0.0,
+      "real_cost_cny": 0.0,
+      "revenue_cny": 528.0
+    }
+  },
+  "operator_residual_cny": -9.094947017729282e-13,
+  "real_system_cost_cny": 8056.153043478262,
+  "units": {
+    "ESS0": {
+      "bus": 0,
+      "charge_mwh": 4.695652173913043,
+      "degradation_cny": 867.0052173913042,
+      "discharge_mwh": 3.9743999999999997,
+      "economic_payoff_cny": -166.0382608695652,
+      "inventory_change_mwh": 0.0,
+      "inventory_value_cny": 0.0,
+      "net_cash_cny": 700.966956521739,
+      "purchase_cny": 93.91304347826087,
+      "revenue_cny": 794.8799999999999
+    },
+    "ESS1": {
+      "bus": 0,
+      "charge_mwh": 4.695652173913043,
+      "degradation_cny": 867.0052173913042,
+      "discharge_mwh": 3.9743999999999997,
+      "economic_payoff_cny": -166.0382608695652,
+      "inventory_change_mwh": 0.0,
+      "inventory_value_cny": 0.0,
+      "net_cash_cny": 700.966956521739,
+      "purchase_cny": 93.91304347826087,
+      "revenue_cny": 794.8799999999999
+    },
+    "ESS2": {
+      "bus": 0,
+      "charge_mwh": 4.695652173913043,
+      "degradation_cny": 867.0052173913042,
+      "discharge_mwh": 3.9744,
+      "economic_payoff_cny": -166.03826086956508,
+      "inventory_change_mwh": 0.0,
+      "inventory_value_cny": 0.0,
+      "net_cash_cny": 700.9669565217391,
+      "purchase_cny": 93.91304347826087,
+      "revenue_cny": 794.88
+    },
+    "ESS3": {
+      "bus": 0,
+      "charge_mwh": 4.695652173913043,
+      "degradation_cny": 867.0052173913042,
+      "discharge_mwh": 3.9744,
+      "economic_payoff_cny": -166.0382608695652,
+      "inventory_change_mwh": 0.0,
+      "inventory_value_cny": 0.0,
+      "net_cash_cny": 700.966956521739,
+      "purchase_cny": 93.91304347826087,
+      "revenue_cny": 794.8799999999999
+    }
+  }
+}

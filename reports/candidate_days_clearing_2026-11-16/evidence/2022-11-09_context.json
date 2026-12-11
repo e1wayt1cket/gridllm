@@ -1,0 +1,9 @@
+{
+  "library_row_energy_mwh": 65.1026093,
+  "library_row_peak_mw": 4.084868,
+  "loaded_buses": 31,
+  "price_date": "2025-11-05",
+  "price_mean_cny_mwh": 360.64375,
+  "price_peak_cny_mwh": 420.0,
+  "q_basis": "Native bus Q0/P0 ratio of the case33bw base day, applied to the library row"
+}

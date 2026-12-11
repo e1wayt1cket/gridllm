@@ -285,6 +285,13 @@ def create_agents_from_network(
     prosumer_buses: Dict[str, set] = {}
     for lt_name, ps_cfg in cfg.get("prosumers", {}).items():
         prosumer_buses[lt_name] = set(ps_cfg.get("prosumer_buses", []))
+    # An industrial prosumer is a load bus that also carries wind. Skipping the
+    # bus when `with_wind=False` removes its load from the fleet as well, so a
+    # configuration that asks for both is refused rather than thinned.
+    if not with_wind and prosumer_buses.get("industrial"):
+        raise ValueError(
+            "industrial prosumer buses are declared but with_wind=False; "
+            "dropping them would remove their load, not just their turbine")
 
     # Non-prosumer standalone storage config
     nps_cfg = cfg.get("non_prosumer_storage", {})
@@ -351,8 +358,6 @@ def create_agents_from_network(
         is_prosumer = bus in prosumer_buses.get(load_type, set())
         pv_cap_installed = 0.0
         wind_cap_installed = 0.0
-        if is_prosumer and load_type == "industrial" and not with_wind:
-            continue  # industrial prosumer needs with_wind flag
 
         pv_forecast = np.zeros(T)
         pv_real = np.zeros(T)

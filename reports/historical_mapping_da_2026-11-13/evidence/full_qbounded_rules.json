@@ -1,0 +1,6 @@
+{
+  "allow_emergency_shedding": false,
+  "bounded_reactive_support": true,
+  "inverter_smax_multiplier": 1.1,
+  "shedding_tolerance_mwh": 1e-06
+}

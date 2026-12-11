@@ -1,0 +1,55 @@
+{
+  "inputs": {
+    "reports\\local_da_clearing_2026-11-13\\run_horizon_check.py": "812aeeca5cec517a3cc20e68d873352911a8af4e9714f1297339217e80a2d6bb",
+    "src\\local_da_accounting.py": "991a7ade6e2918737ef154387bc8ae9b4c7b4c094b95eb437bd85e311cfb7d28",
+    "src\\local_da_clearing.py": "01cc589846ff3563cf7f7ba58ff23d240c2669ee59091648b909bfa74e0d1e47",
+    "src\\local_da_contracts.py": "8e0a1afe998840dd7e1177a6839a6e8c6a31c2edc5610e6e073a964f49f33036",
+    "src\\run_local_da.py": "744348e3e0894eb704d7595ace99ec29b34e0060b8174853741b469885afa49d"
+  },
+  "outputs": {
+    "ESS0_high_discharge.json": "ce48e0cfeaedaf145c5598fb6578191e4bd7d775c6da6f6db63ebb0e59f75b37",
+    "ESS0_high_discharge.log": "ad5d87f79467159b74f16345d414458a9696ace77e4d51352eafdfd61070dcdb",
+    "ESS0_high_discharge.npz": "841eb924bd8f0ed190fb72235ca1cc1a1f86f227b041220c1ecc5d866118c791",
+    "ESS0_high_discharge_ledger.json": "8534b7d215976dbb25629c923b8452dd4133f7f674e94c54fb3f0b25a6172d37",
+    "baseline.json": "d5419c50afd5d54454594555c23bc22ca40c7843e77a9d4ed19c16a8d1d2c627",
+    "baseline.log": "a5dd47fef3edb9a5b83c4019a47b385aa221b1d15b39ed168d8b2bbf5a94964d",
+    "baseline.npz": "79d71ec5f5ec5e5dc1f24b37f18a895748e4a799fe06ac3bb7fe4c453c36df79",
+    "baseline_ledger.json": "782d87f814b13b944234d61a0f02d81aa0ccaae831d1e55770d7506fed7916a9"
+  },
+  "results": [
+    {
+      "binary_variables_declared": 0,
+      "clearing_objective": 5238.761739130446,
+      "generator_payment_cny": 528.0,
+      "integer_variables_declared": 0,
+      "participant_payoffs_cny": {
+        "ESS0": -166.0382608695652,
+        "ESS1": -166.0382608695652,
+        "ESS2": -166.03826086956508,
+        "ESS3": -166.0382608695652
+      },
+      "price_qualification": "SMOOTH_PASS",
+      "qualified_for_settlement": true,
+      "scenario": "baseline",
+      "simultaneous_max_mw": 0.0
+    },
+    {
+      "binary_variables_declared": 0,
+      "clearing_objective": 5777.071304347826,
+      "generator_payment_cny": 528.0,
+      "integer_variables_declared": 0,
+      "participant_payoffs_cny": {
+        "ESS0": 0.0,
+        "ESS1": -166.0382608695652,
+        "ESS2": -166.0382608695652,
+        "ESS3": -166.0382608695652
+      },
+      "price_qualification": "SMOOTH_PASS",
+      "qualified_for_settlement": true,
+      "scenario": "ESS0_high_discharge",
+      "simultaneous_max_mw": 0.0
+    }
+  ],
+  "scope": "Synthetic single-bus acceptance case, not the IEEE33 real-load scenario",
+  "status": "PASS_ANALYTIC_96_PERIOD_MECHANISM"
+}

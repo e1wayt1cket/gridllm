@@ -1,0 +1,9 @@
+{
+  "case": "high_charge",
+  "date": "2022-12-18",
+  "failure": null,
+  "mechanism_version": "independent_da_v2",
+  "price_qualification": "NOT_TESTED",
+  "qualified_for_settlement": false,
+  "status": "SOLVE_TIME_LIMIT"
+}

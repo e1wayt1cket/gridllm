@@ -18,7 +18,7 @@ try {
     }
 
     Write-Host "== launch seed $Seed =="
-    & python src/run_formal_training.py --seed $Seed
+    & python src/run_formal_training_v8.py --seed $Seed
     exit $LASTEXITCODE
 }
 finally {

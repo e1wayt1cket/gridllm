@@ -10,6 +10,19 @@ from gurobipy import GRB
 
 from local_da_contracts import validate_day
 
+# The barrier tolerance of the continuous pricing model. A barrier solve
+# occasionally stops short of its certificate at this tolerance while holding
+# the award's own point; re-optimizing at the retry value certifies it with the
+# cone residual still inside the 1e-5 audit bound, which 1e-6 breaks.
+PRICING_BARRIER_TOL = 1e-8
+PRICE_BARRIER_TOL_RETRY = 1e-7
+
+
+def price_retry_needed(*, prices, exact, status, solution_count):
+    """A barrier that stopped short of its certificate still holds a point."""
+    return bool(prices and not exact and status == GRB.SUBOPTIMAL
+                and solution_count > 0)
+
 
 class ClearingModel:
     """A model owns its solver resources; all participants bid simultaneously."""
@@ -18,6 +31,7 @@ class ClearingModel:
                  log_path=None, mip_gap=1e-6):
         validate_day(day)
         self.day = day
+        self.exact = exact
         self.model = m = gp.Model("independent_local_da")
         m.Params.OutputFlag = int(log_path is not None)
         if log_path is not None:
@@ -35,7 +49,7 @@ class ClearingModel:
         # certify 1e-9 at all, so it keeps 1e-8 and stays under 1.6e-6; at 1e-10
         # the exact model stalls before certifying a window the settlement
         # accepts.
-        m.Params.BarQCPConvTol = 1e-9 if exact else 1e-8
+        m.Params.BarQCPConvTol = 1e-9 if exact else PRICING_BARRIER_TOL
         m.Params.NumericFocus = 1
         m.Params.SoftMemLimit = 2
         # The exact model's exclusivity is an explicit binary disjunction, so its
@@ -88,16 +102,22 @@ class ClearingModel:
             if directions is not None:
                 if name not in directions or np.asarray(directions[name]).shape != (periods,):
                     raise ValueError("Conditional pricing requires a direction for each storage period")
-                if not np.isin(directions[name], [-1, 1]).all():
-                    raise ValueError("A conditional direction must open one leg, never lock both")
+                if not np.isin(directions[name], [-1, 0, 1]).all():
+                    raise ValueError("A conditional direction must open one leg or close both")
             for t in range(periods):
                 ch, dis = self.charge[name][t], self.discharge[name][t]
                 ch.UB, dis.UB = float(bid.charge_quantity_mw[t]), float(bid.discharge_quantity_mw[t])
                 if directions is not None:
                     if directions[name][t] == 1:
                         dis.UB = 0
-                    else:
+                    elif directions[name][t] == -1:
                         ch.UB = 0
+                    else:
+                        # An idle period's award used neither leg; closing both
+                        # prices that inaction instead of licensing a leg the
+                        # award never used.
+                        ch.UB = 0
+                        dis.UB = 0
                 m.addConstr(self.energy[name][t + 1] == self.energy[name][t]
                             + day.dt_hours * (unit.eta_charge * ch - dis / unit.eta_discharge))
                 if name in self.is_charge:
@@ -184,8 +204,19 @@ class ClearingModel:
     def solve(self, *, prices=False):
         started = time.monotonic()
         self.model.optimize()
-        m, day = self.model, self.day
+        m = self.model
+        retried = False
+        if price_retry_needed(prices=prices, exact=self.exact,
+                              status=m.Status, solution_count=m.SolCount):
+            m.Params.BarQCPConvTol = PRICE_BARRIER_TOL_RETRY
+            m.optimize()
+            # A caller may probe this model again; the default stands between
+            # solves so a retry does not loosen every solve that follows it.
+            m.Params.BarQCPConvTol = PRICING_BARRIER_TOL
+            retried = True
+        day = self.day
         info = {"solver_status": int(m.Status), "optimal": m.Status == GRB.OPTIMAL,
+                "price_retried": retried,
                 "solution_count": int(m.SolCount), "runtime_seconds": time.monotonic() - started,
                 "declared_integer_variables": int(m.NumIntVars),
                 "declared_binary_variables": int(m.NumBinVars)}
@@ -294,7 +325,10 @@ def clear_day(day, *, seconds=120, price_probes=True, log_path=None):
         output["failure"] = "Exact complementary dispatch was not optimal"
         return output
     try:
-        directions, idle = choose_directions(dispatch)
+        # Idle periods keep both legs closed: the award used neither, so the
+        # price is the marginal price of the award rather than of a leg the
+        # model happened to leave open.
+        directions, _ = choose_directions(dispatch, idle_direction=0)
     except ValueError as error:
         output["failure"] = str(error)
         return output
@@ -325,24 +359,6 @@ def clear_day(day, *, seconds=120, price_probes=True, log_path=None):
             output["price_qualification"] = qualification_label(probes)
     finally:
         pricing_model.close()
-    alternate = {name: np.where(idle[name], -1, values) for name, values in directions.items()}
-    if any(mask.any() for mask in idle.values()):
-        alternative_model = ClearingModel(day, directions=alternate, exact=False, seconds=seconds)
-        try:
-            alternative = alternative_model.solve(prices=True)
-        finally:
-            alternative_model.close()
-        output["idle_direction_alternative"] = {key: alternative[key] for key in
-                                               ["solver_status", "optimal", "clearing_objective"] if key in alternative}
-        if alternative["optimal"] and "lmp_cny_mwh" in alternative:
-            delta = abs(pricing["lmp_cny_mwh"] - alternative["lmp_cny_mwh"])
-            relative = np.maximum(.1, abs(pricing["lmp_cny_mwh"]) * .01)
-            output["idle_direction_price_max_difference_cny_mwh"] = float(delta.max())
-            output["idle_direction_stable"] = bool((delta <= relative).all()) and abs(alternative["clearing_objective"] - pricing["clearing_objective"]) <= tolerance
-        else:
-            output["idle_direction_stable"] = False
-    else:
-        output["idle_direction_stable"] = True
     from local_da_accounting import ac_replay, physical_audit
     output["physical_audit"] = physical_audit(day, pricing)
     output["exact_physical_audit"] = physical_audit(day, dispatch)
@@ -350,6 +366,5 @@ def clear_day(day, *, seconds=120, price_probes=True, log_path=None):
     output["qualified_for_settlement"] = (output["physical_audit"]["passed"]
                                            and output["exact_physical_audit"]["passed"]
                                            and output["ac_replay"]["passed"]
-                                           and output["idle_direction_stable"]
                                            and output["price_qualification"] in ("SMOOTH_PASS", "SUBGRADIENT_PASS"))
     return output

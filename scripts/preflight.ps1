@@ -16,17 +16,10 @@ try {
         exit 10
     }
 
-    Write-Host "== budget contract =="
-    $contractArgs = @("src/training_contract.py", "--check")
-    if ($ConfigDir -ne "") { $contractArgs += @("--config-dir", $ConfigDir) }
-    & python @contractArgs
-    if ($LASTEXITCODE -ne 0) {
-        [Console]::Error.WriteLine("Training contract check failed")
-        exit 11
-    }
-
-    Write-Host "== formal manifest and hashes =="
-    $launchArgs = @("src/run_formal_training.py", "--check")
+    Write-Host "== formal manifest, budget contract and hashes =="
+    # The gate selects the contract by protocol_version and reports
+    # budget_contract_ok, so the v6-only training_contract.py step is not run.
+    $launchArgs = @("src/run_formal_training_v8.py", "--check")
     if ($ConfigDir -ne "") { $launchArgs += @("--config-dir", $ConfigDir) }
     & python @launchArgs
     exit $LASTEXITCODE

@@ -2,10 +2,13 @@
 
 The v8 gate trainer learns from a differential reward hinged to a fixed-375
 reference and held near truthful by an anchor. This trainer removes all three.
-The reward is `info["payoff"]`: the settlement ledger's per-block payoff, with
-the terminal stock valued once at the day end, divided by the fixed scale. The
-critic bootstraps it over the 24-block day with `gamma = 1` and `done` at the
-last block, so `scale * sum_t r_t` is exactly that day's net payoff.
+The reward is `env.block_settlement`: the day's V8 settlement ledger
+decomposed by block, with the terminal stock valued once at the last block and
+divided by the fixed scale. The day is priced once on its 96 concatenated
+committed periods, because the secondary price limit is a property of the
+series rather than of a 20-period window. The critic bootstraps the reward over
+the 24-block day with `gamma = 1` and `done` at the last block, so
+`scale * sum_t r_t` is exactly that day's settlement payoff.
 
 The actor loss is the plain twin-critic minimum at the policy action, holding
 the other agents' executed actions from the batch (CTDE). Replay stores the
@@ -33,6 +36,8 @@ import torch.optim as optim
 
 import rl_b_c2_gate as base
 from da_quote_map_v5 import QUOTE_DIM
+from da_quote_map_v8 import (DENSE_BOX_HIGH, explore_legal_tail,
+                             forward_policy_v8)
 from rl_bidding import CentralizedCritic
 from rl_da_env import BLOCK_SIZE, N_BLOCKS, EpisodeClearingError
 from rl_da_gate_v7 import GateActorV5
@@ -98,6 +103,47 @@ def _update_tap():
         torch.nn.utils.clip_grad_norm_ = original_clip
 
 
+@contextlib.contextmanager
+def _rand_on_device(device):
+    """Allocate `torch.rand` results on `device` for the duration of a call.
+
+    `da_quote_map_v8.forward_policy_v8` draws its Bernoulli gate sample with
+    `torch.rand(...)` and no `device=`, so the draw lands on the CPU and the
+    comparison against a CUDA probability raises. Every other operation in the
+    map follows its input's device, so binding this one allocation is the whole
+    device adaptation; the arithmetic is unchanged. Scoped to the map calls so
+    nothing else in the process observes the binding.
+    """
+    original = torch.rand
+
+    def rand(*args, **kwargs):
+        kwargs.setdefault("device", device)
+        return original(*args, **kwargs)
+
+    torch.rand = rand
+    try:
+        yield
+    finally:
+        torch.rand = original
+
+
+class _DeviceReplayBuffer(base.GateReplayBuffer):
+    """The v8 replay buffer, handing each sampled batch back on `device`.
+
+    The frozen v8 update samples and consumes a batch in one expression, so the
+    batch is moved here rather than by rewriting that update. The buffer itself
+    stays numpy; only the per-sample tensors change device.
+    """
+
+    def __init__(self, capacity: int, device: torch.device):
+        super().__init__(capacity)
+        self.device = torch.device(device)
+
+    def sample(self, batch_size: int) -> dict:
+        return {key: value.to(self.device)
+                for key, value in super().sample(batch_size).items()}
+
+
 @dataclass(frozen=True)
 class DAV8DirectExperimentConfig(DAV8ExperimentConfig):
     """The v8 knobs with the differential reward and its regularisers removed.
@@ -111,6 +157,7 @@ class DAV8DirectExperimentConfig(DAV8ExperimentConfig):
 
     experiment_id: str = "V8_direct_matd3_001"
     reward_mode: str = "B"
+    reward_version: str = "settlement_v1"
     gamma: float = 1.0
     action_schema: str = "storage_quote_direct_v8"
     ALLOWED_ACTION_SCHEMAS: ClassVar[tuple] = ("storage_quote_direct_v8",)
@@ -138,7 +185,12 @@ class DirectMATD3Trainer(DAGateTrainerV8):
 
     def __init__(self, env, experiment: DAV8DirectExperimentConfig,
                  *, agent_names: Optional[Sequence[str]] = None,
-                 obs_spec=None, action_spec=None):
+                 obs_spec=None, action_spec=None, device=None):
+        # CPU unless the caller names a device. The default is not derived from
+        # `torch.cuda.is_available()`, because a trainer's device is a property
+        # of the run the caller asked for, not of the machine it happens to
+        # find; the launcher chooses it and records it in `train.log`.
+        self.device = torch.device("cpu" if device is None else device)
         if experiment.action_schema != ACTION_STORAGE_QUOTE_DIRECT.name:
             raise ValueError(
                 "this trainer only builds "
@@ -158,15 +210,19 @@ class DirectMATD3Trainer(DAGateTrainerV8):
         self.obs_spec = OBS_V7
         self.action_spec = ACTION_STORAGE_QUOTE_DIRECT
         self.act_dim = QUOTE_DIM
-        self.actors = {nm: GateActorV5(self.obs_dim)
+        self.buffer = _DeviceReplayBuffer(self.experiment.buffer_capacity,
+                                          self.device)
+        self.actors = {nm: GateActorV5(self.obs_dim).to(self.device)
                        for nm in self.agent_names}
-        self.actor_targets = {nm: GateActorV5(self.obs_dim)
+        self.actor_targets = {nm: GateActorV5(self.obs_dim).to(self.device)
                               for nm in self.agent_names}
         self.critics = {
-            nm: CentralizedCritic(self.n_agents, self.obs_dim, self.act_dim)
+            nm: CentralizedCritic(self.n_agents, self.obs_dim,
+                                  self.act_dim).to(self.device)
             for nm in self.agent_names}
         self.critic_targets = {
-            nm: CentralizedCritic(self.n_agents, self.obs_dim, self.act_dim)
+            nm: CentralizedCritic(self.n_agents, self.obs_dim,
+                                  self.act_dim).to(self.device)
             for nm in self.agent_names}
         for nm in self.agent_names:
             self.actor_targets[nm].load_state_dict(
@@ -188,20 +244,94 @@ class DirectMATD3Trainer(DAGateTrainerV8):
     # ------------------------------------------------------------------
     # Actions
     # ------------------------------------------------------------------
+    @torch.no_grad()
     def _policy_action(self, actor: nn.Module, obs: np.ndarray,
                        *, train: bool) -> dict:
-        """The v8 action with the pre-noise actor output kept beside it.
+        """The v8 action on the trainer device, with the pre-noise output.
 
-        The parent's `price_logits` are what the quote map consumed, which in
-        training includes the exploration noise; the diagnostics need the
-        actor's own output too, so one extra forward (no gradient) records it.
+        The v8 body is CPU-only in two ways: it indexes the actor with a CPU
+        observation, and it converts every output with `.numpy()`, which a
+        CUDA tensor refuses. The body is restated here rather than patched, so
+        the exploration draws, the legal-tail branch and the diagnostic fields
+        stay the v8 ones. `raw_*` is the actor's own output; the v8
+        `price_logits` already carry the training noise.
         """
-        diag = super()._policy_action(actor, obs, train=train)
-        with torch.no_grad():
-            raw = actor(torch.as_tensor(obs, dtype=torch.float32).unsqueeze(0))
-        diag["raw_gate_logits"] = raw[..., :2].squeeze(0).numpy().copy()
-        diag["raw_price_logits"] = raw[..., 2:].squeeze(0).numpy().copy()
-        return diag
+        obs_t = torch.as_tensor(obs, dtype=torch.float32,
+                                device=self.device).unsqueeze(0)
+        raw = actor(obs_t)
+        policy_out = raw
+        if train and self.experiment.price_noise_std > 0:
+            noise = torch.randn_like(policy_out[..., 2:]) \
+                * self.experiment.price_noise_std
+            policy_out = torch.cat(
+                [policy_out[..., :2], policy_out[..., 2:] + noise], dim=-1)
+        gate_temp = self.current_gate_temperature() if train else 1.0
+        with _rand_on_device(self.device):
+            out = forward_policy_v8(policy_out, train=train,
+                                    gate_temperature=gate_temp)
+        quotes = out["quotes"].squeeze(0).detach().cpu().numpy().copy()
+        gates = out["gates"].squeeze(0).detach().cpu().numpy()
+        explored = np.zeros(2, dtype=np.float32)
+        source = np.zeros(2, dtype=np.float32)
+        if train:
+            eps = self.experiment.exploration_epsilon_at(
+                self._current_episode)
+            for leg in (1, 0):
+                p = eps if leg == 1 else eps * \
+                    self.experiment.exploration_charge_scale
+                if p > 0.0 and np.random.rand() < p and gates[leg] > 0.0:
+                    price_high = DENSE_BOX_HIGH[2 * leg]
+                    quantity_high = DENSE_BOX_HIGH[2 * leg + 1]
+                    if np.random.rand() < \
+                            self.experiment.exploration_high_fraction:
+                        quotes[2 * leg] = price_high * (
+                            0.8 + 0.2 * np.random.rand())
+                        quotes[2 * leg + 1] = quantity_high * (
+                            0.8 + 0.2 * np.random.rand())
+                        source[leg] = 2.0
+                    else:
+                        quotes[2 * leg] = price_high * np.random.rand()
+                        quotes[2 * leg + 1] = quantity_high * np.random.rand()
+                        source[leg] = 1.0
+                    explored[leg] = 1.0
+            if self._calibrating:
+                for leg in (1, 0):
+                    if gates[leg] > 0.0:
+                        quotes[2 * leg] = \
+                            DENSE_BOX_HIGH[2 * leg] * np.random.rand()
+                        quotes[2 * leg + 1] = \
+                            DENSE_BOX_HIGH[2 * leg + 1] * np.random.rand()
+                        explored[leg] = 1.0
+                        source[leg] = 3.0
+            # The legal-tail branch is a separate draw over (dense, 1500]; it
+            # shares the exploration epsilon rather than adding a new knob.
+            tail = explore_legal_tail(quotes, gates, np.random, eps)
+            if not np.array_equal(tail, quotes):
+                for leg in (0, 1):
+                    if not np.array_equal(tail[2 * leg:2 * leg + 2],
+                                          quotes[2 * leg:2 * leg + 2]):
+                        explored[leg] = 1.0
+                        source[leg] = 4.0
+                quotes = np.asarray(tail, dtype=float)
+        probs = out["probs"].squeeze(0).detach().cpu().numpy()
+        gate_logits = out["gate_logits"].squeeze(0).detach().cpu().numpy()
+        price_logits = out["quote_logits"].squeeze(0).detach().cpu().numpy()
+        raw_gate_logits = raw[..., :2].squeeze(0).cpu().numpy().copy()
+        raw_price_logits = raw[..., 2:].squeeze(0).cpu().numpy().copy()
+        return {
+            "quotes": quotes,
+            "gates": gates,
+            "probs": probs,
+            "gate_logits": gate_logits,
+            "price_logits": price_logits,
+            "price_quotes": quotes.copy(),
+            "sampled": gates.copy(),
+            "mode": int(out["mode"].reshape(-1)[0].item()),
+            "explored": explored,
+            "exploration_source": source,
+            "raw_gate_logits": raw_gate_logits,
+            "raw_price_logits": raw_price_logits,
+        }
 
     @staticmethod
     def _quote_diagnostic(diag: dict, executed, info: dict, name: str,
@@ -242,7 +372,9 @@ class DirectMATD3Trainer(DAGateTrainerV8):
             "exploration_source": floats(diag["exploration_source"]),
             "charge_mwh": float(info["charge_mwh"][name]),
             "discharge_mwh": float(info["discharge_mwh"][name]),
-            "payoff_cny": float(info["payoff"][name]),
+            # The raw-LMP counterfactual for this block; the reward is the
+            # day settlement's decomposition, recorded on the episode row.
+            "payoff_cny": float(info["raw_payoff"][name]),
         }
 
     # ------------------------------------------------------------------
@@ -251,10 +383,11 @@ class DirectMATD3Trainer(DAGateTrainerV8):
     def train_day(self, env, pair: dict, *, blocks: int = N_BLOCKS) -> dict:
         """Clear one day's blocks and reward each agent with its own payoff.
 
-        The environment already adds the terminal-stock value to the last
-        block's payoff, so the block sum times `fixed_scale` is the day's net
-        payoff; no second inventory term is added here. An aborted day raises
-        before anything reaches the buffer, exactly as in the v8 trainer.
+        The environment's day settlement already carries the terminal-stock
+        value on the last block, so the block sum times `fixed_scale` is the
+        day's net settlement payoff; no second inventory term is added here.
+        An aborted day raises before anything reaches the buffer, exactly as
+        in the v8 trainer.
         """
         self._current_episode = self.episodes
         interval = int(self.experiment.calibration_interval)
@@ -266,6 +399,8 @@ class DirectMATD3Trainer(DAGateTrainerV8):
         obs = env.reset(pair)
         soc_path = {nm: [float(env.prev_soc[nm])] for nm in self.agent_names}
         payoff = {nm: [] for nm in self.agent_names}
+        raw_payoff = {nm: [] for nm in self.agent_names}
+        raw_inventory = {nm: 0.0 for nm in self.agent_names}
         charge_day = {nm: 0.0 for nm in self.agent_names}
         discharge_day = {nm: 0.0 for nm in self.agent_names}
         quote_sum = {nm: np.zeros(len(self.action_spec.action_names))
@@ -294,11 +429,14 @@ class DirectMATD3Trainer(DAGateTrainerV8):
                     for nm in self.agent_names}
                 for nm in self.agent_names:
                     payoff[nm].append(float(info["payoff"][nm]))
+                    raw_payoff[nm].append(float(info["raw_payoff"][nm]))
                     soc_path[nm].append(float(env.prev_soc[nm]))
                     charge_day[nm] += float(info["charge_mwh"][nm])
                     discharge_day[nm] += float(info["discharge_mwh"][nm])
                     quote_sum[nm] += np.asarray(
                         diags[nm]["price_quotes"], dtype=float)
+                if info.get("raw_inventory"):
+                    raw_inventory.update(info["raw_inventory"])
                 diag_rows.append({
                     "block": t,
                     "agents": {
@@ -320,6 +458,15 @@ class DirectMATD3Trainer(DAGateTrainerV8):
         if len(pending) != blocks:
             raise RuntimeError(f"{pair_id}: episode ended after "
                                f"{len(pending)} blocks")
+        if env.block_settlement is None or len(env.block_settlement) != len(pending):
+            raise RuntimeError(f"{pair_id}: the day settlement is missing or "
+                               "does not cover every block")
+        # The reward is the settlement ledger's per-block decomposition, not
+        # the raw-LMP payoff the loop collected. Raw LMP stays diagnostic.
+        payoff = {
+            nm: [float(block[nm]["economic_payoff_cny"])
+                 for block in env.block_settlement]
+            for nm in self.agent_names}
 
         per_block = {nm: np.asarray(payoff[nm], dtype=float)
                      / self.experiment.fixed_scale
@@ -367,9 +514,33 @@ class DirectMATD3Trainer(DAGateTrainerV8):
                 anchor_updates += 1
             self._accumulate_gate_stats(diag_t)
         mean = (lambda values: float(np.mean(values)) if values else None)
+        settlement = env.day_settlement
         return {
             "pair_id": pair_id,
+            "reward_version": "settlement_v1",
+            "payoff_basis": "nodal_post",
             "per_block": {nm: list(per_block[nm]) for nm in self.agent_names},
+            "settlement_cash_profit": {
+                nm: float(settlement["units"][nm]["net_cash_cny"])
+                for nm in self.agent_names},
+            "terminal_inventory_value": {
+                nm: float(settlement["units"][nm]["inventory_value_cny"])
+                for nm in self.agent_names},
+            "degradation_cost": {
+                nm: float(settlement["units"][nm]["degradation_cny"])
+                for nm in self.agent_names},
+            "raw_lmp_counterfactual_profit": {
+                nm: float(sum(raw_payoff[nm]) + raw_inventory[nm])
+                for nm in self.agent_names},
+            "trading_periods": {
+                nm: int(env.day_activity[nm]["trading_periods"])
+                for nm in self.agent_names},
+            "charge_periods": {
+                nm: int(env.day_activity[nm]["charge_periods"])
+                for nm in self.agent_names},
+            "discharge_periods": {
+                nm: int(env.day_activity[nm]["discharge_periods"])
+                for nm in self.agent_names},
             "soc_end": {nm: soc_path[nm][-1] for nm in self.agent_names},
             "charge_mwh": charge_day,
             "discharge_mwh": discharge_day,
@@ -402,8 +573,15 @@ class DirectMATD3Trainer(DAGateTrainerV8):
         then Q2; the tap records them in that order. The extra keys never feed
         back into an update, and the returned losses and counters are the
         parent's own.
+
+        The batch arrives already on `self.device` from `_DeviceReplayBuffer`,
+        and `_rand_on_device` binds the quote map's Bernoulli draw to it. The
+        parent's own device-dependent branch -- `hinge_reference`, which builds
+        a CPU reference quote -- is unreachable here because the direct config
+        pins `advantage_hinge_delta` at 0; a nonzero value would raise on CUDA
+        rather than silently train against a CPU tensor.
         """
-        with _update_tap() as (calls, clips):
+        with _rand_on_device(self.device), _update_tap() as (calls, clips):
             stats = super().update()
         names = self.agent_names
         count = len(names)
@@ -445,6 +623,9 @@ class DirectMATD3Trainer(DAGateTrainerV8):
         manifest_path = Path(root) / "manifest.json"
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         manifest["reward"]["b1_source"] = "none; settled day payoff"
+        manifest["reward"]["reward_version"] = "settlement_v1"
+        manifest["reward"]["payoff_basis"] = "nodal_post"
+        manifest["reward"]["settlement_scope"] = "96 concatenated committed periods"
         manifest["reward"].pop("reference_quote", None)
         manifest_path.write_text(json.dumps(manifest, indent=2),
                                  encoding="utf-8")

@@ -1,0 +1,1533 @@
+{
+ "days": [
+  {
+   "load_date": "2021-06-04",
+   "price_date": "2025-06-02",
+   "block": "train",
+   "inventory_price": 310.0,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 3.579926500000001
+   },
+   "absent_lmp_range": [
+    106.76351095176838,
+    627.4224647578645
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 39.994045729648406,
+     "lp_bound_raw_truthful": 7.408737785454974,
+     "lp_bound_v8_absent": 32.46772677395768,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -51.723585080889166,
+     "truthful_v8": -51.723585080889166,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999984004,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 40.1081270788095,
+     "lp_bound_raw_truthful": 7.374746223969538,
+     "lp_bound_v8_absent": 32.615079663547476,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -56.13688565367315,
+     "truthful_v8": -56.13688565367315,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999983601,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 40.13949963256687,
+     "lp_bound_raw_truthful": 7.368917346249589,
+     "lp_bound_v8_absent": 32.65215696836833,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -57.89185759193316,
+     "truthful_v8": -57.89185759193316,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999983422,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 42.020100656246484,
+     "lp_bound_raw_truthful": 7.479096217025699,
+     "lp_bound_v8_absent": 34.34222245521681,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -45.58189938787913,
+     "truthful_v8": -54.540995233343466,
+     "ask375_raw": 2.643850248714333,
+     "ask375_v8": 2.643850248714333,
+     "truthful_charge_mwh": 0.09999999585269126,
+     "truthful_discharge_mwh": 0.6734399964881258,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0694954923716579
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9479650008799773,
+    "voltage_max_pu": 1.0496017772041721,
+    "import_max_mw": 2.9999999998719535,
+    "import_limit_mw": 4.0,
+    "lmp_min": 108.69050899910553,
+    "lmp_max": 395.58625202916846,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 2.3280000000013388,
+    "truthful": 4.625,
+    "ask375": 3.5
+   },
+   "grid": {
+    "ESS9": [
+     {
+      "charge_ask": 0.0,
+      "discharge_ask": 375.0,
+      "raw": 0.0,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 0.0,
+      "discharge_ask": 500.0,
+      "raw": 0.0,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 0.0,
+      "discharge_ask": 700.0,
+      "raw": 0.0,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 100.0,
+      "discharge_ask": 375.0,
+      "raw": 0.0,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 100.0,
+      "discharge_ask": 500.0,
+      "raw": 0.0,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 100.0,
+      "discharge_ask": 700.0,
+      "raw": 0.0,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 300.0,
+      "discharge_ask": 375.0,
+      "raw": 7.232978139951957,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 300.0,
+      "discharge_ask": 500.0,
+      "raw": 7.232978139951957,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 300.0,
+      "discharge_ask": 700.0,
+      "raw": 7.232978139951957,
+      "cycles_mwh": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "load_date": "2021-07-02",
+   "price_date": "2025-07-01",
+   "block": "train",
+   "inventory_price": 180.0,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 3.8311979000000003
+   },
+   "absent_lmp_range": [
+    29.040201784392135,
+    581.6427555364457
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 340.56189297643397,
+     "lp_bound_raw_truthful": 26.741055717279522,
+     "lp_bound_v8_absent": 216.5156770325167,
+     "lp_bound_v8_truthful": 10.443820108088914,
+     "truthful_raw": 18.532818220401836,
+     "truthful_v8": -64.96441716011795,
+     "ask375_raw": 10.15024170693272,
+     "ask375_v8": 10.15024170693272,
+     "truthful_charge_mwh": 0.49999999863066674,
+     "truthful_discharge_mwh": 1.0119999988249733,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.056595281205640675
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 342.12330814088153,
+     "lp_bound_raw_truthful": 24.233299011936566,
+     "lp_bound_v8_absent": 217.93572624458864,
+     "lp_bound_v8_truthful": 8.567049460003915,
+     "truthful_raw": 14.438582990606648,
+     "truthful_v8": -68.42766625785336,
+     "ask375_raw": 19.82080237833935,
+     "ask375_v8": 19.82080237833935,
+     "truthful_charge_mwh": 0.49999999816889923,
+     "truthful_discharge_mwh": 1.0119999984334849,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.1105159635743019
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 342.42168068588825,
+     "lp_bound_raw_truthful": 23.13838539002373,
+     "lp_bound_v8_absent": 218.1745617580088,
+     "lp_bound_v8_truthful": 7.7535069193460515,
+     "truthful_raw": 12.615293817600886,
+     "truthful_v8": -69.96958423890008,
+     "ask375_raw": 6.077195850579294,
+     "ask375_v8": 6.077195850579294,
+     "truthful_charge_mwh": 0.4999999974924084,
+     "truthful_discharge_mwh": 1.0119999978614778,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.03388498067848078
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 347.7203317876825,
+     "lp_bound_raw_truthful": 29.61057958138025,
+     "lp_bound_v8_absent": 221.41081241874406,
+     "lp_bound_v8_truthful": 12.450073697334773,
+     "truthful_raw": 25.355965499595243,
+     "truthful_v8": -59.00454024848639,
+     "ask375_raw": 107.12068654994764,
+     "ask375_v8": 107.12068654994764,
+     "truthful_charge_mwh": 0.49999999919415006,
+     "truthful_discharge_mwh": 1.0119999993023234,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.5887998968902264
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9300004936758627,
+    "voltage_max_pu": 1.0598285590177212,
+    "import_max_mw": 3.000000000008636,
+    "import_limit_mw": 4.0,
+    "lmp_min": 29.915292520481987,
+    "lmp_max": 391.4994039592149,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 2.0469999999986612,
+    "truthful": 4.843000000000757,
+    "ask375": 3.452999999997701
+   }
+  },
+  {
+   "load_date": "2021-08-01",
+   "price_date": "2025-08-17",
+   "block": "train",
+   "inventory_price": 130.0,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 3.7076582
+   },
+   "absent_lmp_range": [
+    29.30413973343837,
+    360.3084291099828
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 26.1240833387466,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 26.1240833387466,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -38.51996124323122,
+     "truthful_v8": -3.947519999997283,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999995926,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 26.295981974433886,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 26.295981974433886,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -39.13072982823504,
+     "truthful_v8": -3.9475199999971835,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999995868,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 26.36552999044784,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 26.36552999044784,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -39.39019445520967,
+     "truthful_v8": -3.9475199999971835,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999995845,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 26.30505356675161,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 26.30505356675161,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -38.84935267688338,
+     "truthful_v8": -3.9475199999972546,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999995889,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9441279581755025,
+    "voltage_max_pu": 1.0285479753719395,
+    "import_max_mw": 3.000000000000208,
+    "import_limit_mw": 4.0,
+    "lmp_min": 29.304135579276892,
+    "lmp_max": 189.40289179453038,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 2.0,
+    "truthful": 5.75,
+    "ask375": 4.782000000002881
+   }
+  },
+  {
+   "load_date": "2021-09-02",
+   "price_date": "2025-09-15",
+   "block": "test",
+   "inventory_price": 356.7,
+   "fleet_absent": {
+    "ok": false,
+    "failure": "fleet-absent pricing unavailable",
+    "peak_load_mw": 4.0123275000000005
+   },
+   "absent_lmp_range": null,
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": null,
+     "lp_bound_raw_truthful": 90.30167073916914,
+     "lp_bound_v8_absent": null,
+     "lp_bound_v8_truthful": 90.30167073916914,
+     "truthful_raw": 90.3016333569625,
+     "truthful_v8": 90.3016333569625,
+     "ask375_raw": 86.43896549236547,
+     "ask375_v8": 86.43896549236547,
+     "truthful_charge_mwh": 0.6956521731086478,
+     "truthful_discharge_mwh": 1.177599999607148,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.5887999999374753
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": null,
+     "lp_bound_raw_truthful": 76.47310006468979,
+     "lp_bound_v8_absent": null,
+     "lp_bound_v8_truthful": 76.47310006468979,
+     "truthful_raw": 76.47304508615895,
+     "truthful_v8": 76.47304508615895,
+     "ask375_raw": 84.37305576707493,
+     "ask375_v8": 84.37305576707493,
+     "truthful_charge_mwh": 0.6956521732940573,
+     "truthful_discharge_mwh": 1.1775999998489177,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.5887999999604536
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": null,
+     "lp_bound_raw_truthful": 70.92030410751624,
+     "lp_bound_v8_absent": null,
+     "lp_bound_v8_truthful": 70.92030410751624,
+     "truthful_raw": 70.92024116936511,
+     "truthful_v8": 70.92024116936511,
+     "ask375_raw": 83.54395623055427,
+     "ask375_v8": 83.54395623055427,
+     "truthful_charge_mwh": 0.6956521734201595,
+     "truthful_discharge_mwh": 1.1775999999611924,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.5888000000075112
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": null,
+     "lp_bound_raw_truthful": 109.92267596145439,
+     "lp_bound_v8_absent": null,
+     "lp_bound_v8_truthful": 109.92267596145439,
+     "truthful_raw": 109.92265627114102,
+     "truthful_v8": 109.92265627114102,
+     "ask375_raw": 89.29051324430824,
+     "ask375_v8": 89.29051324430824,
+     "truthful_charge_mwh": 0.6956521731406149,
+     "truthful_discharge_mwh": 1.1775999995684394,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.5887999997426842
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9300000000038577,
+    "voltage_max_pu": 1.0486467484630306,
+    "import_max_mw": 3.0000000853553344,
+    "import_limit_mw": 4.0,
+    "lmp_min": 270.40276222828265,
+    "lmp_max": 1087.6877287938119,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 0.75,
+    "truthful": 9.43699999999808,
+    "ask375": 20.20300000000134
+   }
+  },
+  {
+   "load_date": "2021-10-06",
+   "price_date": "2025-10-06",
+   "block": "train",
+   "inventory_price": 330.0,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 3.9305779999999997
+   },
+   "absent_lmp_range": [
+    279.0000000866866,
+    726.2588774579774
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 94.0213489260617,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 94.0213489260617,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -19.795533969247543,
+     "truthful_v8": -19.795533969247543,
+     "ask375_raw": 9.084780444902634,
+     "ask375_v8": 9.084780444902634,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999968555,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.5571978620293377
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 94.36270685981043,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 94.36270685981043,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -21.172033988101617,
+     "truthful_v8": -21.172033988101617,
+     "ask375_raw": 0.7267803215685138,
+     "ask375_v8": 0.7267803215685138,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.588799999996919,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.044575580562225325
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 94.4058072641563,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 94.4058072641563,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -21.76996793643508,
+     "truthful_v8": -21.76996793643508,
+     "ask375_raw": 0.06788898288808443,
+     "ask375_v8": 0.06788898288808443,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999970532,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.004163900670244009
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 92.05551186041322,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 92.05551186041322,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -17.62260628428899,
+     "truthful_v8": -17.62260628428899,
+     "ask375_raw": 3.6691902719005185,
+     "ask375_v8": 3.6691902719005185,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999970008,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.22504358407663122
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9314614097187379,
+    "voltage_max_pu": 1.0236927319872302,
+    "import_max_mw": 3.0000000000169913,
+    "import_limit_mw": 4.0,
+    "lmp_min": 279.00000006295664,
+    "lmp_max": 472.4714398610091,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 1.9840000000003783,
+    "truthful": 4.53099999999904,
+    "ask375": 3.437000000001717
+   }
+  },
+  {
+   "load_date": "2021-11-05",
+   "price_date": "2025-11-01",
+   "block": "train",
+   "inventory_price": 335.0,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 3.9631445000000003
+   },
+   "absent_lmp_range": [
+    274.1544557480271,
+    697.3085437667273
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 132.6623237899272,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 132.6623237899272,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -42.629825170638014,
+     "truthful_v8": -42.629825170638014,
+     "ask375_raw": 6.678408791847431,
+     "ask375_v8": 6.678408791847431,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999844078,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.5887996777843384
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 133.20277136228822,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 133.20277136228822,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -44.52193527544662,
+     "truthful_v8": -44.52193527544662,
+     "ask375_raw": 1.3725717773651809,
+     "ask375_v8": 1.3725717773651809,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999845531,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.12627722228126187
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 133.41601558891557,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 133.41601558891557,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -45.23764043250574,
+     "truthful_v8": -45.23764043250574,
+     "ask375_raw": 0.5661422323454524,
+     "ask375_v8": 0.5661422323454524,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999843869,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0520842284744259
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 134.41556446993758,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 134.41556446993758,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -40.14313037314051,
+     "truthful_v8": -40.14313037314051,
+     "ask375_raw": 6.641946223583062,
+     "ask375_v8": 6.641946223583062,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999861455,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.588790689105571
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9321304019140477,
+    "voltage_max_pu": 1.026204214617101,
+    "import_max_mw": 2.9999999998313003,
+    "import_limit_mw": 4.0,
+    "lmp_min": 274.1544563215647,
+    "lmp_max": 434.11977367022723,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 2.1090000000003783,
+    "truthful": 5.7189999999973224,
+    "ask375": 3.922000000002299
+   },
+   "grid": {
+    "ESS9": [
+     {
+      "charge_ask": 0.0,
+      "discharge_ask": 375.0,
+      "raw": 6.678408791847431,
+      "cycles_mwh": 0.5887996777843384
+     },
+     {
+      "charge_ask": 0.0,
+      "discharge_ask": 500.0,
+      "raw": 0.0,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 0.0,
+      "discharge_ask": 700.0,
+      "raw": 0.0,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 100.0,
+      "discharge_ask": 375.0,
+      "raw": 6.678408791847431,
+      "cycles_mwh": 0.5887996777843384
+     },
+     {
+      "charge_ask": 100.0,
+      "discharge_ask": 500.0,
+      "raw": 0.0,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 100.0,
+      "discharge_ask": 700.0,
+      "raw": 0.0,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 300.0,
+      "discharge_ask": 375.0,
+      "raw": 6.678408791847431,
+      "cycles_mwh": 0.5887996777843384
+     },
+     {
+      "charge_ask": 300.0,
+      "discharge_ask": 500.0,
+      "raw": 0.0,
+      "cycles_mwh": 0.0
+     },
+     {
+      "charge_ask": 300.0,
+      "discharge_ask": 700.0,
+      "raw": 0.0,
+      "cycles_mwh": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "load_date": "2021-12-02",
+   "price_date": "2025-12-01",
+   "block": "train",
+   "inventory_price": 275.0,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 3.4508862999999996
+   },
+   "absent_lmp_range": [
+    28.61496190260369,
+    393.01413345225495
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 127.29535062711898,
+     "lp_bound_raw_truthful": 114.94215901180644,
+     "lp_bound_v8_absent": 0.0,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": 69.23642006523832,
+     "truthful_v8": -128.10973818977945,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 1.1682419654073097,
+     "truthful_discharge_mwh": 1.5775999995191397,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 127.52817277735608,
+     "lp_bound_raw_truthful": 111.02590372531529,
+     "lp_bound_v8_absent": 0.0,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": 60.90599706085169,
+     "truthful_v8": -135.98572409159743,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 1.1682419653427485,
+     "truthful_discharge_mwh": 1.577599999483363,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 127.61449969346182,
+     "lp_bound_raw_truthful": 109.37186943621066,
+     "lp_bound_v8_absent": 0.0,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": 57.38898301263242,
+     "truthful_v8": -139.3348289553196,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 1.1682419655957306,
+     "truthful_discharge_mwh": 1.5775999995689478,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 125.88879268796472,
+     "lp_bound_raw_truthful": 118.59847265052127,
+     "lp_bound_v8_absent": 0.0,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": 79.59081555632537,
+     "truthful_v8": -118.69375027375878,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 1.1682419653531781,
+     "truthful_discharge_mwh": 1.5775999995343584,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9512672642499608,
+    "voltage_max_pu": 1.064605147762716,
+    "import_max_mw": 2.589382619190314,
+    "import_limit_mw": 4.0,
+    "lmp_min": 29.486956363136585,
+    "lmp_max": 389.5616249241777,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 2.186999999998079,
+    "truthful": 14.953000000001339,
+    "ask375": 4.360000000000582
+   }
+  },
+  {
+   "load_date": "2022-06-04",
+   "price_date": "2025-06-10",
+   "block": "train",
+   "inventory_price": 303.3,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 3.949637
+   },
+   "absent_lmp_range": [
+    254.14421471016163,
+    1910.1738094657485
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 1384.2477163786812,
+     "lp_bound_raw_truthful": 1202.0650693170444,
+     "lp_bound_v8_absent": 855.4740761814681,
+     "lp_bound_v8_truthful": 801.5281955543311,
+     "truthful_raw": 1202.0650237193581,
+     "truthful_v8": 799.3471727303877,
+     "ask375_raw": 1202.064509664941,
+     "ask375_v8": 799.9740431320607,
+     "truthful_charge_mwh": 0.8075407979001872,
+     "truthful_discharge_mwh": 1.272302531404868,
+     "ask375_charge_mwh": 0.7956521738771402,
+     "ask375_discharge_mwh": 1.2622399999724436
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 1388.0430058497225,
+     "lp_bound_raw_truthful": 1165.8150377744537,
+     "lp_bound_v8_absent": 855.3432941801979,
+     "lp_bound_v8_truthful": 771.5749062303518,
+     "truthful_raw": 1165.8149611435522,
+     "truthful_v8": 770.0373276800967,
+     "ask375_raw": 1165.8143964437245,
+     "ask375_v8": 770.6546597353667,
+     "truthful_charge_mwh": 0.7970616842369787,
+     "truthful_discharge_mwh": 1.2634330095873656,
+     "ask375_charge_mwh": 0.7956521738578441,
+     "ask375_discharge_mwh": 1.2622399999524756
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 1389.613574930247,
+     "lp_bound_raw_truthful": 1150.3849101279798,
+     "lp_bound_v8_absent": 855.3441082198891,
+     "lp_bound_v8_truthful": 758.8563550157456,
+     "truthful_raw": 1150.384865422452,
+     "truthful_v8": 757.332833906904,
+     "ask375_raw": 1150.3842921769235,
+     "ask375_v8": 757.9458425330276,
+     "truthful_charge_mwh": 0.7970604147258907,
+     "truthful_discharge_mwh": 1.263431935047393,
+     "ask375_charge_mwh": 0.7956521738496629,
+     "ask375_discharge_mwh": 1.2622399999409397
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 1391.2734440607985,
+     "lp_bound_raw_truthful": 1254.0501048174667,
+     "lp_bound_v8_absent": 857.7387189881837,
+     "lp_bound_v8_truthful": 838.1824787546624,
+     "truthful_raw": 1254.0500806590362,
+     "truthful_v8": 837.5080972824098,
+     "ask375_raw": 1254.04968523059,
+     "ask375_v8": 838.1474842270105,
+     "truthful_charge_mwh": 0.8482685208680649,
+     "truthful_discharge_mwh": 1.3067744760668405,
+     "ask375_charge_mwh": 0.7956521738842517,
+     "ask375_discharge_mwh": 1.2622399999724068
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9300000010123498,
+    "voltage_max_pu": 1.0471796955716515,
+    "import_max_mw": 3.463807215686195,
+    "import_limit_mw": 4.0,
+    "lmp_min": 259.8529166743509,
+    "lmp_max": 1620.934428801824,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 352,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 2.1089999999967404,
+    "truthful": 10.09400000000096,
+    "ask375": 10.764999999999418
+   },
+   "grid": {
+    "ESS9": [
+     {
+      "charge_ask": 0.0,
+      "discharge_ask": 375.0,
+      "raw": 1202.064509664941,
+      "cycles_mwh": 1.2622399999724436
+     },
+     {
+      "charge_ask": 0.0,
+      "discharge_ask": 500.0,
+      "raw": 1202.06456325833,
+      "cycles_mwh": 1.2622399999266314
+     },
+     {
+      "charge_ask": 0.0,
+      "discharge_ask": 700.0,
+      "raw": 1150.7423165002228,
+      "cycles_mwh": 1.183196000583378
+     },
+     {
+      "charge_ask": 100.0,
+      "discharge_ask": 375.0,
+      "raw": 1202.0645496081174,
+      "cycles_mwh": 1.2622399999901215
+     },
+     {
+      "charge_ask": 100.0,
+      "discharge_ask": 500.0,
+      "raw": 1202.0646125273586,
+      "cycles_mwh": 1.262239999914286
+     },
+     {
+      "charge_ask": 100.0,
+      "discharge_ask": 700.0,
+      "raw": 1202.064655537275,
+      "cycles_mwh": 1.2622399999915972
+     },
+     {
+      "charge_ask": 300.0,
+      "discharge_ask": 375.0,
+      "raw": 1202.0966357650414,
+      "cycles_mwh": 1.263755990451495
+     },
+     {
+      "charge_ask": 300.0,
+      "discharge_ask": 500.0,
+      "raw": 1202.064614844591,
+      "cycles_mwh": 1.262239999956427
+     },
+     {
+      "charge_ask": 300.0,
+      "discharge_ask": 700.0,
+      "raw": 1202.0645405474775,
+      "cycles_mwh": 1.262239999913676
+     }
+    ]
+   }
+  },
+  {
+   "load_date": "2022-07-03",
+   "price_date": "2025-07-09",
+   "block": "train",
+   "inventory_price": 180.0,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 4.0764707
+   },
+   "absent_lmp_range": [
+    29.165022128078384,
+    530.4777479814026
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 236.7654457240252,
+     "lp_bound_raw_truthful": 19.35598259215041,
+     "lp_bound_v8_absent": 148.11124325663275,
+     "lp_bound_v8_truthful": 13.225662957141395,
+     "truthful_raw": 19.35596854928714,
+     "truthful_v8": -67.0443405146162,
+     "ask375_raw": 108.54038384725561,
+     "ask375_v8": 108.54038384725561,
+     "truthful_charge_mwh": 0.6956521726621439,
+     "truthful_discharge_mwh": 1.1775999989393877,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.5887999995873014
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 237.4955816273598,
+     "lp_bound_raw_truthful": 17.154482099924337,
+     "lp_bound_v8_absent": 148.87628496672528,
+     "lp_bound_v8_truthful": 12.252354503030688,
+     "truthful_raw": 17.15447359716788,
+     "truthful_v8": -7.538276627508168,
+     "ask375_raw": 106.4765115503087,
+     "ask375_v8": 106.4765115503087,
+     "truthful_charge_mwh": 0.16945881659599885,
+     "truthful_discharge_mwh": 0.7322299423649885,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.5887999970565956
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 237.5878797382632,
+     "lp_bound_raw_truthful": 16.591686064866252,
+     "lp_bound_v8_absent": 148.97483594407117,
+     "lp_bound_v8_truthful": 11.808678959298646,
+     "truthful_raw": 16.591683041256758,
+     "truthful_v8": 0.06617325304256383,
+     "ask375_raw": 91.99505402083729,
+     "ask375_v8": 91.99505402083729,
+     "truthful_charge_mwh": 0.09999999999144378,
+     "truthful_discharge_mwh": 0.6734399999908915,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.5129421255841873
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 238.29892627664827,
+     "lp_bound_raw_truthful": 23.31924657002358,
+     "lp_bound_v8_absent": 149.16471352351994,
+     "lp_bound_v8_truthful": 14.729513487434076,
+     "truthful_raw": 23.319227708508834,
+     "truthful_v8": -64.18794745439695,
+     "ask375_raw": 111.98242657454,
+     "ask375_v8": 111.98242657454,
+     "truthful_charge_mwh": 0.6956521738385111,
+     "truthful_discharge_mwh": 1.1775999999350857,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.5887999998354415
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9328108239058663,
+    "voltage_max_pu": 1.0294214758565108,
+    "import_max_mw": 3.0000000000246745,
+    "import_limit_mw": 4.0,
+    "lmp_min": 29.985817512630334,
+    "lmp_max": 347.62379931172615,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 2.0930000000007567,
+    "truthful": 9.937999999998283,
+    "ask375": 3.5469999999986612
+   }
+  },
+  {
+   "load_date": "2022-08-02",
+   "price_date": "2025-08-25",
+   "block": "validation",
+   "inventory_price": 230.0,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 4.0332562
+   },
+   "absent_lmp_range": [
+    128.97775356079194,
+    556.5989623195007
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 152.72711732732546,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 119.14304677686368,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -45.13297179435884,
+     "truthful_v8": -45.13297179435884,
+     "ask375_raw": 6.991088360364818,
+     "ask375_v8": 6.991088360364818,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999989548,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0559286996858829
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 154.6689458730778,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 121.27209708561583,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -46.865384610624915,
+     "truthful_v8": -46.865384610624915,
+     "ask375_raw": 2.822313699315268,
+     "ask375_v8": 2.822313699315268,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999980839,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.022578504017121227
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 155.0662719243851,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 121.72543047938939,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -47.51403338289549,
+     "truthful_v8": -47.51403338289549,
+     "ask375_raw": 1.8124786233190266,
+     "ask375_v8": 1.8124786233190266,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.588799999998153,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.014499822431318567
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 161.91173897412938,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 127.36391803047474,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -41.02664843514361,
+     "truthful_v8": -41.02664843514361,
+     "ask375_raw": 75.05794337593895,
+     "ask375_v8": 75.05794337593895,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5887999999984663,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.587503167809842
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.941460889927487,
+    "voltage_max_pu": 1.024183039672324,
+    "import_max_mw": 3.00000000001761,
+    "import_limit_mw": 4.0,
+    "lmp_min": 128.97773579542994,
+    "lmp_max": 294.0581900943302,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 2.0320000000028813,
+    "truthful": 3.687999999998283,
+    "ask375": 3.0780000000013388
+   }
+  },
+  {
+   "load_date": "2022-09-02",
+   "price_date": "2025-09-23",
+   "block": "train",
+   "inventory_price": 349.0,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 3.9149379
+   },
+   "absent_lmp_range": [
+    234.0658701465297,
+    713.3419807423151
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 211.5554695947747,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 211.5554695947747,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -42.33251374939388,
+     "truthful_v8": -42.33251374939388,
+     "ask375_raw": -0.9779854109131065,
+     "ask375_v8": -0.9779854109131065,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.588800000175107,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.22494170741651942
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 213.14077021358162,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 213.14077021358162,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -43.29495306676762,
+     "truthful_v8": -43.29495306676762,
+     "ask375_raw": -0.31183222022565005,
+     "ask375_v8": -0.31183222022565005,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.588800000392674,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.07172710663326262
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 213.63712012808605,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 213.63712012808605,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -43.62651683233511,
+     "truthful_v8": -43.62651683233511,
+     "ask375_raw": -0.22139149415176007,
+     "ask375_v8": -0.22139149415176007,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5888000005031391,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.05092511898822429
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 216.39705556506306,
+     "lp_bound_raw_truthful": 0.0,
+     "lp_bound_v8_absent": 216.39705556506306,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -39.33214882255723,
+     "truthful_v8": -39.33214882255723,
+     "ask375_raw": -1.9151590832938155,
+     "ask375_v8": -1.9151590832938155,
+     "truthful_charge_mwh": 0.0,
+     "truthful_discharge_mwh": 0.5888000001240841,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.5884906298272108
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9506033546344113,
+    "voltage_max_pu": 1.0222120364183624,
+    "import_max_mw": 2.9507786454739344,
+    "import_limit_mw": 4.0,
+    "lmp_min": 234.06629757445256,
+    "lmp_max": 422.2449095979148,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 1.9380000000019209,
+    "truthful": 4.78099999999904,
+    "ask375": 3.5309999999990396
+   }
+  },
+  {
+   "load_date": "2022-10-08",
+   "price_date": "2025-10-23",
+   "block": "train",
+   "inventory_price": 300.0,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 4.0144279
+   },
+   "absent_lmp_range": [
+    29.518380808446235,
+    692.7432640270237
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 313.9140433240884,
+     "lp_bound_raw_truthful": 92.73424962855876,
+     "lp_bound_v8_absent": 190.25362630108106,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -6.692771456827785,
+     "truthful_v8": -106.36672368269555,
+     "ask375_raw": 2.9382871783378626,
+     "ask375_v8": 2.9382871783378626,
+     "truthful_charge_mwh": 0.5999999999632852,
+     "truthful_discharge_mwh": 1.0966399999673135,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0600716510597312
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 314.93730740942885,
+     "lp_bound_raw_truthful": 91.84521829844624,
+     "lp_bound_v8_absent": 191.22440046720396,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -14.146948961882885,
+     "truthful_v8": -112.95711269910922,
+     "ask375_raw": 1.2140272092311815,
+     "ask375_v8": 1.2140272092311815,
+     "truthful_charge_mwh": 0.5999999999614418,
+     "truthful_discharge_mwh": 1.0966399999657412,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.024820111765702188
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 315.0426045400311,
+     "lp_bound_raw_truthful": 91.42464994285126,
+     "lp_bound_v8_absent": 191.32412040072427,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -17.053150412826625,
+     "truthful_v8": -115.44545473020034,
+     "ask375_raw": 0.3140730804275145,
+     "ask375_v8": 0.3140730804275145,
+     "truthful_charge_mwh": 0.5999999999604483,
+     "truthful_discharge_mwh": 1.096639999964894,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0064210497523155335
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 317.5976617318016,
+     "lp_bound_raw_truthful": 93.76190665721083,
+     "lp_bound_v8_absent": 193.87744758117208,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": 4.493616606766892,
+     "truthful_v8": -99.2512164469982,
+     "ask375_raw": 22.433889743193845,
+     "ask375_v8": 22.433889743193845,
+     "truthful_charge_mwh": 0.6294127420063543,
+     "truthful_discharge_mwh": 1.1215349448326017,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.4471716369176355
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9300000001581842,
+    "voltage_max_pu": 1.0456349647660106,
+    "import_max_mw": 3.498473746205734,
+    "import_limit_mw": 4.0,
+    "lmp_min": 29.96467829104058,
+    "lmp_max": 417.33971483330225,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 2.172000000002299,
+    "truthful": 8.407000000002881,
+    "ask375": 3.5320000000028813
+   }
+  },
+  {
+   "load_date": "2022-11-02",
+   "price_date": "2025-11-09",
+   "block": "train",
+   "inventory_price": 30.0,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 3.5118336999999995
+   },
+   "absent_lmp_range": [
+    29.35809817780262,
+    334.1143687221929
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 159.70263332323273,
+     "lp_bound_raw_truthful": 109.72998930160031,
+     "lp_bound_v8_absent": 112.42003205664622,
+     "lp_bound_v8_truthful": 103.68132125988348,
+     "truthful_raw": 109.72997814283184,
+     "truthful_v8": -164.24793214545912,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 1.7457466798512515,
+     "truthful_discharge_mwh": 2.06639998982686,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 160.70967601758412,
+     "lp_bound_raw_truthful": 103.39613729728143,
+     "lp_bound_v8_absent": 112.64181070288907,
+     "lp_bound_v8_truthful": 101.97400921590791,
+     "truthful_raw": 103.39606824299324,
+     "truthful_v8": -62.11262681625097,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 1.0591243975359599,
+     "truthful_discharge_mwh": 1.485242890111203,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 160.9747039369294,
+     "lp_bound_raw_truthful": 101.82641961286855,
+     "lp_bound_v8_absent": 112.69980881765059,
+     "lp_bound_v8_truthful": 101.38439026665937,
+     "truthful_raw": 101.82635305871301,
+     "truthful_v8": 49.91358825493208,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 0.33266906415531083,
+     "truthful_discharge_mwh": 0.8703710959337756,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 156.27108867095666,
+     "lp_bound_raw_truthful": 117.37234901184496,
+     "lp_bound_v8_absent": 109.45783245571411,
+     "lp_bound_v8_truthful": 103.78144277695485,
+     "truthful_raw": 117.37233071388913,
+     "truthful_v8": -158.4553996365065,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 1.7457466780521589,
+     "truthful_discharge_mwh": 2.066399988302156,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9300000027316462,
+    "voltage_max_pu": 1.0488574990409014,
+    "import_max_mw": 2.999999999295375,
+    "import_limit_mw": 4.0,
+    "lmp_min": 29.35796499291117,
+    "lmp_max": 331.8644056318719,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 2.1090000000003783,
+    "truthful": 12.0,
+    "ask375": 5.51600000000326
+   }
+  },
+  {
+   "load_date": "2022-12-14",
+   "price_date": "2025-12-21",
+   "block": "train",
+   "inventory_price": 220.0,
+   "fleet_absent": {
+    "ok": true,
+    "failure": null,
+    "peak_load_mw": 3.8252444
+   },
+   "absent_lmp_range": [
+    28.584706522591524,
+    602.2108523856601
+   ],
+   "units": {
+    "ESS9": {
+     "lp_bound_raw_absent": 220.54960256720005,
+     "lp_bound_raw_truthful": 99.8420209123534,
+     "lp_bound_v8_absent": 33.20621035434564,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": 11.837776258850539,
+     "truthful_v8": -295.8359763980038,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 1.8302465168519508,
+     "truthful_discharge_mwh": 2.1379206518525247,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS14": {
+     "lp_bound_raw_absent": 223.6922055568491,
+     "lp_bound_raw_truthful": 87.64954680260786,
+     "lp_bound_v8_absent": 34.199314130176475,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -2.110300194723237,
+     "truthful_v8": -286.52505999601067,
+     "ask375_raw": 0.0,
+     "ask375_v8": 0.0,
+     "truthful_charge_mwh": 1.6813704726583658,
+     "truthful_discharge_mwh": 2.0119119680478352,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0
+    },
+    "ESS17": {
+     "lp_bound_raw_absent": 224.615589585958,
+     "lp_bound_raw_truthful": 82.90039024656892,
+     "lp_bound_v8_absent": 34.50108195359741,
+     "lp_bound_v8_truthful": 0.0,
+     "truthful_raw": -7.551150619731544,
+     "truthful_v8": -257.5922208342563,
+     "ask375_raw": 0.35174624994055637,
+     "ask375_v8": 0.35174624994055637,
+     "truthful_charge_mwh": 1.4622831080555354,
+     "truthful_discharge_mwh": 1.826476422648916,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.0025888524362409886
+    },
+    "ESS27": {
+     "lp_bound_raw_absent": 220.41883805853575,
+     "lp_bound_raw_truthful": 114.31971096843125,
+     "lp_bound_v8_absent": 33.48029478835437,
+     "lp_bound_v8_truthful": 0.9388048849849042,
+     "truthful_raw": 29.82728110695777,
+     "truthful_v8": -353.5199698951707,
+     "ask375_raw": 5.4463183408505405,
+     "ask375_v8": 5.4463183408505405,
+     "truthful_charge_mwh": 2.3263526029184063,
+     "truthful_discharge_mwh": 2.5578248431002217,
+     "ask375_charge_mwh": 0.0,
+     "ask375_discharge_mwh": 0.04008490256998473
+    }
+   },
+   "normality": {
+    "dispatch_optimal": true,
+    "qualified_for_settlement": false,
+    "price_qualification": "NOT_TESTED",
+    "physical_audit_passed": true,
+    "exact_physical_audit_passed": true,
+    "ac_replay_passed": true,
+    "simultaneous_max_mw": 0.0,
+    "voltage_min_pu": 0.9423534996081467,
+    "voltage_max_pu": 1.0638159269073235,
+    "import_max_mw": 3.0000000005965983,
+    "import_limit_mw": 4.0,
+    "lmp_min": 29.509757962333953,
+    "lmp_max": 366.1164239477456,
+    "lmp_below_zero_periods": 0,
+    "lmp_above_1500_periods": 0,
+    "v8_closure_residual_cny": 0.0,
+    "raw_cash_closure_residual_cny": 0.0
+   },
+   "seconds": {
+    "fleet_absent": 2.0469999999986612,
+    "truthful": 11.125,
+    "ask375": 3.2659999999996217
+   }
+  }
+ ]
+}

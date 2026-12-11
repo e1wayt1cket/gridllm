@@ -42,6 +42,10 @@ class FakeEnv:
         self.prev_soc = {nm: 0.5 for nm in NAMES}
         self._prev_block_actions = {}
         self.probe_records = []
+        self.block_settlement = None
+        self.day_settlement = None
+        self.day_activity = {nm: {"trading_periods": 0, "charge_periods": 0,
+                                  "discharge_periods": 0} for nm in NAMES}
         self.gap_solved_blocks = 0
         self.price_retried_blocks = 0
         self.suboptimal_price_blocks = 0
@@ -57,6 +61,8 @@ class FakeEnv:
         self.episode_starts += 1
         self.block = 0
         self.prev_soc = {nm: 0.5 for nm in NAMES}
+        self.block_settlement = []
+        self.day_settlement = None
         return {nm: np.zeros(self.obs_dim, dtype=np.float32) for nm in NAMES}
 
     def step(self, actions):
@@ -82,7 +88,22 @@ class FakeEnv:
         self.block += 1
         done = self.block >= BLOCKS
         payoff = {nm: float(block * 10 + j) for j, nm in enumerate(NAMES)}
+        self.block_settlement.append(
+            {nm: {"economic_payoff_cny": payoff[nm],
+                  "net_cash_cny": payoff[nm],
+                  "degradation_cny": 0.0,
+                  "inventory_value_cny": 0.0} for nm in NAMES})
+        self.day_settlement = {
+            "units": {nm: {"economic_payoff_cny": float(sum(
+                (b * 10 + j) for b in range(BLOCKS))),
+                "net_cash_cny": float(sum(
+                    (b * 10 + j) for b in range(BLOCKS))),
+                "degradation_cny": 0.0,
+                "inventory_value_cny": 0.0,
+                "charge_mwh": 0.0,
+                "discharge_mwh": 0.0} for j, nm in enumerate(NAMES)}}
         info = {"payoff": payoff,
+                "raw_payoff": payoff,
                 "charge_mwh": {nm: 0.0 for nm in NAMES},
                 "discharge_mwh": {nm: 0.0 for nm in NAMES}}
         obs = {nm: np.zeros(self.obs_dim, dtype=np.float32) for nm in NAMES}
@@ -94,9 +115,10 @@ def _pairs(count):
             for i in range(count)]
 
 
-def _small_trainer(env, experiment):
+def _small_trainer(env, experiment, device=None):
     return DirectMATD3Trainer(
-        env, DAV8DirectExperimentConfig(batch_size=4, start_steps=0))
+        env, DAV8DirectExperimentConfig(batch_size=4, start_steps=0),
+        device=device)
 
 
 def _install(monkeypatch, tmp_path, *, env, train=2, validation=2,

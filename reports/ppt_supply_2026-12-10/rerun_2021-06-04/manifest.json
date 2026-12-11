@@ -1,0 +1,27 @@
+{
+  "declared_integer_variables": 384,
+  "dispatch_status": 2,
+  "inputs": {
+    "data\\processed\\v2_cy_jn_2025\\price_curves.npz": "316595de0e5e4a01fcf0f1637d6bd12f97dbc7d435b1c12377362bdd5a9b73e1",
+    "docs\\2026-11-13-local-da-clearing-spec.md": "f6c73b989d0a431f0597167817c5767a9d74dd6440a8af17c3a8ea919fc34fb4",
+    "reports\\candidate_days_v3_2026-11-17\\evidence\\bus_active_load_mw.npz": "f5a6fddf538928db62b208da47745b26ba1476fb7ae8736ae11f149bd1591897",
+    "reports\\candidate_days_v3_2026-11-17\\evidence\\manifest.json": "07b9fdf920e6916ec39f35109626c3dceccd5251c9c4cbbe6478ffe849dffc11",
+    "reports\\candidate_days_v3_2026-11-17\\evidence\\split.json": "582a4a22380073f4b1dd5c8ed20791311398b7521f487078615e0617a91edf38",
+    "src\\grid.py": "7faf8a56edd8d8f27b09671ecc782e70e577fe839e2ac78b6d6993e96ca8d506",
+    "src\\local_da_accounting.py": "6d423cc90e393b2f969853ad1028ef32bd51e236c1d908942c9f06b272e0d1e7",
+    "src\\local_da_clearing.py": "e2d85c2e95dfb4b7c00dc5d9402c09a5f77cac6bf83cfd39293bdcffed208c54",
+    "src\\local_da_contracts.py": "a3edb80ad88f850f1df67f139d491aa5d7ad52572895a21c27cb0bf6a4b6ef73",
+    "src\\run_local_da.py": "2f26325dc7bb8aaa21c5dafc618c86a72bf51adf3e00ae6670a24a3aa929440c"
+  },
+  "outputs": {
+    "baseline.json": "1edee62ecbee617aa988f22056a54529d8d49b66544c9157c95b811832f38a71",
+    "baseline.npz": "b71ca9a0d2f2eb3b4d03b41682dea5fbb60a589da68086cca7cdfff131c2aea6",
+    "context.json": "9d0a7367581eec5d6380278f5807eedb8f9c617917dd84b913a9c8a5d4247460",
+    "exact_solver.log": "f0aa4832506c7a4eac175d471d034437cd84ba231e5e504f8dd1face942de9fc",
+    "inputs.npz": "1303f2bcb9dfe0219c117d1f7f9ca5b6a423c6d08d7cd072993133cc2ac5eab6",
+    "settlement.json": "100aea064c4222b7b6d27715f8fd3ef506c1aa6e997b417943dc0716fcf888a6"
+  },
+  "price_qualification": "SMOOTH_PASS",
+  "qualified_for_settlement": true,
+  "research_diagnostic_only": true
+}

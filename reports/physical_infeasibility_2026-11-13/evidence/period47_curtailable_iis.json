@@ -1,0 +1,1980 @@
+{
+  "bounds": [
+    {
+      "lower": 0.8649000000000001,
+      "upper": null,
+      "variable": "voltage_sq[0,17]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,1]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,2]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,3]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,4]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,5]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,6]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,7]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,8]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,9]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,10]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,11]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,12]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,13]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,14]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,15]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,16]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,17]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,18]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,19]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,20]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,21]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,22]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,23]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,24]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,25]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,26]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,27]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,28]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,29]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,30]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,31]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "charge_ESS9[0]"
+    },
+    {
+      "lower": null,
+      "upper": 0.4,
+      "variable": "discharge_ESS9[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "charge_ESS14[0]"
+    },
+    {
+      "lower": null,
+      "upper": 0.4,
+      "variable": "discharge_ESS14[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "charge_ESS17[0]"
+    },
+    {
+      "lower": null,
+      "upper": 0.4,
+      "variable": "discharge_ESS17[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "charge_ESS27[0]"
+    },
+    {
+      "lower": null,
+      "upper": 0.4,
+      "variable": "discharge_ESS27[0]"
+    },
+    {
+      "lower": null,
+      "upper": 0.3,
+      "variable": "generation_PV21[0]"
+    },
+    {
+      "lower": null,
+      "upper": 0.0,
+      "variable": "reactive_PV21[0]"
+    },
+    {
+      "lower": null,
+      "upper": 0.3,
+      "variable": "generation_PV23[0]"
+    },
+    {
+      "lower": null,
+      "upper": 0.0,
+      "variable": "reactive_PV23[0]"
+    },
+    {
+      "lower": null,
+      "upper": 0.1245259077445453,
+      "variable": "generation_WIND30[0]"
+    },
+    {
+      "lower": null,
+      "upper": 0.0,
+      "variable": "reactive_WIND30[0]"
+    }
+  ],
+  "iis_minimal": false,
+  "linear_constraints": [
+    {
+      "name": "voltage_relation_R8",
+      "rhs": 1.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,0]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_1",
+      "rhs": 0.015564,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,0]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,1]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,17]"
+        },
+        {
+          "coefficient": -0.000575259116172393,
+          "variable": "current_sq[0,0]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_1",
+      "rhs": 0.0093384,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,0]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,1]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,17]"
+        },
+        {
+          "coefficient": -0.0002932448856844086,
+          "variable": "current_sq[0,0]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_2",
+      "rhs": 0.0036,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,1]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,2]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,21]"
+        },
+        {
+          "coefficient": -0.003075951673242839,
+          "variable": "current_sq[0,1]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_2",
+      "rhs": 0.0016,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,1]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,2]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,21]"
+        },
+        {
+          "coefficient": -0.0015666763999011703,
+          "variable": "current_sq[0,1]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_3",
+      "rhs": 0.2956,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,2]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,3]"
+        },
+        {
+          "coefficient": -0.002283566556606246,
+          "variable": "current_sq[0,2]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_3",
+      "rhs": 0.19706666666666667,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,2]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,3]"
+        },
+        {
+          "coefficient": -0.001162996738118591,
+          "variable": "current_sq[0,2]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_4",
+      "rhs": 0.11142400000000001,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,3]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,4]"
+        },
+        {
+          "coefficient": -0.002377779275198471,
+          "variable": "current_sq[0,3]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_4",
+      "rhs": 0.055712000000000005,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,3]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,4]"
+        },
+        {
+          "coefficient": -0.0012110389853477385,
+          "variable": "current_sq[0,3]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_5",
+      "rhs": 0.057284,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,4]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,5]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,24]"
+        },
+        {
+          "coefficient": -0.005109948114372992,
+          "variable": "current_sq[0,4]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_5",
+      "rhs": 0.01909466666666667,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,4]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,5]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,24]"
+        },
+        {
+          "coefficient": -0.0044111517910399335,
+          "variable": "current_sq[0,4]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_6",
+      "rhs": 0.0044745,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,5]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,6]"
+        },
+        {
+          "coefficient": -0.0011679881404281127,
+          "variable": "current_sq[0,5]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_6",
+      "rhs": 0.00223725,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,5]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,6]"
+        },
+        {
+          "coefficient": -0.00386084968641515,
+          "variable": "current_sq[0,5]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_7",
+      "rhs": 0.00024,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,6]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,7]"
+        },
+        {
+          "coefficient": -0.0044386045037423045,
+          "variable": "current_sq[0,6]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_7",
+      "rhs": 0.00012,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,6]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,7]"
+        },
+        {
+          "coefficient": -0.0014668483537107332,
+          "variable": "current_sq[0,6]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_8",
+      "rhs": 0.6282000000000001,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,7]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,8]"
+        },
+        {
+          "coefficient": -0.0064264304735093805,
+          "variable": "current_sq[0,7]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_8",
+      "rhs": 0.20940000000000006,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,7]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,8]"
+        },
+        {
+          "coefficient": -0.00461704713630771,
+          "variable": "current_sq[0,7]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_9",
+      "rhs": 0.004,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,8]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,9]"
+        },
+        {
+          "coefficient": -0.0065137800139260125,
+          "variable": "current_sq[0,8]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "charge_ESS9[0]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "discharge_ESS9[0]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_9",
+      "rhs": 0.0013333333333333335,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,8]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,9]"
+        },
+        {
+          "coefficient": -0.00461704713630771,
+          "variable": "current_sq[0,8]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_10",
+      "rhs": 0.0192,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,9]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,10]"
+        },
+        {
+          "coefficient": -0.0012266371175649942,
+          "variable": "current_sq[0,9]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_10",
+      "rhs": 0.012799999999999999,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,9]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,10]"
+        },
+        {
+          "coefficient": -0.0004055514376486502,
+          "variable": "current_sq[0,9]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_11",
+      "rhs": 0.5556,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,10]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,11]"
+        },
+        {
+          "coefficient": -0.0023359762808562255,
+          "variable": "current_sq[0,10]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_11",
+      "rhs": 0.3241,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,10]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,11]"
+        },
+        {
+          "coefficient": -0.000772419507398506,
+          "variable": "current_sq[0,10]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_12",
+      "rhs": 0.088,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,11]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,12]"
+        },
+        {
+          "coefficient": -0.009159223237972592,
+          "variable": "current_sq[0,11]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_12",
+      "rhs": 0.051333333333333335,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,11]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,12]"
+        },
+        {
+          "coefficient": -0.007206337084372169,
+          "variable": "current_sq[0,11]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_13",
+      "rhs": 0.068584,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,12]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,13]"
+        },
+        {
+          "coefficient": -0.0033791793635462915,
+          "variable": "current_sq[0,12]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_13",
+      "rhs": 0.045722666666666675,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,12]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,13]"
+        },
+        {
+          "coefficient": -0.004447963383072657,
+          "variable": "current_sq[0,12]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_14",
+      "rhs": 0.0846,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,13]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,14]"
+        },
+        {
+          "coefficient": -0.0036873984561592655,
+          "variable": "current_sq[0,13]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "charge_ESS14[0]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "discharge_ESS14[0]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_14",
+      "rhs": 0.014100000000000001,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,13]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,14]"
+        },
+        {
+          "coefficient": -0.003281847018510616,
+          "variable": "current_sq[0,13]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_15",
+      "rhs": 0.0032967,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,14]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,15]"
+        },
+        {
+          "coefficient": -0.004656354429495194,
+          "variable": "current_sq[0,14]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_15",
+      "rhs": 0.0010989,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,14]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,15]"
+        },
+        {
+          "coefficient": -0.0034003928233617598,
+          "variable": "current_sq[0,14]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_16",
+      "rhs": 0.0007140000000000001,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,15]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,16]"
+        },
+        {
+          "coefficient": -0.008042396971217078,
+          "variable": "current_sq[0,15]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_16",
+      "rhs": 0.00023800000000000007,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,15]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,16]"
+        },
+        {
+          "coefficient": -0.010737754218358878,
+          "variable": "current_sq[0,15]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_17",
+      "rhs": 0.7008,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,16]"
+        },
+        {
+          "coefficient": -0.004567133113212492,
+          "variable": "current_sq[0,16]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "charge_ESS17[0]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "discharge_ESS17[0]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_17",
+      "rhs": 0.31146666666666667,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,16]"
+        },
+        {
+          "coefficient": -0.003581331157081926,
+          "variable": "current_sq[0,16]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_18",
+      "rhs": 0.0045000000000000005,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,17]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,18]"
+        },
+        {
+          "coefficient": -0.001023237473451979,
+          "variable": "current_sq[0,17]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_18",
+      "rhs": 0.0020000000000000005,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,17]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,18]"
+        },
+        {
+          "coefficient": -0.0009764430768002116,
+          "variable": "current_sq[0,17]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_19",
+      "rhs": 0.0001264,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,18]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,19]"
+        },
+        {
+          "coefficient": -0.009385084192478455,
+          "variable": "current_sq[0,18]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_19",
+      "rhs": 5.6177777777777785e-05,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,18]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,19]"
+        },
+        {
+          "coefficient": -0.008456683362907391,
+          "variable": "current_sq[0,18]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_20",
+      "rhs": 1.5e-05,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,19]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,20]"
+        },
+        {
+          "coefficient": -0.002554974057186496,
+          "variable": "current_sq[0,19]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_20",
+      "rhs": 6.6666666666666675e-06,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,19]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,20]"
+        },
+        {
+          "coefficient": -0.0029848585810940656,
+          "variable": "current_sq[0,19]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_21",
+      "rhs": 1.95e-05,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,20]"
+        },
+        {
+          "coefficient": -0.004423006371525048,
+          "variable": "current_sq[0,20]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "generation_PV21[0]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_21",
+      "rhs": 8.666666666666668e-06,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,20]"
+        },
+        {
+          "coefficient": -0.005848051730893536,
+          "variable": "current_sq[0,20]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "reactive_PV21[0]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_22",
+      "rhs": 0.03684,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,21]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,22]"
+        },
+        {
+          "coefficient": -0.0028151509025703225,
+          "variable": "current_sq[0,21]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_22",
+      "rhs": 0.020466666666666668,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,21]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,22]"
+        },
+        {
+          "coefficient": -0.0019235616650319825,
+          "variable": "current_sq[0,21]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_23",
+      "rhs": 0.186704,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,22]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,23]"
+        },
+        {
+          "coefficient": -0.005602849092438275,
+          "variable": "current_sq[0,22]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "generation_PV23[0]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_23",
+      "rhs": 0.08890666666666668,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,22]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,23]"
+        },
+        {
+          "coefficient": -0.004424254222102428,
+          "variable": "current_sq[0,22]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "reactive_PV23[0]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_24",
+      "rhs": 0.042756,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,23]"
+        },
+        {
+          "coefficient": -0.00559037058666447,
+          "variable": "current_sq[0,23]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_24",
+      "rhs": 0.020360000000000003,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,23]"
+        },
+        {
+          "coefficient": -0.00437434019900721,
+          "variable": "current_sq[0,23]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_25",
+      "rhs": 1.8e-05,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,24]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,25]"
+        },
+        {
+          "coefficient": -0.001266568336041169,
+          "variable": "current_sq[0,24]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_25",
+      "rhs": 7.5e-06,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,24]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,25]"
+        },
+        {
+          "coefficient": -0.000645138748505699,
+          "variable": "current_sq[0,24]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_26",
+      "rhs": 0.0014,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,25]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,26]"
+        },
+        {
+          "coefficient": -0.0017731956704576369,
+          "variable": "current_sq[0,25]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_26",
+      "rhs": 0.0005833333333333334,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,25]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,26]"
+        },
+        {
+          "coefficient": -0.0009028198927347644,
+          "variable": "current_sq[0,25]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_27",
+      "rhs": 0.03868,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,26]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,27]"
+        },
+        {
+          "coefficient": -0.006607368807229547,
+          "variable": "current_sq[0,26]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "charge_ESS27[0]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "discharge_ESS27[0]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_27",
+      "rhs": 0.012893333333333335,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,26]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,27]"
+        },
+        {
+          "coefficient": -0.0058255904205006875,
+          "variable": "current_sq[0,26]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_28",
+      "rhs": 0.015744,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,27]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,28]"
+        },
+        {
+          "coefficient": -0.0050176071716468386,
+          "variable": "current_sq[0,27]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_28",
+      "rhs": 0.009184000000000001,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,27]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,28]"
+        },
+        {
+          "coefficient": -0.004371220572563759,
+          "variable": "current_sq[0,27]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_29",
+      "rhs": 0.0035399,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,28]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,29]"
+        },
+        {
+          "coefficient": -0.0031664208401029226,
+          "variable": "current_sq[0,28]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_29",
+      "rhs": 0.010619699999999998,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,28]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,29]"
+        },
+        {
+          "coefficient": -0.0016128468712642474,
+          "variable": "current_sq[0,28]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_30",
+      "rhs": 0.043626,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,29]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,30]"
+        },
+        {
+          "coefficient": -0.006079528012997612,
+          "variable": "current_sq[0,29]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "generation_WIND30[0]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_30",
+      "rhs": 0.020358800000000003,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,29]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,30]"
+        },
+        {
+          "coefficient": -0.006008400530086925,
+          "variable": "current_sq[0,29]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "reactive_WIND30[0]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_31",
+      "rhs": 0.145,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,30]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_p[0,31]"
+        },
+        {
+          "coefficient": -0.0019372880213831675,
+          "variable": "current_sq[0,30]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_31",
+      "rhs": 0.06904761904761905,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,30]"
+        },
+        {
+          "coefficient": -1.0,
+          "variable": "branch_q[0,31]"
+        },
+        {
+          "coefficient": -0.0022579856197699464,
+          "variable": "current_sq[0,30]"
+        }
+      ]
+    },
+    {
+      "name": "active_balance_0_32",
+      "rhs": 0.004,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_p[0,31]"
+        },
+        {
+          "coefficient": -0.002127585234433688,
+          "variable": "current_sq[0,31]"
+        }
+      ]
+    },
+    {
+      "name": "reactive_balance_0_32",
+      "rhs": 0.002666666666666667,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "variable": "branch_q[0,31]"
+        },
+        {
+          "coefficient": -0.0033080518806356055,
+          "variable": "current_sq[0,31]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R75",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,0]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,1]"
+        },
+        {
+          "coefficient": 0.001150518232344786,
+          "variable": "branch_p[0,0]"
+        },
+        {
+          "coefficient": 0.0005864897713688172,
+          "variable": "branch_q[0,0]"
+        },
+        {
+          "coefficient": -4.169156137195047e-07,
+          "variable": "current_sq[0,0]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R76",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,1]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,2]"
+        },
+        {
+          "coefficient": 0.006151903346485678,
+          "variable": "branch_p[0,1]"
+        },
+        {
+          "coefficient": 0.0031333527998023405,
+          "variable": "branch_q[0,1]"
+        },
+        {
+          "coefficient": -1.1915953638132712e-05,
+          "variable": "current_sq[0,1]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R77",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,2]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,3]"
+        },
+        {
+          "coefficient": 0.004567133113212492,
+          "variable": "branch_p[0,2]"
+        },
+        {
+          "coefficient": 0.002325993476237182,
+          "variable": "branch_q[0,2]"
+        },
+        {
+          "coefficient": -6.567237631324989e-06,
+          "variable": "current_sq[0,2]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R78",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,3]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,4]"
+        },
+        {
+          "coefficient": 0.004755558550396942,
+          "variable": "branch_p[0,3]"
+        },
+        {
+          "coefficient": 0.002422077970695477,
+          "variable": "branch_q[0,3]"
+        },
+        {
+          "coefficient": -7.120449705595445e-06,
+          "variable": "current_sq[0,3]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R79",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,4]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,5]"
+        },
+        {
+          "coefficient": 0.010219896228745985,
+          "variable": "branch_p[0,4]"
+        },
+        {
+          "coefficient": 0.008822303582079867,
+          "variable": "branch_q[0,4]"
+        },
+        {
+          "coefficient": -4.5569829855178915e-05,
+          "variable": "current_sq[0,4]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R80",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,5]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,6]"
+        },
+        {
+          "coefficient": 0.0023359762808562255,
+          "variable": "branch_p[0,5]"
+        },
+        {
+          "coefficient": 0.0077216993728303,
+          "variable": "branch_q[0,5]"
+        },
+        {
+          "coefficient": -1.627035659727268e-05,
+          "variable": "current_sq[0,5]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R81",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,6]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,7]"
+        },
+        {
+          "coefficient": 0.008877209007484609,
+          "variable": "branch_p[0,6]"
+        },
+        {
+          "coefficient": 0.0029336967074214664,
+          "variable": "branch_q[0,6]"
+        },
+        {
+          "coefficient": -2.185285403342536e-05,
+          "variable": "current_sq[0,6]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R82",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,7]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,8]"
+        },
+        {
+          "coefficient": 0.012852860947018761,
+          "variable": "branch_p[0,7]"
+        },
+        {
+          "coefficient": 0.00923409427261542,
+          "variable": "branch_q[0,7]"
+        },
+        {
+          "coefficient": -6.261613288973723e-05,
+          "variable": "current_sq[0,7]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R83",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,8]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,9]"
+        },
+        {
+          "coefficient": 0.013027560027852025,
+          "variable": "branch_p[0,8]"
+        },
+        {
+          "coefficient": 0.00923409427261542,
+          "variable": "branch_q[0,8]"
+        },
+        {
+          "coefficient": -6.374645432870918e-05,
+          "variable": "current_sq[0,8]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R84",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,9]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,10]"
+        },
+        {
+          "coefficient": 0.0024532742351299885,
+          "variable": "branch_p[0,9]"
+        },
+        {
+          "coefficient": 0.0008111028752973004,
+          "variable": "branch_q[0,9]"
+        },
+        {
+          "coefficient": -1.6691105867670446e-06,
+          "variable": "current_sq[0,9]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R85",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,10]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,11]"
+        },
+        {
+          "coefficient": 0.004671952561712451,
+          "variable": "branch_p[0,10]"
+        },
+        {
+          "coefficient": 0.001544839014797012,
+          "variable": "branch_q[0,10]"
+        },
+        {
+          "coefficient": -6.053417080132634e-06,
+          "variable": "current_sq[0,10]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R86",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,11]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,12]"
+        },
+        {
+          "coefficient": 0.018318446475945185,
+          "variable": "branch_p[0,11]"
+        },
+        {
+          "coefficient": 0.014412674168744338,
+          "variable": "branch_q[0,11]"
+        },
+        {
+          "coefficient": -0.0001358226644966147,
+          "variable": "current_sq[0,11]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R87",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,12]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,13]"
+        },
+        {
+          "coefficient": 0.006758358727092583,
+          "variable": "branch_p[0,12]"
+        },
+        {
+          "coefficient": 0.008895926766145314,
+          "variable": "branch_q[0,12]"
+        },
+        {
+          "coefficient": -3.120323142817228e-05,
+          "variable": "current_sq[0,12]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R88",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,13]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,14]"
+        },
+        {
+          "coefficient": 0.007374796912318531,
+          "variable": "branch_p[0,13]"
+        },
+        {
+          "coefficient": 0.006563694037021232,
+          "variable": "branch_q[0,13]"
+        },
+        {
+          "coefficient": -2.436742722739275e-05,
+          "variable": "current_sq[0,13]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R89",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,14]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,15]"
+        },
+        {
+          "coefficient": 0.009312708858990389,
+          "variable": "branch_p[0,14]"
+        },
+        {
+          "coefficient": 0.0068007856467235195,
+          "variable": "branch_q[0,14]"
+        },
+        {
+          "coefficient": -3.324430792624968e-05,
+          "variable": "current_sq[0,14]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R90",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,15]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,16]"
+        },
+        {
+          "coefficient": 0.016084793942434155,
+          "variable": "branch_p[0,15]"
+        },
+        {
+          "coefficient": 0.021475508436717756,
+          "variable": "branch_q[0,15]"
+        },
+        {
+          "coefficient": -0.0001799795146965255,
+          "variable": "current_sq[0,15]"
+        }
+      ]
+    },
+    {
+      "name": "voltage_relation_R91",
+      "rhs": 0.0,
+      "sense": "=",
+      "terms": [
+        {
+          "coefficient": -1.0,
+          "variable": "voltage_sq[0,16]"
+        },
+        {
+          "coefficient": 1.0,
+          "variable": "voltage_sq[0,17]"
+        },
+        {
+          "coefficient": 0.009134266226424983,
+          "variable": "branch_p[0,16]"
+        },
+        {
+          "coefficient": 0.007162662314163852,
+          "variable": "branch_q[0,16]"
+        },
+        {
+          "coefficient": -3.3684637730487794e-05,
+          "variable": "current_sq[0,16]"
+        }
+      ]
+    }
+  ],
+  "original_periods": [
+    47
+  ],
+  "quadratic_constraints": []
+}

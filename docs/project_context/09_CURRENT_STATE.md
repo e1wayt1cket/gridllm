@@ -2,7 +2,17 @@
 
 > 本文件回答一个问题：**今天这个仓库里，什么已经发生、什么正在发生、什么被阻塞。**
 > 历史实验结论集中记录在 `reports/` 与 `10_DECISION_LOG.md`，此处只留索引与当前设计状态。
-> 最后更新：2026-11-12
+> 最后更新：2026-11-12（正文为 v4 快照）
+
+> **2026-12-02 状态覆盖**：v7（`07ab27f7`，`V7_candidate_009`）已封存为历史只读；
+> v8（`1e8b9f3b`，`V8_candidate_003`）是当前协议，已 finalize 为
+> `GO_FORMAL_TRAINING`，采用 direct MATD3（结算日收益，无差分奖励、anchor、hinge），
+> 正式训练已授权但尚未启动。M8 的 critic `FAIL` 经用户决定（D-015）作为残余风险
+> 接受。以下正文按 v4 记录，属于历史快照；当前状态以
+> `.claude/rules/training_contract.md`、
+> `reports/audit_remediation_2026-11-15/SUPERSEDE_V7.md`、
+> `reports/audit_remediation_2026-11-15/V8_GO_DIRECT.md` 和
+> `reports/v2_cy_jn_2025/formal_training_v8/` 为准。
 
 ---
 

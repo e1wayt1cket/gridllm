@@ -1,0 +1,276 @@
+{
+  "pair": {
+    "pair_key": "2022-07-23|2025-07-13",
+    "load_date": "2022-07-23",
+    "price_date": "2025-07-13"
+  },
+  "records": {
+    "6.0": {
+      "base_cash": 1227.639830952598,
+      "rows": [
+        {
+          "common_offer": 0.0,
+          "lmp_mean": 126.39359840647276,
+          "lmp_max": 233.50564673148176,
+          "dLMP_mean": 0.0,
+          "fleet_discharge_mwh": 11.065604012706043,
+          "fleet_charge_mwh": 10.291120056286179,
+          "cash_total": 1227.639830952598,
+          "dcash": 0.0,
+          "periods_at_cap": 6,
+          "unserved_mwh": 5.36843400441916e-07
+        },
+        {
+          "common_offer": 25.0,
+          "lmp_mean": 126.38845458197319,
+          "lmp_max": 233.508474733722,
+          "dLMP_mean": -0.005143824499589803,
+          "fleet_discharge_mwh": 10.983173431506748,
+          "fleet_charge_mwh": 10.193730425474623,
+          "cash_total": 1226.1681635235507,
+          "dcash": -1.4716674290473293,
+          "periods_at_cap": 6,
+          "unserved_mwh": 5.2187512178256476e-08
+        },
+        {
+          "common_offer": 50.0,
+          "lmp_mean": 125.13669229401432,
+          "lmp_max": 233.50769145196082,
+          "dLMP_mean": -1.256906112458445,
+          "fleet_discharge_mwh": 9.087445297134463,
+          "fleet_charge_mwh": 7.953976017020603,
+          "cash_total": 1197.3016700497258,
+          "dcash": -30.338160902872232,
+          "periods_at_cap": 6,
+          "unserved_mwh": 1.6693019378671892e-07
+        },
+        {
+          "common_offer": 100.0,
+          "lmp_mean": 123.27345567390142,
+          "lmp_max": 233.50374874365323,
+          "dLMP_mean": -3.120142732571345,
+          "fleet_discharge_mwh": 5.136599110076201,
+          "fleet_charge_mwh": 3.2861520932481,
+          "cash_total": 893.1373743238953,
+          "dcash": -334.5024566287027,
+          "periods_at_cap": 2,
+          "unserved_mwh": 4.2356743404235756e-07
+        },
+        {
+          "common_offer": 150.0,
+          "lmp_mean": 122.59195051300156,
+          "lmp_max": 233.50797105697978,
+          "dLMP_mean": -3.801647893471205,
+          "fleet_discharge_mwh": 2.355216259425683,
+          "fleet_charge_mwh": 1.928036555872565e-05,
+          "cash_total": 509.95250820778546,
+          "dcash": -717.6873227448125,
+          "periods_at_cap": 0,
+          "unserved_mwh": 2.611945061521502e-07
+        },
+        {
+          "common_offer": 300.0,
+          "lmp_mean": 122.74467686029348,
+          "lmp_max": 236.51357323349924,
+          "dLMP_mean": -3.6489215461792903,
+          "fleet_discharge_mwh": 7.28576035880305e-07,
+          "fleet_charge_mwh": 1.915030657961442e-06,
+          "cash_total": -2.4543130662649332e-05,
+          "dcash": -1227.6398554957286,
+          "periods_at_cap": 0,
+          "unserved_mwh": 4.7316790168389345e-07
+        },
+        {
+          "common_offer": 600.0,
+          "lmp_mean": 122.74338971809374,
+          "lmp_max": 236.51422893514084,
+          "dLMP_mean": -3.650208688379029,
+          "fleet_discharge_mwh": 1.3934669088311207e-07,
+          "fleet_charge_mwh": 3.6668558697797395e-06,
+          "cash_total": -0.0002541918232504929,
+          "dcash": -1227.6400851444212,
+          "periods_at_cap": 0,
+          "unserved_mwh": 7.438395489551991e-07
+        }
+      ]
+    },
+    "5.0": {
+      "base_cash": 733.8200923988546,
+      "rows": [
+        {
+          "common_offer": 0.0,
+          "lmp_mean": 140.21217168087037,
+          "lmp_max": 233.50812247777458,
+          "dLMP_mean": 0.0,
+          "fleet_discharge_mwh": 10.128066197936255,
+          "fleet_charge_mwh": 9.18344305200485,
+          "cash_total": 733.8200923988546,
+          "dcash": 0.0,
+          "periods_at_cap": 25,
+          "unserved_mwh": 1.7024295698582279e-07
+        },
+        {
+          "common_offer": 25.0,
+          "lmp_mean": 137.36838292118438,
+          "lmp_max": 233.50797656606528,
+          "dLMP_mean": -2.8437887596859333,
+          "fleet_discharge_mwh": 9.275794840278548,
+          "fleet_charge_mwh": 8.176506195479154,
+          "cash_total": 811.816234315951,
+          "dcash": 77.99614191709634,
+          "periods_at_cap": 25,
+          "unserved_mwh": 2.4884011078114916e-07
+        },
+        {
+          "common_offer": 50.0,
+          "lmp_mean": 133.25780398549009,
+          "lmp_max": 233.50725109693647,
+          "dLMP_mean": -6.9543676953802525,
+          "fleet_discharge_mwh": 7.128718497174909,
+          "fleet_charge_mwh": 5.639790287730643,
+          "cash_total": 851.5496037897578,
+          "dcash": 117.72951139090321,
+          "periods_at_cap": 19,
+          "unserved_mwh": 2.030260111489978e-07
+        },
+        {
+          "common_offer": 100.0,
+          "lmp_mean": 126.87095360301647,
+          "lmp_max": 233.50720478034307,
+          "dLMP_mean": -13.34121807785386,
+          "fleet_discharge_mwh": 4.797277576952642,
+          "fleet_charge_mwh": 2.8852523549657105,
+          "cash_total": 812.8521746759523,
+          "dcash": 79.03208227709763,
+          "periods_at_cap": 5,
+          "unserved_mwh": 3.724387979482547e-07
+        },
+        {
+          "common_offer": 150.0,
+          "lmp_mean": 125.7927050580024,
+          "lmp_max": 233.50852596444565,
+          "dLMP_mean": -14.419466622867947,
+          "fleet_discharge_mwh": 2.3599210023410038,
+          "fleet_charge_mwh": 0.005577748201188896,
+          "cash_total": 510.8160601936013,
+          "dcash": -223.00403220525334,
+          "periods_at_cap": 2,
+          "unserved_mwh": 2.343204787463178e-08
+        },
+        {
+          "common_offer": 300.0,
+          "lmp_mean": 128.2798079840598,
+          "lmp_max": 302.1788875490863,
+          "dLMP_mean": -11.93236369681053,
+          "fleet_discharge_mwh": 0.2095582388055197,
+          "fleet_charge_mwh": 3.0525639500081185e-07,
+          "cash_total": 62.86786114370776,
+          "dcash": -670.9522312551469,
+          "periods_at_cap": 2,
+          "unserved_mwh": 1.6989545996867836e-07
+        },
+        {
+          "common_offer": 600.0,
+          "lmp_mean": 134.46175809897088,
+          "lmp_max": 604.370794417364,
+          "dLMP_mean": -5.750413581899458,
+          "fleet_discharge_mwh": 0.20955806509805444,
+          "fleet_charge_mwh": 2.556238051553066e-07,
+          "cash_total": 125.73816116569915,
+          "dcash": -608.0819312331555,
+          "periods_at_cap": 2,
+          "unserved_mwh": 1.5577136119723245e-07
+        }
+      ]
+    },
+    "4.0": {
+      "base_cash": 594.6465529528839,
+      "rows": [
+        {
+          "common_offer": 0.0,
+          "lmp_mean": 159.1536428632396,
+          "lmp_max": 233.50849591888587,
+          "dLMP_mean": 0.0,
+          "fleet_discharge_mwh": 6.940862211029787,
+          "fleet_charge_mwh": 5.41784287644215,
+          "cash_total": 594.6465529528839,
+          "dcash": 0.0,
+          "periods_at_cap": 51,
+          "unserved_mwh": 2.4667026925745572e-08
+        },
+        {
+          "common_offer": 25.0,
+          "lmp_mean": 160.8478612953629,
+          "lmp_max": 233.50852780134792,
+          "dLMP_mean": 1.6942184321232825,
+          "fleet_discharge_mwh": 6.910607724853646,
+          "fleet_charge_mwh": 5.382097973566155,
+          "cash_total": 646.4088764809528,
+          "dcash": 51.76232352806892,
+          "periods_at_cap": 49,
+          "unserved_mwh": 6.029960885887491e-09
+        },
+        {
+          "common_offer": 50.0,
+          "lmp_mean": 169.7719198781579,
+          "lmp_max": 233.50854182946304,
+          "dLMP_mean": 10.618277014918256,
+          "fleet_discharge_mwh": 4.799796456356207,
+          "fleet_charge_mwh": 2.888228326787917,
+          "cash_total": 669.2245885491814,
+          "dcash": 74.57803559629747,
+          "periods_at_cap": 54,
+          "unserved_mwh": 4.463862037168501e-09
+        },
+        {
+          "common_offer": 100.0,
+          "lmp_mean": 177.89162704456126,
+          "lmp_max": 237.61330796144497,
+          "dLMP_mean": 18.73798418132166,
+          "fleet_discharge_mwh": 3.9830745847816678,
+          "fleet_charge_mwh": 1.9232922803998607,
+          "cash_total": 726.1210993355102,
+          "dcash": 131.47454638262627,
+          "periods_at_cap": 54,
+          "unserved_mwh": 1.4258047953211408e-07
+        },
+        {
+          "common_offer": 150.0,
+          "lmp_mean": 172.41266554635894,
+          "lmp_max": 238.9645953385807,
+          "dLMP_mean": 13.259022683119335,
+          "fleet_discharge_mwh": 3.416145304566891,
+          "fleet_charge_mwh": 1.2534798037395074,
+          "cash_total": 713.3479184618984,
+          "dcash": 118.70136550901452,
+          "periods_at_cap": 51,
+          "unserved_mwh": 3.116150702481084e-08
+        },
+        {
+          "common_offer": 300.0,
+          "lmp_mean": 207.8479042206708,
+          "lmp_max": 341.0476483244956,
+          "dLMP_mean": 48.69426135743119,
+          "fleet_discharge_mwh": 3.2045621800475863,
+          "fleet_charge_mwh": 1.0034997431394672,
+          "cash_total": 1045.3670461092026,
+          "dcash": 450.72049315631875,
+          "periods_at_cap": 39,
+          "unserved_mwh": 2.9003238764478444e-08
+        },
+        {
+          "common_offer": 600.0,
+          "lmp_mean": 328.5759892978085,
+          "lmp_max": 645.003853812725,
+          "dLMP_mean": 169.42234643456896,
+          "fleet_discharge_mwh": 3.2045620087673665,
+          "fleet_charge_mwh": 1.0034995515920613,
+          "cash_total": 2004.7044106598155,
+          "dcash": 1410.0578577069316,
+          "periods_at_cap": 39,
+          "unserved_mwh": 4.5442522735757824e-08
+        }
+      ]
+    }
+  }
+}

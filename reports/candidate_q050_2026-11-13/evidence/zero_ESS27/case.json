@@ -1,0 +1,5 @@
+{
+  "allow_emergency_shedding": false,
+  "label": "zero_ESS27",
+  "terminal_soc_equal": false
+}

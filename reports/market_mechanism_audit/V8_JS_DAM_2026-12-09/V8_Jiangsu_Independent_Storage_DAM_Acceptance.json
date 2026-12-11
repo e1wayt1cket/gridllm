@@ -1,0 +1,193 @@
+{
+  "audit_id": "V8-JS-DAM-2026-12-09",
+  "date": "2026-12-09",
+  "object": "Every project storage unit, treated as a grid-side independent new-type storage station, against Jiangsu day-ahead energy market rules in V8_candidate_008 (config hash fb77ed15)",
+  "read_only_guarantee": {
+    "modified": [],
+    "created": [
+      "reports/market_mechanism_audit/V8_JS_DAM_2026-12-09/"
+    ],
+    "not_touched": [
+      "V7_candidate_009",
+      "V8_candidate_001",
+      "V8_candidate_002 (not finalised)",
+      "V8_candidate_008 (not finalised)",
+      "local_da_clearing.py",
+      "local_da_settlement_v8.py",
+      "local_da_accounting.py",
+      "rl_da_env_direct.py",
+      "rl_da_direct.py",
+      "da_quote_map_v8.py",
+      "rl_spec_direct.py",
+      "actor/critic/replay buffers",
+      "all runs/ and snapshots/ trees"
+    ]
+  },
+  "checks": [
+    {
+      "id": "AC-01",
+      "claim": "No frozen file, candidate manifest, settlement module, trainer, actor, critic, replay buffer or historical run was modified",
+      "status": "PASS",
+      "evidence": "The only writes are this audit directory; build_tables_*.py and normalize.py write inside it and probe_case.py writes its own JSON"
+    },
+    {
+      "id": "AC-02",
+      "claim": "No training was started and no candidate was finalised",
+      "status": "PASS",
+      "evidence": "No trainer was invoked; no manifest file is touched"
+    },
+    {
+      "id": "AC-03",
+      "claim": "Rule sources are separated by year and by evidence level",
+      "status": "PASS",
+      "evidence": "Jiangsu_Rule_Source_Register.csv: S1/S1T/S3 OFFICIAL_PRIMARY, S4/S5/S5B OFFICIAL_SECONDARY, S7 LOCAL_EXTRACTION_UNVERIFIED, S6 leads only"
+    },
+    {
+      "id": "AC-04",
+      "claim": "Every storage-specific numeric rule used by V8 traces to a named clause and is flagged for provenance",
+      "status": "PASS",
+      "evidence": "price_parameter_provenance.csv rows P1-P7, P19-P24 carry evidence_level LOCAL_EXTRACTION_UNVERIFIED and the report states the consequence"
+    },
+    {
+      "id": "AC-05",
+      "claim": "V2.2-based conclusions are never presented as official primary rule",
+      "status": "PASS",
+      "evidence": "Report section 1 and every LOCAL_EXTRACTION_UNVERIFIED row"
+    },
+    {
+      "id": "AC-06",
+      "claim": "A storage subject is never asserted eligible for the Jiangsu day-ahead energy market",
+      "status": "PASS",
+      "evidence": "independent_storage_eligibility_audit.csv A1 is UNVERIFIED/BLOCKED; report section 2 gives the permitted wording"
+    },
+    {
+      "id": "AC-07",
+      "claim": "The 96-period structure and the [0, 1500] band are exercised",
+      "status": "PASS",
+      "evidence": "Three probe days cleared on 96 periods; band asserted in dam_mip C11 and bid B3"
+    },
+    {
+      "id": "AC-08",
+      "claim": "Charge/discharge exclusivity is measured, not assumed",
+      "status": "PASS",
+      "evidence": "rule_consistency_case_results.csv simultaneous_mw = 0.0 on all 12 unit rows"
+    },
+    {
+      "id": "AC-09",
+      "claim": "Physical-rule violations are measured, not inferred",
+      "status": "PASS",
+      "evidence": "ess_physical_constraint_audit.csv F2/F7/F9/F10 carry measured columns for 2021-06-04, 2021-12-02 and 2022-12-14"
+    },
+    {
+      "id": "AC-10",
+      "claim": "Settlement floor impact on storage cash is measured",
+      "status": "PASS",
+      "evidence": "rule_consistency_case_results.csv: fleet raw payoff versus settled payoff on three days; every charge below the floor lifted to 200.0-203.1"
+    },
+    {
+      "id": "AC-11",
+      "claim": "Secondary limit trigger is exercised",
+      "status": "PASS",
+      "evidence": "2022-12-14 mean_before 232.70 below the 234.6 lower bound, triggered upward"
+    },
+    {
+      "id": "AC-12",
+      "claim": "Degradation and inventory are not double counted",
+      "status": "PASS",
+      "evidence": "M11 ledger identity cash - degradation + inventory = reward, max error 2.3e-13 over 40 cleared unit rows"
+    },
+    {
+      "id": "AC-13",
+      "claim": "AC replay is distinguished from real-time market clearing",
+      "status": "PASS",
+      "evidence": "Report section 5; dam_mip C21 and settlement E15"
+    },
+    {
+      "id": "AC-14",
+      "claim": "The 2022-12-14 training-path abort is distinguished from a static clear",
+      "status": "PASS",
+      "evidence": "M11 replay aborts at block 8; the static 96-period window clears and passes both audits; the contrast is recorded in section 7"
+    },
+    {
+      "id": "AC-15",
+      "claim": "Every finding carries exactly one permitted category",
+      "status": "PASS",
+      "evidence": "normalize.py rejects any verdict outside the five categories"
+    },
+    {
+      "id": "AC-16",
+      "claim": "Every row carries an evidence status",
+      "status": "PASS",
+      "evidence": "status column present on all mapping tables"
+    },
+    {
+      "id": "AC-17",
+      "claim": "No finding was fixed",
+      "status": "PASS",
+      "evidence": "Report section 9 lists six recommendations and states none is applied"
+    },
+    {
+      "id": "AC-18",
+      "claim": "Formal training status is unchanged",
+      "status": "PASS",
+      "evidence": "V8_candidate_008 remains PENDING_PRETRAINING_VALIDATION; no gate was run and no launch was attempted"
+    }
+  ],
+  "verdict_counts": {
+    "UNVERIFIED": 7,
+    "NEEDS_CORRECTION": 17,
+    "PARAMETER_NEEDS_CALIBRATION": 12,
+    "SCIENTIFIC_SIMPLIFICATION": 45,
+    "RULE_MATCH": 38
+  },
+  "status_counts": {
+    "BLOCKED": 6,
+    "PASS": 108,
+    "INFERRED": 1,
+    "NOT_TESTED": 4
+  },
+  "row_counts": {
+    "Jiangsu_Rule_Source_Register.csv": 9,
+    "independent_storage_eligibility_audit.csv": 15,
+    "independent_storage_bid_rule_audit.csv": 18,
+    "dam_mip_rule_mapping.csv": 24,
+    "ess_physical_constraint_audit.csv": 15,
+    "settlement_rule_mapping.csv": 22,
+    "price_parameter_provenance.csv": 25,
+    "rule_consistency_case_results.csv": 15
+  },
+  "blocked_items": [
+    "independent_storage_eligibility_audit.csv:A1",
+    "independent_storage_eligibility_audit.csv:A14",
+    "independent_storage_eligibility_audit.csv:A15",
+    "independent_storage_bid_rule_audit.csv:B18",
+    "settlement_rule_mapping.csv:E9",
+    "settlement_rule_mapping.csv:E16"
+  ],
+  "not_tested_or_inferred_items": [
+    "independent_storage_eligibility_audit.csv:A11:INFERRED",
+    "dam_mip_rule_mapping.csv:C16:NOT_TESTED",
+    "ess_physical_constraint_audit.csv:F13:NOT_TESTED",
+    "ess_physical_constraint_audit.csv:F15:NOT_TESTED",
+    "price_parameter_provenance.csv:P7:NOT_TESTED"
+  ],
+  "case_results": {
+    "scope": "static 96-period window, truthful quote, one clear per day, no training and no selection",
+    "days": [
+      "2021-06-04/2025-06-02",
+      "2021-12-02/2025-12-01",
+      "2022-12-14/2025-12-21"
+    ],
+    "all_cleared": true,
+    "all_price_qualification_SMOOTH_PASS": true,
+    "all_physical_audit_passed": true,
+    "all_ac_replay_passed": true
+  },
+  "publication_limits": [
+    "No row resting on the V2.2 local extraction may be cited as an official Jiangsu rule; its download chain is unverified.",
+    "No result here supports an eligibility claim for a real storage station.",
+    "A training reward is not a payoff; unit_cash is an economic evaluation, not market revenue.",
+    "A distribution nodal dual is not a Jiangsu provincial node price."
+  ],
+  "stop_condition": "MET: rule evidence collected, code mapped, small consistency experiment run, no model or candidate touched"
+}

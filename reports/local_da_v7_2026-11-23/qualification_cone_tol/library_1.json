@@ -1,0 +1,3217 @@
+{
+  "sample": [
+    {
+      "bracket_all": true,
+      "date": "2021-06-13",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 5.010604400013108e-05,
+      "objective_tolerance_cny": 0.01,
+      "price_date": "2025-06-03",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.9999999506177,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 279.9998036061879,
+          "period": 53,
+          "right_cny_mwh": 279.99989528325386,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.9999999506177,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 279.99938174616545,
+          "period": 53,
+          "right_cny_mwh": 279.9997295369394,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 294.3473370864815,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 294.3461907852907,
+          "period": 53,
+          "right_cny_mwh": 294.3481504917145,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 294.3473370864815,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 294.34797033900395,
+          "period": 53,
+          "right_cny_mwh": 294.34683092404157,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 294.6721833309821,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 294.670392468106,
+          "period": 53,
+          "right_cny_mwh": 294.67365762684494,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 294.6721833309821,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 294.67244021361694,
+          "period": 53,
+          "right_cny_mwh": 294.672253949102,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 294.7317174807068,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 294.72932656062767,
+          "period": 53,
+          "right_cny_mwh": 294.7337935620453,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 294.7317174807068,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 294.7308370494284,
+          "period": 53,
+          "right_cny_mwh": 294.7317960206419,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 298.55075745504945,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 298.54978376533836,
+          "period": 53,
+          "right_cny_mwh": 298.5513889871072,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 298.55075745504945,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 298.55000029783696,
+          "period": 53,
+          "right_cny_mwh": 298.55095490347594,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2021-06-29",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 1.5550185707979836e-05,
+      "objective_tolerance_cny": 0.01,
+      "price_date": "2025-06-08",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 285.1999962100632,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 285.2002586587332,
+          "period": 59,
+          "right_cny_mwh": 285.200252692448,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 285.1999962100632,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 285.2002653526142,
+          "period": 59,
+          "right_cny_mwh": 285.200250800699,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 297.71316485488575,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 297.7079110860359,
+          "period": 59,
+          "right_cny_mwh": 297.7082700817846,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 297.71316485488575,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 297.70826804451644,
+          "period": 59,
+          "right_cny_mwh": 297.7082796860486,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 296.83574509849694,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 296.82887688977644,
+          "period": 59,
+          "right_cny_mwh": 296.82799853617325,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 296.83574509849694,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 296.8288681586273,
+          "period": 59,
+          "right_cny_mwh": 296.82878957828507,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 296.37105081170387,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 296.3629398436751,
+          "period": 59,
+          "right_cny_mwh": 296.362765802769,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 296.37105081170387,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 296.3628838188015,
+          "period": 59,
+          "right_cny_mwh": 296.3628387078643,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 301.6921188249315,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 301.68913275701925,
+          "period": 59,
+          "right_cny_mwh": 301.6904174000956,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 301.6921188249315,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 301.6897360794246,
+          "period": 59,
+          "right_cny_mwh": 301.6898175701499,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": false,
+      "date": "2021-07-26",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 1.994736976485001e-05,
+      "objective_tolerance_cny": 0.01,
+      "price_date": "2025-07-05",
+      "price_qualification": "NONSMOOTH_OR_FAILED",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 271.50094740449384,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 271.4988568914123,
+          "period": 49,
+          "right_cny_mwh": 271.50188194354996,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 271.50094740449384,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 271.50016103405505,
+          "period": 49,
+          "right_cny_mwh": 271.5005131904036,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 283.5397506600817,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 283.5389066603966,
+          "period": 49,
+          "right_cny_mwh": 283.54025023872964,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 283.5397506600817,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 283.5394217981957,
+          "period": 49,
+          "right_cny_mwh": 283.53956586215645,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 283.8032508756147,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 283.8030284328852,
+          "period": 49,
+          "right_cny_mwh": 283.8031966530252,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 283.8032508756147,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 283.80309959175065,
+          "period": 49,
+          "right_cny_mwh": 280.5701456964016,
+          "smooth_pass": false,
+          "subgradient_bracket": false
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 283.50435850419115,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 283.5041601792909,
+          "period": 49,
+          "right_cny_mwh": 283.5043557570316,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 283.50435850419115,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 283.50422653602436,
+          "period": 49,
+          "right_cny_mwh": 283.5041857906617,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 285.26551926840676,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 285.2638154581655,
+          "period": 49,
+          "right_cny_mwh": 285.266895807581,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 285.26551926840676,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 285.2652207366191,
+          "period": 49,
+          "right_cny_mwh": 285.265501588583,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": false,
+      "smooth_all": false
+    },
+    {
+      "bracket_all": true,
+      "date": "2021-08-06",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 9.243279237125535e-06,
+      "objective_tolerance_cny": 0.01,
+      "price_date": "2025-08-18",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 226.596260281396,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 226.5896937751677,
+          "period": 58,
+          "right_cny_mwh": 226.59267429844476,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 226.596260281396,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 226.59103415207935,
+          "period": 58,
+          "right_cny_mwh": 226.59134701825676,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 235.72497319824947,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 235.71896890643984,
+          "period": 58,
+          "right_cny_mwh": 235.7206323358696,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 235.72497319824947,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 235.71972997160626,
+          "period": 58,
+          "right_cny_mwh": 235.71988276671615,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 236.1668985339073,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 236.16139573277906,
+          "period": 58,
+          "right_cny_mwh": 236.16209728061222,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 236.1668985339073,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 236.16171674802897,
+          "period": 58,
+          "right_cny_mwh": 236.1617895076051,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 236.09286253982032,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 236.08779403730296,
+          "period": 58,
+          "right_cny_mwh": 236.08764880918898,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 236.09286253982032,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 236.08774063177404,
+          "period": 58,
+          "right_cny_mwh": 236.08773335581643,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 235.77517553570664,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 235.7684457092546,
+          "period": 58,
+          "right_cny_mwh": 235.771503939759,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 235.77517553570664,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 235.7698438572697,
+          "period": 58,
+          "right_cny_mwh": 235.77014508191493,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2021-08-24",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 2.7470387067296542e-06,
+      "objective_tolerance_cny": 0.01,
+      "price_date": "2025-08-23",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 227.0813036609556,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 227.0814246730879,
+          "period": 53,
+          "right_cny_mwh": 227.08246746333316,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 227.0813036609556,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 227.08189935656262,
+          "period": 53,
+          "right_cny_mwh": 227.0819939440116,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 232.80728485212282,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 232.8073421085719,
+          "period": 53,
+          "right_cny_mwh": 232.80796769540757,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 232.80728485212282,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 232.80763125512746,
+          "period": 53,
+          "right_cny_mwh": 232.80768218683076,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 232.01257643180034,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 232.0124210382346,
+          "period": 53,
+          "right_cny_mwh": 232.01251140562817,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 232.01257643180034,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 232.01246222015467,
+          "period": 53,
+          "right_cny_mwh": 232.01246513053772,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 231.57986574629246,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 231.57953284680843,
+          "period": 53,
+          "right_cny_mwh": 231.57964402344078,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 231.57986574629246,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 231.5795834874734,
+          "period": 53,
+          "right_cny_mwh": 231.57958785304797,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 233.5040929729791,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 233.5048624081537,
+          "period": 53,
+          "right_cny_mwh": 233.50494768237695,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 233.5040929729791,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 233.50490373559293,
+          "period": 53,
+          "right_cny_mwh": 233.50490519078446,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2021-09-19",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 5.150645301910117e-05,
+      "objective_tolerance_cny": 0.014864206489335171,
+      "price_date": "2025-09-19",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 414.8451033459843,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 414.8433529189788,
+          "period": 62,
+          "right_cny_mwh": 414.8452583467588,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 414.8451033459843,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 414.84428511466825,
+          "period": 62,
+          "right_cny_mwh": 414.8445819737389,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 425.779897412325,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 425.7794175646268,
+          "period": 62,
+          "right_cny_mwh": 425.77963758958504,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 425.779897412325,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 425.77940621413285,
+          "period": 62,
+          "right_cny_mwh": 425.7795313606038,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 423.24481332231727,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 423.24426292907447,
+          "period": 62,
+          "right_cny_mwh": 423.24453592300415,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 423.24481332231727,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 423.2443898217752,
+          "period": 62,
+          "right_cny_mwh": 423.2446255628019,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 422.1166058291572,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 422.1157616120763,
+          "period": 62,
+          "right_cny_mwh": 422.11610067170113,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 422.1166058291572,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 422.1158393193036,
+          "period": 62,
+          "right_cny_mwh": 422.11595864500845,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 431.54398714178234,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 431.54360086191446,
+          "period": 62,
+          "right_cny_mwh": 431.543895683717,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 431.54398714178234,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 431.5437166951596,
+          "period": 62,
+          "right_cny_mwh": 431.5437545301392,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2021-10-02",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 5.0963382818736136e-05,
+      "objective_tolerance_cny": 0.01330540434735964,
+      "price_date": "2025-10-02",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 398.5385587348192,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 398.71041430160403,
+          "period": 50,
+          "right_cny_mwh": 398.54496135376394,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 398.5385587348192,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 398.5423943959176,
+          "period": 50,
+          "right_cny_mwh": 398.54277274571353,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 418.03616332595334,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 418.7086710589938,
+          "period": 50,
+          "right_cny_mwh": 418.0418254691176,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 418.03616332595334,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 418.0405783699825,
+          "period": 50,
+          "right_cny_mwh": 418.0409538093954,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 418.19087463874376,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 418.8642729423009,
+          "period": 50,
+          "right_cny_mwh": 418.1957195396535,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 418.19087463874376,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 418.1953641818836,
+          "period": 50,
+          "right_cny_mwh": 418.1955882813781,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 417.93703548309895,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 418.11247734585777,
+          "period": 50,
+          "right_cny_mwh": 417.94114134972915,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 417.93703548309895,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 417.9416893748566,
+          "period": 50,
+          "right_cny_mwh": 417.94168064370746,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 420.8501339916495,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 421.5212684357539,
+          "period": 50,
+          "right_cny_mwh": 420.8570666378364,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 420.8501339916495,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 420.8543890854343,
+          "period": 50,
+          "right_cny_mwh": 420.85501481778914,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2021-10-08",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 2.1016070604673587e-05,
+      "objective_tolerance_cny": 0.01464313365198773,
+      "price_date": "2025-10-07",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 570.0000004314794,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 570.0030096340925,
+          "period": 77,
+          "right_cny_mwh": 570.0030352454633,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 570.0000004314794,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 570.0030946172774,
+          "period": 77,
+          "right_cny_mwh": 570.0029316358268,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 589.4144800007297,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 589.4186376826838,
+          "period": 77,
+          "right_cny_mwh": 589.4202980562113,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 589.4144800007297,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 589.4194851862267,
+          "period": 77,
+          "right_cny_mwh": 589.4194502616301,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 588.2290066620085,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 588.2328722509556,
+          "period": 77,
+          "right_cny_mwh": 588.2331321481615,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 588.2290066620085,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 588.2330617168918,
+          "period": 77,
+          "right_cny_mwh": 588.2329860469326,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 587.3278093912529,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 587.3313450138085,
+          "period": 77,
+          "right_cny_mwh": 587.3316610814072,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 587.3278093912529,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 587.3314396012574,
+          "period": 77,
+          "right_cny_mwh": 587.3315210919827,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 592.3440298959488,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 592.3486800747924,
+          "period": 77,
+          "right_cny_mwh": 592.3512109438889,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 592.3440298959488,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 592.3499818891287,
+          "period": 77,
+          "right_cny_mwh": 592.3501594224945,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2021-10-20",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 3.463458961050492e-05,
+      "objective_tolerance_cny": 0.014543569865078841,
+      "price_date": "2025-10-12",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 443.58588343674757,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 443.04736249614507,
+          "period": 66,
+          "right_cny_mwh": 443.7555675394833,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 443.58588343674757,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 443.39633604977274,
+          "period": 66,
+          "right_cny_mwh": 445.4004549188539,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 460.2437880961064,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 459.68683902174234,
+          "period": 66,
+          "right_cny_mwh": 460.4124266188592,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 460.2437880961064,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 460.04753385204816,
+          "period": 66,
+          "right_cny_mwh": 462.05443504732096,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 461.07246556919813,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 460.5165193788707,
+          "period": 66,
+          "right_cny_mwh": 461.24015585519373,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 461.07246556919813,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 460.8762799762189,
+          "period": 66,
+          "right_cny_mwh": 462.88301236927504,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 461.2847904226973,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 460.73175297351554,
+          "period": 66,
+          "right_cny_mwh": 461.45165513735265,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 461.2847904226973,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 461.0888310708105,
+          "period": 66,
+          "right_cny_mwh": 463.095330633223,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 457.6773401693417,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 457.1257680072449,
+          "period": 66,
+          "right_cny_mwh": 457.8472886350937,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 457.6773401693417,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 457.4813559884205,
+          "period": 66,
+          "right_cny_mwh": 459.4883474055677,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2021-11-05",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 4.906022877548821e-05,
+      "objective_tolerance_cny": 0.013255778180404337,
+      "price_date": "2025-11-01",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 375.568585700638,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 375.55885210167617,
+          "period": 49,
+          "right_cny_mwh": 375.5636196001433,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 375.568585700638,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 375.5607263883575,
+          "period": 49,
+          "right_cny_mwh": 375.5611571250483,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 389.7083843030658,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 389.6965182502754,
+          "period": 49,
+          "right_cny_mwh": 389.7008820786141,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 389.7083843030658,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 389.69735905993724,
+          "period": 49,
+          "right_cny_mwh": 389.6975162206217,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 388.51571974881824,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 388.50221288157627,
+          "period": 49,
+          "right_cny_mwh": 388.50621960591525,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 388.51571974881824,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 388.50229757372284,
+          "period": 49,
+          "right_cny_mwh": 388.502306304872,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 387.3002106404081,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 387.28575862478465,
+          "period": 49,
+          "right_cny_mwh": 387.2903384035453,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 387.3002106404081,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 387.2858738759532,
+          "period": 49,
+          "right_cny_mwh": 387.285862234421,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 394.0740105270923,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 394.06341209542006,
+          "period": 49,
+          "right_cny_mwh": 394.0689263981767,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 394.0740105270923,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 394.0653608879074,
+          "period": 49,
+          "right_cny_mwh": 394.0657683415338,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2021-11-19",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 1.0012689017457888e-05,
+      "objective_tolerance_cny": 0.012675380086619658,
+      "price_date": "2025-11-06",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 407.111196901065,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 407.0934298215434,
+          "period": 81,
+          "right_cny_mwh": 407.08577522309497,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 407.111196901065,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 407.0929542649537,
+          "period": 81,
+          "right_cny_mwh": 407.0928785949945,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 409.8021180849746,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 409.8192130913958,
+          "period": 81,
+          "right_cny_mwh": 409.8142546718009,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 409.8021180849746,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 409.81521888170386,
+          "period": 81,
+          "right_cny_mwh": 409.81506463140244,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 407.49604903418816,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 407.503925380297,
+          "period": 81,
+          "right_cny_mwh": 407.50346961431205,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 407.49604903418816,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 407.5037519214674,
+          "period": 81,
+          "right_cny_mwh": 407.5036791618913,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 406.5377026131883,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 406.54398151673377,
+          "period": 81,
+          "right_cny_mwh": 406.5437661483884,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 406.5377026131883,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 406.54388430994,
+          "period": 81,
+          "right_cny_mwh": 406.5438581164926,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 409.427506367316,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 409.45182379800826,
+          "period": 81,
+          "right_cny_mwh": 409.4410262769088,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 409.427506367316,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 409.442646196112,
+          "period": 81,
+          "right_cny_mwh": 409.44239008240396,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2021-12-05",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 3.251954876759555e-05,
+      "objective_tolerance_cny": 0.012452344278392376,
+      "price_date": "2025-12-03",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.9999997692192,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 280.00014324788935,
+          "period": 56,
+          "right_cny_mwh": 280.00015299767256,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.9999997692192,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 280.0001253490336,
+          "period": 56,
+          "right_cny_mwh": 280.00014572171494,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 289.7093453609357,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 289.7087355086114,
+          "period": 56,
+          "right_cny_mwh": 289.7107135504484,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 289.7093453609357,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 289.70958082936704,
+          "period": 56,
+          "right_cny_mwh": 289.71003921469674,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 290.01700727870667,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 290.0157740805298,
+          "period": 56,
+          "right_cny_mwh": 290.0189292267896,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 290.01700727870667,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 290.0171763030812,
+          "period": 56,
+          "right_cny_mwh": 290.0175197282806,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 290.10782956730515,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 290.10606958763674,
+          "period": 56,
+          "right_cny_mwh": 290.11028207605705,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 290.10782956730515,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 290.10795551585034,
+          "period": 56,
+          "right_cny_mwh": 290.1085143093951,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 289.54404012731254,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 289.5437163533643,
+          "period": 56,
+          "right_cny_mwh": 289.54512730706483,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 289.54404012731254,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 289.54415902262554,
+          "period": 56,
+          "right_cny_mwh": 289.5447250921279,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": false,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2021-12-14",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 2.2709695258527063e-05,
+      "objective_tolerance_cny": 0.01,
+      "price_date": "2025-12-08",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 269.84244158501707,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 269.8387496639043,
+          "period": 56,
+          "right_cny_mwh": 269.8411958408542,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 269.84244158501707,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 269.8398500797339,
+          "period": 56,
+          "right_cny_mwh": 269.84008291037753,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 278.0431575395859,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 278.04189798189327,
+          "period": 56,
+          "right_cny_mwh": 278.0439777416177,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 278.0431575395859,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 278.04283454315737,
+          "period": 56,
+          "right_cny_mwh": 278.04303826997057,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 278.2003721447274,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 278.2018239668105,
+          "period": 56,
+          "right_cny_mwh": 278.20336632430553,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 278.2003721447274,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 278.202528716065,
+          "period": 56,
+          "right_cny_mwh": 278.2026829663664,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 278.22590207578105,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 278.22745993034914,
+          "period": 56,
+          "right_cny_mwh": 278.228851093445,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 278.22590207578105,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 278.2280833343975,
+          "period": 56,
+          "right_cny_mwh": 278.2282026601024,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 278.1697585008395,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 278.16552043077536,
+          "period": 56,
+          "right_cny_mwh": 278.1668743409682,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 278.1697585008395,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 278.1661314656958,
+          "period": 56,
+          "right_cny_mwh": 278.1662784400396,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2021-12-25",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 1.7516493244329467e-05,
+      "objective_tolerance_cny": 0.010957347479424173,
+      "price_date": "2025-12-13",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.99999995554487,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 280.00465099466965,
+          "period": 86,
+          "right_cny_mwh": 280.0043909519445,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.99999995554487,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 280.0046611810103,
+          "period": 86,
+          "right_cny_mwh": 280.00465244986117,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 286.94568090965555,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 286.9428829581011,
+          "period": 86,
+          "right_cny_mwh": 286.9442779046949,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 286.94568090965555,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 286.9432108127512,
+          "period": 86,
+          "right_cny_mwh": 286.9434014428407,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 287.3760097494694,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 287.37267435644753,
+          "period": 86,
+          "right_cny_mwh": 287.37526619806886,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 287.3760097494694,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 287.37355169141665,
+          "period": 86,
+          "right_cny_mwh": 287.37385873682797,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 287.51574648608437,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 287.5119175587315,
+          "period": 86,
+          "right_cny_mwh": 287.5155374931637,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 287.51574648608437,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 287.51325589837506,
+          "period": 86,
+          "right_cny_mwh": 287.5136662623845,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 284.7999744587317,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 284.79781380156055,
+          "period": 86,
+          "right_cny_mwh": 284.7987020504661,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 284.7999744587317,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 284.7979500074871,
+          "period": 86,
+          "right_cny_mwh": 284.79808242991567,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": false,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-06-04",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 4.1429506381973624e-05,
+      "objective_tolerance_cny": 0.020626396118608455,
+      "price_date": "2025-06-10",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 594.3999996371941,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 594.4077277672477,
+          "period": 83,
+          "right_cny_mwh": 596.8510586535558,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 594.3999996371941,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 594.4022472249344,
+          "period": 83,
+          "right_cny_mwh": 594.4020580500364,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 610.9611156007176,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 610.9630613354966,
+          "period": 83,
+          "right_cny_mwh": 610.9654423198663,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 610.9611156007176,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 610.9641341026872,
+          "period": 83,
+          "right_cny_mwh": 610.9642999945208,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 611.8081268346592,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 611.8156784214079,
+          "period": 83,
+          "right_cny_mwh": 611.8128568050452,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 611.8081268346592,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 611.8112010881305,
+          "period": 83,
+          "right_cny_mwh": 611.811428098008,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 612.2200602761,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 612.2296504327096,
+          "period": 83,
+          "right_cny_mwh": 612.225052609574,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 612.2200602761,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 612.2229824541137,
+          "period": 83,
+          "right_cny_mwh": 612.2233433416113,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 607.514642631504,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 605.0380392116494,
+          "period": 83,
+          "right_cny_mwh": 607.5171212432906,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 607.514642631504,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 607.5167912058532,
+          "period": 83,
+          "right_cny_mwh": 607.5168173993006,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-06-22",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 2.337663318030536e-06,
+      "objective_tolerance_cny": 0.012186601863381547,
+      "price_date": "2025-06-15",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 367.97644843560556,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 367.9761143575888,
+          "period": 79,
+          "right_cny_mwh": 367.97769891563803,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 367.97644843560556,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 367.97683133045206,
+          "period": 79,
+          "right_cny_mwh": 367.97699140151957,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 371.94592351283404,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 371.9451748474967,
+          "period": 79,
+          "right_cny_mwh": 371.9452930090483,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 371.94592351283404,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 371.9451575307175,
+          "period": 79,
+          "right_cny_mwh": 371.94521719356993,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 369.6781751546346,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 369.6782018232625,
+          "period": 79,
+          "right_cny_mwh": 369.6783476334531,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 369.6781751546346,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 369.6782790939323,
+          "period": 79,
+          "right_cny_mwh": 369.6782776387408,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 368.68724297394294,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 368.6872948310338,
+          "period": 79,
+          "right_cny_mwh": 368.6874659615569,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 368.68724297394294,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 368.6873824335634,
+          "period": 79,
+          "right_cny_mwh": 368.68737806798885,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 377.92044414970997,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 377.919647435192,
+          "period": 79,
+          "right_cny_mwh": 377.9198040137999,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 377.92044414970997,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 377.91971553815523,
+          "period": 79,
+          "right_cny_mwh": 377.9197970288805,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-07-26",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 2.0642663912440185e-05,
+      "objective_tolerance_cny": 0.01,
+      "price_date": "2025-07-13",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 205.3886436507871,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 205.00256337982137,
+          "period": 53,
+          "right_cny_mwh": 205.2309596183477,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 205.3886436507871,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 204.868250148138,
+          "period": 53,
+          "right_cny_mwh": 204.89042362896723,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 214.0125123916074,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 214.1598406160483,
+          "period": 53,
+          "right_cny_mwh": 214.2244842252694,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 214.0125123916074,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 214.22910722321828,
+          "period": 53,
+          "right_cny_mwh": 214.22830832307224,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 213.58744325643147,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 213.73587791458704,
+          "period": 53,
+          "right_cny_mwh": 213.83192812209018,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 213.58744325643147,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 213.84736828622405,
+          "period": 53,
+          "right_cny_mwh": 213.84764768299644,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 213.1864759895287,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 213.3350154326763,
+          "period": 53,
+          "right_cny_mwh": 213.4319248580141,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 213.1864759895287,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 213.44186898204495,
+          "period": 53,
+          "right_cny_mwh": 213.44209089875218,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 216.58476558972882,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 216.2245605723001,
+          "period": 53,
+          "right_cny_mwh": 216.42696097842418,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 216.58476558972882,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 216.08178867609237,
+          "period": 53,
+          "right_cny_mwh": 216.10380135825832,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-08-05",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 7.630233085365035e-07,
+      "objective_tolerance_cny": 0.01,
+      "price_date": "2025-08-26",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 220.0170885870415,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 220.01567980623804,
+          "period": 56,
+          "right_cny_mwh": 220.01892240950838,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 220.0170885870415,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 220.01713805366305,
+          "period": 56,
+          "right_cny_mwh": 220.01746838213873,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 232.81898969211164,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 232.81820802367292,
+          "period": 56,
+          "right_cny_mwh": 232.82020090846345,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 232.81898969211164,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 232.8191039850935,
+          "period": 56,
+          "right_cny_mwh": 232.8193018911406,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 233.26959040255264,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 233.2693185599055,
+          "period": 56,
+          "right_cny_mwh": 233.27033370151184,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 233.26959040255264,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 233.26977243414146,
+          "period": 56,
+          "right_cny_mwh": 233.26988011831415,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 232.84939715967428,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 232.8495639085304,
+          "period": 56,
+          "right_cny_mwh": 232.84972528927028,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 232.84939715967428,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 232.84963681362566,
+          "period": 56,
+          "right_cny_mwh": 232.84965282073242,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 234.4532273415961,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 234.45168902981095,
+          "period": 56,
+          "right_cny_mwh": 234.4551496207714,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 234.4532273415961,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 234.4532462302595,
+          "period": 56,
+          "right_cny_mwh": 234.45359256584194,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-09-02",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 7.881382225605194e-05,
+      "objective_tolerance_cny": 0.015282576153364197,
+      "price_date": "2025-09-23",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 390.99996701289575,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 390.99922898458317,
+          "period": 52,
+          "right_cny_mwh": 390.9990395186469,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 390.99996701289575,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 390.99913556128735,
+          "period": 52,
+          "right_cny_mwh": 390.99913556128735,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 407.4517870273797,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 407.449456397444,
+          "period": 52,
+          "right_cny_mwh": 407.4494482483715,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 407.4517870273797,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 407.44943835306907,
+          "period": 52,
+          "right_cny_mwh": 407.4494645465165,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 405.81697546606097,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 405.8148222975433,
+          "period": 52,
+          "right_cny_mwh": 405.8148668264039,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 405.81697546606097,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 405.81483044661576,
+          "period": 52,
+          "right_cny_mwh": 405.81485664006317,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 405.253991141242,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 405.25153861381114,
+          "period": 52,
+          "right_cny_mwh": 405.2516142837703,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 405.253991141242,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 405.25155491195613,
+          "period": 52,
+          "right_cny_mwh": 405.2515927469357,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 412.5109075988154,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 412.50946960644796,
+          "period": 52,
+          "right_cny_mwh": 412.5095423660241,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 412.5109075988154,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 412.50949143432075,
+          "period": 52,
+          "right_cny_mwh": 412.5095205381512,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-09-20",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 5.689549652743153e-06,
+      "objective_tolerance_cny": 0.01576322875184045,
+      "price_date": "2025-09-28",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 416.5932536002337,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 416.59201990114525,
+          "period": 86,
+          "right_cny_mwh": 416.5949529851787,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 416.5932536002337,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 416.59339331090445,
+          "period": 86,
+          "right_cny_mwh": 416.5936581557616,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 431.697793354696,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 431.69776210561395,
+          "period": 86,
+          "right_cny_mwh": 431.6979952272959,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 431.697793354696,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 431.69793207198376,
+          "period": 86,
+          "right_cny_mwh": 431.69785640202457,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 429.48264669096204,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 429.48256188537925,
+          "period": 86,
+          "right_cny_mwh": 429.4828252750449,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 429.48264669096204,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 429.4827405828982,
+          "period": 86,
+          "right_cny_mwh": 429.48260379489506,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 428.66162958371945,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 428.6616208264604,
+          "period": 86,
+          "right_cny_mwh": 428.66192758083344,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 428.66162958371945,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 428.66176518145943,
+          "period": 86,
+          "right_cny_mwh": 428.6617506295442,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 432.90005921576875,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 432.89880064548925,
+          "period": 86,
+          "right_cny_mwh": 432.9016030533239,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 432.90005921576875,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 432.9001443693414,
+          "period": 86,
+          "right_cny_mwh": 432.9003189923241,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-10-03",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 2.9971097319503315e-06,
+      "objective_tolerance_cny": 0.01,
+      "price_date": "2025-10-19",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.99999747387625,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 280.0001110881567,
+          "period": 84,
+          "right_cny_mwh": 280.0001080322545,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.99999747387625,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 280.000118073076,
+          "period": 84,
+          "right_cny_mwh": 280.00011370750144,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 291.2298113494594,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 291.228595742723,
+          "period": 84,
+          "right_cny_mwh": 291.22989406459965,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 291.2298113494594,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 291.22912528691813,
+          "period": 84,
+          "right_cny_mwh": 291.22922278475016,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 291.77777228215535,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 291.7761528806295,
+          "period": 84,
+          "right_cny_mwh": 291.7778748087585,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 291.77777228215535,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 291.77663673181087,
+          "period": 84,
+          "right_cny_mwh": 291.7767269536853,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 291.9058471724195,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 291.9041296991054,
+          "period": 84,
+          "right_cny_mwh": 291.905713675078,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 291.9058471724195,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 291.904344339855,
+          "period": 84,
+          "right_cny_mwh": 291.90438363002613,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 288.6231493949113,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 288.6223061068449,
+          "period": 84,
+          "right_cny_mwh": 288.6235521873459,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 288.6231493949113,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 288.6228801799007,
+          "period": 84,
+          "right_cny_mwh": 288.6229704017751,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-10-09",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 4.302795787225477e-06,
+      "objective_tolerance_cny": 0.01,
+      "price_date": "2025-10-24",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.9999999975039,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 279.99996702419594,
+          "period": 52,
+          "right_cny_mwh": 280.00005724607036,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.9999999975039,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 280.0000656861812,
+          "period": 52,
+          "right_cny_mwh": 280.0000598654151,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 298.789725540414,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 298.7886226037517,
+          "period": 52,
+          "right_cny_mwh": 298.7908494833391,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 298.789725540414,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 298.7896936247125,
+          "period": 52,
+          "right_cny_mwh": 298.78988716518506,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 299.4539240458856,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 299.4521726213861,
+          "period": 52,
+          "right_cny_mwh": 299.4556984049268,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 299.4539240458856,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 299.45382120786235,
+          "period": 52,
+          "right_cny_mwh": 299.45416026748717,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 299.59276488638676,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 299.5904578710906,
+          "period": 52,
+          "right_cny_mwh": 299.59509731270373,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 299.59276488638676,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 299.5926115545444,
+          "period": 52,
+          "right_cny_mwh": 299.59305247757584,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 301.22196713034174,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 301.22112002572976,
+          "period": 52,
+          "right_cny_mwh": 301.22282580123283,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 301.22196713034174,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 301.22196330921724,
+          "period": 52,
+          "right_cny_mwh": 301.2221146491356,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-10-28",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 6.758789822924882e-06,
+      "objective_tolerance_cny": 0.01620313102662014,
+      "price_date": "2025-10-29",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 370.4450590145588,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 370.4423367162235,
+          "period": 83,
+          "right_cny_mwh": 370.44782482553273,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 370.4450590145588,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 370.4448114149272,
+          "period": 83,
+          "right_cny_mwh": 370.4453556565567,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 393.6645067599914,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 393.6628086376004,
+          "period": 83,
+          "right_cny_mwh": 393.66622862871736,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 393.6645067599914,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 393.6643479391932,
+          "period": 83,
+          "right_cny_mwh": 393.6646913643926,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 393.39165485517935,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 393.39079201454297,
+          "period": 83,
+          "right_cny_mwh": 393.3925402816385,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 393.39165485517935,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 393.3915810193866,
+          "period": 83,
+          "right_cny_mwh": 393.3917527319863,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 392.604732177714,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 392.6045913249254,
+          "period": 83,
+          "right_cny_mwh": 392.6048942958005,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 392.604732177714,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 392.6047327695414,
+          "period": 83,
+          "right_cny_mwh": 392.6047589629888,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 396.7796949161172,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 396.77674998529255,
+          "period": 83,
+          "right_cny_mwh": 396.78266912233084,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 396.7796949161172,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 396.7794153140857,
+          "period": 83,
+          "right_cny_mwh": 396.78000321146095,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-11-11",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 6.099598977016285e-07,
+      "objective_tolerance_cny": 0.013975436329839105,
+      "price_date": "2025-11-11",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 350.19999999914063,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 350.19983697566204,
+          "period": 61,
+          "right_cny_mwh": 350.19985371036455,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 350.19999999914063,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 350.1997343846596,
+          "period": 61,
+          "right_cny_mwh": 350.19985662074754,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 373.71955539943383,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 373.71780912508257,
+          "period": 61,
+          "right_cny_mwh": 373.72048318502493,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 373.71955539943383,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 373.7188584636896,
+          "period": 61,
+          "right_cny_mwh": 373.71931975940237,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 374.62422551183,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 374.6216518629808,
+          "period": 61,
+          "right_cny_mwh": 374.62596214027144,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 374.62422551183,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 374.62343898368994,
+          "period": 61,
+          "right_cny_mwh": 374.6243091882206,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 374.90254543919764,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 374.8992872715462,
+          "period": 61,
+          "right_cny_mwh": 374.90498332772404,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 374.90254543919764,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 374.9017807422205,
+          "period": 61,
+          "right_cny_mwh": 374.9025680008344,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 380.49186153948364,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 380.4904062417336,
+          "period": 61,
+          "right_cny_mwh": 380.49247741582803,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 380.49186153948364,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 380.4913474596105,
+          "period": 61,
+          "right_cny_mwh": 380.4916734225116,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-12-02",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 7.840649413992651e-05,
+      "objective_tolerance_cny": 0.013147311953409662,
+      "price_date": "2025-12-17",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.9999999633432,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 279.996688477695,
+          "period": 59,
+          "right_cny_mwh": 279.9966793099884,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.9999999633432,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 279.9966619932093,
+          "period": 59,
+          "right_cny_mwh": 279.996708559338,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 296.42679892373496,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 296.4311232790351,
+          "period": 59,
+          "right_cny_mwh": 296.4330186659936,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 296.42679892373496,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 296.431893366389,
+          "period": 59,
+          "right_cny_mwh": 296.43229936482385,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 297.8714928230362,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 297.874947427772,
+          "period": 59,
+          "right_cny_mwh": 297.8781645651907,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 297.8714928230362,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 297.87628882331774,
+          "period": 59,
+          "right_cny_mwh": 297.8768010507338,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 298.44385230540337,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 298.4466703492217,
+          "period": 59,
+          "right_cny_mwh": 298.4510370879434,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 298.44385230540337,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 298.44858800061047,
+          "period": 59,
+          "right_cny_mwh": 298.4491686220281,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 298.5256520819089,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 298.5297045961488,
+          "period": 59,
+          "right_cny_mwh": 298.53110216208734,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 298.5256520819089,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 298.53037412976846,
+          "period": 59,
+          "right_cny_mwh": 298.530631698668,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": false,
+      "smooth_all": true
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-12-15",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 4.4276930566411465e-06,
+      "objective_tolerance_cny": 0.01,
+      "price_date": "2025-12-22",
+      "price_qualification": "SUBGRADIENT_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.99999997160523,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 279.0896611986682,
+          "period": 49,
+          "right_cny_mwh": 281.875812652288,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.99999997160523,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 279.0217404253781,
+          "period": 49,
+          "right_cny_mwh": 278.422367409803,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 301.0705922892959,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 300.04836546140723,
+          "period": 49,
+          "right_cny_mwh": 302.9431037430186,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 301.0705922892959,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 290.36522755632177,
+          "period": 49,
+          "right_cny_mwh": 299.49073505122215,
+          "smooth_pass": false,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 302.8312153934818,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 301.64632451487705,
+          "period": 49,
+          "right_cny_mwh": 304.74506100290455,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 302.8312153934818,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 302.8329840162769,
+          "period": 49,
+          "right_cny_mwh": 309.4254934694618,
+          "smooth_pass": false,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 303.67359849199676,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 302.4880710290745,
+          "period": 49,
+          "right_cny_mwh": 305.02501598675735,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 303.67359849199676,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 305.2174288313836,
+          "period": 49,
+          "right_cny_mwh": 302.09396354621276,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 304.4247743931589,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 303.75603266293183,
+          "period": 49,
+          "right_cny_mwh": 305.07484247209504,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 304.4247743931589,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 305.9693786781281,
+          "period": 49,
+          "right_cny_mwh": 302.84516105894,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": false
+    },
+    {
+      "bracket_all": true,
+      "date": "2022-12-24",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "failure": null,
+      "objective_difference_cny": 5.892372428206727e-06,
+      "objective_tolerance_cny": 0.01,
+      "price_date": "2025-12-27",
+      "price_qualification": "SMOOTH_PASS",
+      "price_retried": false,
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "probe_count": 10,
+      "probes": [
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.99999998763377,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 280.12330847559497,
+          "period": 59,
+          "right_cny_mwh": 280.0121068867156,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 0,
+          "dual_cny_mwh": 279.99999998763377,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 280.0827525788918,
+          "period": 59,
+          "right_cny_mwh": 280.0851681968197,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 297.314380222949,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 297.4366595299216,
+          "period": 59,
+          "right_cny_mwh": 297.3274726537056,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 9,
+          "dual_cny_mwh": 297.314380222949,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 297.39346718997695,
+          "period": 59,
+          "right_cny_mwh": 297.3958798975218,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 298.0089697042434,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 298.13058776198886,
+          "period": 59,
+          "right_cny_mwh": 298.0226612271508,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 14,
+          "dual_cny_mwh": 298.0089697042434,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 298.08667095494457,
+          "period": 59,
+          "right_cny_mwh": 298.08916660840623,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 298.2216902043178,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 298.34276021574624,
+          "period": 59,
+          "right_cny_mwh": 298.2359315501526,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 17,
+          "dual_cny_mwh": 298.2216902043178,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 298.29898485331796,
+          "period": 59,
+          "right_cny_mwh": 298.3015474455897,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 297.9589429156899,
+          "epsilon_mw": 0.0001,
+          "left_cny_mwh": 298.0815053888364,
+          "period": 59,
+          "right_cny_mwh": 297.9717661946779,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        },
+        {
+          "bus": 27,
+          "dual_cny_mwh": 297.9589429156899,
+          "epsilon_mw": 1e-05,
+          "left_cny_mwh": 298.0383927933872,
+          "period": 59,
+          "right_cny_mwh": 298.0407698487397,
+          "smooth_pass": true,
+          "subgradient_bracket": true
+        }
+      ],
+      "qualified_for_settlement": true,
+      "smooth_all": true
+    }
+  ]
+}

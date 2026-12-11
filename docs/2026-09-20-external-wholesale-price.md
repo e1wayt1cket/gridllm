@@ -199,7 +199,7 @@ consumption that is identical whether local PV or an import supplies the load,
 so it cancels out of the comparison and cannot drive curtailment.
 
 Traced to the objective (`dispatch_socp`, and measured by
-`src/audit_renewable_curtailment.py`), an agent without storage has exactly three
+`tools/audit_renewable_curtailment.py`), an agent without storage has exactly three
 terms touching a renewable:
 
 | term | coefficient | enters the decision? |
@@ -415,8 +415,8 @@ than from it. The per-day distribution is in
 
 ```bash
 PYTHONPATH=src python src/wholesale_price.py --build-library
-PYTHONPATH=src python src/audit_synthetic_wholesale_price.py
-PYTHONPATH=src python src/compare_price_sources.py --days 12
+PYTHONPATH=src python tools/audit_synthetic_wholesale_price.py
+PYTHONPATH=src python tools/compare_price_sources.py --days 12
 PYTHONPATH=src python src/market_opportunity.py --days 40 --with-fleet --fleet-footprint
 python -m pytest tests/ -q
 ```

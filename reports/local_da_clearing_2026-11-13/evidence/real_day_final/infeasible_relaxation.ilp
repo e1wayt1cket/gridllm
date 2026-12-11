@@ -1,0 +1,294 @@
+\ Model independent_local_da_copy
+\ LP format - for model browsing. Use MPS format to capture full model detail.
+\ Signature: 0xb5ff8e70958b8a2e
+Minimize
+ 
+Subject To
+ R5041: voltage_sq[47,0] = 1
+ active_balance_47_1: branch_p[47,0] - branch_p[47,1] - branch_p[47,17]
+   - 5.7525911617239305e-04 current_sq[47,0] = 0.015564
+ reactive_balance_47_1: branch_q[47,0] - branch_q[47,1] - branch_q[47,17]
+   - 2.9324488568440859e-04 current_sq[47,0] = 0.0093384
+ active_balance_47_2: branch_p[47,1] - branch_p[47,2] - branch_p[47,21]
+   - 0.00307595167324284 current_sq[47,1] = 0.0036
+ reactive_balance_47_2: branch_q[47,1] - branch_q[47,2] - branch_q[47,21]
+   - 0.00156667639990117 current_sq[47,1] = 0.0016
+ active_balance_47_3: branch_p[47,2] - branch_p[47,3]
+   - 0.00228356655660625 current_sq[47,2] = 0.2956
+ reactive_balance_47_3: branch_q[47,2] - branch_q[47,3]
+   - 0.00116299673811859 current_sq[47,2] = 0.1970666666666667
+ active_balance_47_4: branch_p[47,3] - branch_p[47,4]
+   - 0.00237777927519847 current_sq[47,3] = 0.111424
+ reactive_balance_47_4: branch_q[47,3] - branch_q[47,4]
+   - 0.00121103898534774 current_sq[47,3] = 0.055712
+ active_balance_47_5: branch_p[47,4] - branch_p[47,5] - branch_p[47,24]
+   - 0.00510994811437299 current_sq[47,4] = 0.057284
+ reactive_balance_47_5: branch_q[47,4] - branch_q[47,5] - branch_q[47,24]
+   - 0.00441115179103993 current_sq[47,4] = 0.0190946666666667
+ active_balance_47_6: branch_p[47,5] - branch_p[47,6]
+   - 0.00116798814042811 current_sq[47,5] = 0.0044745
+ reactive_balance_47_6: branch_q[47,5] - branch_q[47,6]
+   - 0.00386084968641515 current_sq[47,5] = 0.00223725
+ active_balance_47_7: branch_p[47,6] - branch_p[47,7]
+   - 0.0044386045037423 current_sq[47,6] = 0.00024
+ reactive_balance_47_7: branch_q[47,6] - branch_q[47,7]
+   - 0.00146684835371073 current_sq[47,6] = 0.00012
+ active_balance_47_8: branch_p[47,7] - branch_p[47,8]
+   - 0.00642643047350938 current_sq[47,7] = 0.6282
+ reactive_balance_47_8: branch_q[47,7] - branch_q[47,8]
+   - 0.00461704713630771 current_sq[47,7] = 0.2094
+ active_balance_47_9: branch_p[47,8] - branch_p[47,9]
+   - 0.00651378 current_sq[47,8] - charge_ESS9[47] + discharge_ESS9[47]
+   = 0.004
+ reactive_balance_47_9: branch_q[47,8] - branch_q[47,9]
+   - 0.00461704713630771 current_sq[47,8] = 0.00133333333333333
+ active_balance_47_10: branch_p[47,9] - branch_p[47,10]
+   - 0.00122663711756499 current_sq[47,9] = 0.0192
+ reactive_balance_47_10: branch_q[47,9] - branch_q[47,10]
+   - 4.0555143764865021e-04 current_sq[47,9] = 0.0128
+ active_balance_47_11: branch_p[47,10] - branch_p[47,11]
+   - 0.00233597628085623 current_sq[47,10] = 0.5556
+ reactive_balance_47_11: branch_q[47,10] - branch_q[47,11]
+   - 7.7241950739850602e-04 current_sq[47,10] = 0.3241
+ active_balance_47_12: branch_p[47,11] - branch_p[47,12]
+   - 0.00915922323797259 current_sq[47,11] = 0.088
+ reactive_balance_47_12: branch_q[47,11] - branch_q[47,12]
+   - 0.00720633708437217 current_sq[47,11] = 0.0513333333333333
+ active_balance_47_13: branch_p[47,12] - branch_p[47,13]
+   - 0.00337917936354629 current_sq[47,12] = 0.068584
+ reactive_balance_47_13: branch_q[47,12] - branch_q[47,13]
+   - 0.00444796338307266 current_sq[47,12] = 0.0457226666666667
+ active_balance_47_14: branch_p[47,13] - branch_p[47,14]
+   - 0.00368739845615927 current_sq[47,13] - charge_ESS14[47]
+   + discharge_ESS14[47] = 0.0846
+ reactive_balance_47_14: branch_q[47,13] - branch_q[47,14]
+   - 0.00328184701851062 current_sq[47,13] = 0.0141
+ active_balance_47_15: branch_p[47,14] - branch_p[47,15]
+   - 0.00465635442949519 current_sq[47,14] = 0.0032967
+ reactive_balance_47_15: branch_q[47,14] - branch_q[47,15]
+   - 0.00340039282336176 current_sq[47,14] = 0.0010989
+ active_balance_47_16: branch_p[47,15] - branch_p[47,16]
+   - 0.00804239697121708 current_sq[47,15] = 0.000714
+ reactive_balance_47_16: branch_q[47,15] - branch_q[47,16]
+   - 0.0107377542183589 current_sq[47,15] = 0.000238
+ active_balance_47_17: branch_p[47,16]
+   - 0.00456713311321249 current_sq[47,16] - charge_ESS17[47]
+   + discharge_ESS17[47] = 0.7008
+ reactive_balance_47_17: branch_q[47,16]
+   - 0.00358133115708193 current_sq[47,16] = 0.3114666666666667
+ active_balance_47_18: branch_p[47,17] - branch_p[47,18]
+   - 0.00102323747345198 current_sq[47,17] = 0.0045
+ reactive_balance_47_18: branch_q[47,17] - branch_q[47,18]
+   - 0.000976443 current_sq[47,17] = 0.002
+ active_balance_47_19: branch_p[47,18] - branch_p[47,19]
+   - 0.00938508419247846 current_sq[47,18] = 0.0001264
+ reactive_balance_47_19: branch_q[47,18] - branch_q[47,19]
+   - 0.00845668336290739 current_sq[47,18] = 5.61778e-05
+ active_balance_47_20: branch_p[47,19] - branch_p[47,20]
+   - 0.0025549740571865 current_sq[47,19] = 1.5e-05
+ reactive_balance_47_20: branch_q[47,19] - branch_q[47,20]
+   - 0.00298485858109407 current_sq[47,19] = 6.66667e-06
+ active_balance_47_21: branch_p[47,20]
+   - 0.00442300637152505 current_sq[47,20] + generation_PV21[47]
+   = 1.95e-05
+ reactive_balance_47_21: branch_q[47,20]
+   - 0.00584805173089354 current_sq[47,20] + reactive_PV21[47]
+   = 8.66667e-06
+ active_balance_47_22: branch_p[47,21] - branch_p[47,22]
+   - 0.00281515090257032 current_sq[47,21] = 0.03684
+ reactive_balance_47_22: branch_q[47,21] - branch_q[47,22]
+   - 0.00192356166503198 current_sq[47,21] = 0.0204666666666667
+ active_balance_47_23: branch_p[47,22] - branch_p[47,23]
+   - 0.00560284909243827 current_sq[47,22] + generation_PV23[47]
+   = 0.186704
+ reactive_balance_47_23: branch_q[47,22] - branch_q[47,23]
+   - 0.00442425422210243 current_sq[47,22] + reactive_PV23[47]
+   = 0.0889066666666667
+ active_balance_47_24: branch_p[47,23]
+   - 0.00559037058666447 current_sq[47,23] = 0.042756
+ reactive_balance_47_24: branch_q[47,23]
+   - 0.00437434019900721 current_sq[47,23] = 0.02036
+ active_balance_47_25: branch_p[47,24] - branch_p[47,25]
+   - 0.00126656833604117 current_sq[47,24] = 1.8e-05
+ reactive_balance_47_25: branch_q[47,24] - branch_q[47,25]
+   - 6.4513874850569901e-04 current_sq[47,24] = 7.5e-06
+ active_balance_47_26: branch_p[47,25] - branch_p[47,26]
+   - 0.00177319567045764 current_sq[47,25] = 0.0014
+ reactive_balance_47_26: branch_q[47,25] - branch_q[47,26]
+   - 9.0281989273476439e-04 current_sq[47,25] = 5.8333333333333338e-04
+ active_balance_47_27: branch_p[47,26] - branch_p[47,27]
+   - 0.00660736880722955 current_sq[47,26] - charge_ESS27[47]
+   + discharge_ESS27[47] = 0.03868
+ reactive_balance_47_27: branch_q[47,26] - branch_q[47,27]
+   - 0.00582559042050069 current_sq[47,26] = 0.0128933333333333
+ active_balance_47_28: branch_p[47,27] - branch_p[47,28]
+   - 0.00501760717164684 current_sq[47,27] = 0.015744
+ reactive_balance_47_28: branch_q[47,27] - branch_q[47,28]
+   - 0.00437122057256376 current_sq[47,27] = 0.009184
+ active_balance_47_29: branch_p[47,28] - branch_p[47,29]
+   - 0.00316642084010292 current_sq[47,28] = 0.0035399
+ reactive_balance_47_29: branch_q[47,28] - branch_q[47,29]
+   - 0.00161284687126425 current_sq[47,28] = 0.0106197
+ active_balance_47_30: branch_p[47,29] - branch_p[47,30]
+   - 0.00607952801299761 current_sq[47,29] + generation_WIND30[47]
+   = 0.043626
+ reactive_balance_47_30: branch_q[47,29] - branch_q[47,30]
+   - 0.00600840053008693 current_sq[47,29] + reactive_WIND30[47]
+   = 0.0203588
+ active_balance_47_31: branch_p[47,30] - branch_p[47,31]
+   - 0.00193728802138317 current_sq[47,30] = 0.145
+ reactive_balance_47_31: branch_q[47,30] - branch_q[47,31]
+   - 0.00225798561976995 current_sq[47,30] = 0.0690476190476191
+ active_balance_47_32: branch_p[47,31]
+   - 0.00212758523443369 current_sq[47,31] = 0.004
+ reactive_balance_47_32: branch_q[47,31]
+   - 0.00330805188063561 current_sq[47,31] = 0.00266666666666667
+ R5108: - voltage_sq[47,0] + voltage_sq[47,1]
+   + 0.00115051823234479 branch_p[47,0]
+   + 5.8648977136881717e-04 branch_q[47,0] - 4.16916e-07 current_sq[47,0]
+   = 0
+ R5109: - voltage_sq[47,1] + voltage_sq[47,2]
+   + 0.00615190334648568 branch_p[47,1]
+   + 0.00313335279980234 branch_q[47,1] - 1.1916e-05 current_sq[47,1] = 0
+ R5110: - voltage_sq[47,2] + voltage_sq[47,3]
+   + 0.00456713311321249 branch_p[47,2]
+   + 0.00232599347623718 branch_q[47,2] - 6.56724e-06 current_sq[47,2] = 0
+ R5111: - voltage_sq[47,3] + voltage_sq[47,4]
+   + 0.00475555855039694 branch_p[47,3]
+   + 0.00242207797069548 branch_q[47,3] - 7.12045e-06 current_sq[47,3] = 0
+ R5112: - voltage_sq[47,4] + voltage_sq[47,5]
+   + 0.010219896228746 branch_p[47,4] + 0.00882230358207987 branch_q[47,4]
+   - 4.55698e-05 current_sq[47,4] = 0
+ R5113: - voltage_sq[47,5] + voltage_sq[47,6]
+   + 0.00233597628085623 branch_p[47,5] + 0.0077216993728303 branch_q[47,5]
+   - 1.62704e-05 current_sq[47,5] = 0
+ R5114: - voltage_sq[47,6] + voltage_sq[47,7]
+   + 0.00887720900748461 branch_p[47,6]
+   + 0.00293369670742147 branch_q[47,6] - 2.18529e-05 current_sq[47,6] = 0
+ R5115: - voltage_sq[47,7] + voltage_sq[47,8]
+   + 0.0128528609470188 branch_p[47,7] + 0.00923409427261542 branch_q[47,7]
+   - 6.26161e-05 current_sq[47,7] = 0
+ R5116: - voltage_sq[47,8] + voltage_sq[47,9]
+   + 0.013027560027852 branch_p[47,8] + 0.00923409427261542 branch_q[47,8]
+   - 6.37465e-05 current_sq[47,8] = 0
+ R5117: - voltage_sq[47,9] + voltage_sq[47,10]
+   + 0.00245327423512999 branch_p[47,9]
+   + 8.1110287529730042e-04 branch_q[47,9] - 1.66911e-06 current_sq[47,9]
+   = 0
+ R5118: - voltage_sq[47,10] + voltage_sq[47,11]
+   + 0.00467195256171245 branch_p[47,10]
+   + 0.00154483901479701 branch_q[47,10] - 6.05342e-06 current_sq[47,10]
+   = 0
+ R5119: - voltage_sq[47,11] + voltage_sq[47,12]
+   + 0.0183184464759452 branch_p[47,11]
+   + 0.0144126741687443 branch_q[47,11]
+   - 1.358226644966147e-04 current_sq[47,11] = 0
+ R5120: - voltage_sq[47,12] + voltage_sq[47,13]
+   + 0.00675835872709258 branch_p[47,12]
+   + 0.00889592676614531 branch_q[47,12] - 3.12032e-05 current_sq[47,12]
+   = 0
+ R5121: - voltage_sq[47,13] + voltage_sq[47,14]
+   + 0.00737479691231853 branch_p[47,13]
+   + 0.00656369403702123 branch_q[47,13] - 2.43674e-05 current_sq[47,13]
+   = 0
+ R5122: - voltage_sq[47,14] + voltage_sq[47,15]
+   + 0.00931270885899039 branch_p[47,14]
+   + 0.00680078564672352 branch_q[47,14] - 3.32443e-05 current_sq[47,14]
+   = 0
+ R5123: - voltage_sq[47,15] + voltage_sq[47,16]
+   + 0.0160847939424342 branch_p[47,15]
+   + 0.0214755084367178 branch_q[47,15]
+   - 1.799795146965255e-04 current_sq[47,15] = 0
+Bounds
+ voltage_sq[47,0] free
+ voltage_sq[47,1] free
+ voltage_sq[47,2] free
+ voltage_sq[47,3] free
+ voltage_sq[47,4] free
+ voltage_sq[47,5] free
+ voltage_sq[47,6] free
+ voltage_sq[47,7] free
+ voltage_sq[47,8] free
+ voltage_sq[47,9] free
+ voltage_sq[47,10] free
+ voltage_sq[47,11] free
+ voltage_sq[47,12] free
+ voltage_sq[47,13] free
+ voltage_sq[47,14] free
+ voltage_sq[47,15] free
+ voltage_sq[47,16] >= 0.8649
+ branch_p[47,0] free
+ branch_p[47,1] free
+ branch_p[47,2] free
+ branch_p[47,3] free
+ branch_p[47,4] free
+ branch_p[47,5] free
+ branch_p[47,6] free
+ branch_p[47,7] free
+ branch_p[47,8] free
+ branch_p[47,9] free
+ branch_p[47,10] free
+ branch_p[47,11] free
+ branch_p[47,12] free
+ branch_p[47,13] free
+ branch_p[47,14] free
+ branch_p[47,15] free
+ branch_p[47,16] free
+ branch_p[47,17] free
+ branch_p[47,18] free
+ branch_p[47,19] free
+ branch_p[47,20] free
+ branch_p[47,21] free
+ branch_p[47,22] free
+ branch_p[47,23] free
+ branch_p[47,24] free
+ branch_p[47,25] free
+ branch_p[47,26] free
+ branch_p[47,27] free
+ branch_p[47,28] free
+ branch_p[47,29] free
+ branch_p[47,30] free
+ branch_p[47,31] free
+ branch_q[47,0] free
+ branch_q[47,1] free
+ branch_q[47,2] free
+ branch_q[47,3] free
+ branch_q[47,4] free
+ branch_q[47,5] free
+ branch_q[47,6] free
+ branch_q[47,7] free
+ branch_q[47,8] free
+ branch_q[47,9] free
+ branch_q[47,10] free
+ branch_q[47,11] free
+ branch_q[47,12] free
+ branch_q[47,13] free
+ branch_q[47,14] free
+ branch_q[47,15] free
+ branch_q[47,16] free
+ branch_q[47,17] free
+ branch_q[47,18] free
+ branch_q[47,19] free
+ branch_q[47,20] free
+ branch_q[47,21] free
+ branch_q[47,22] free
+ branch_q[47,23] free
+ branch_q[47,24] free
+ branch_q[47,25] free
+ branch_q[47,26] free
+ branch_q[47,27] free
+ branch_q[47,28] free
+ branch_q[47,29] free
+ branch_q[47,30] free
+ branch_q[47,31] free
+ -infinity <= discharge_ESS9[47] <= 0.4
+ -infinity <= discharge_ESS14[47] <= 0.4
+ -infinity <= discharge_ESS17[47] <= 0.4
+ -infinity <= discharge_ESS27[47] <= 0.4
+ -infinity <= generation_PV21[47] <= 0.3
+ -infinity <= reactive_PV21[47] <= 0
+ -infinity <= generation_PV23[47] <= 0.3
+ -infinity <= reactive_PV23[47] <= 0
+ -infinity <= generation_WIND30[47] <= 0.1245259077445453
+ -infinity <= reactive_WIND30[47] <= 0
+End

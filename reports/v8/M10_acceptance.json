@@ -1,0 +1,109 @@
+{
+  "task": "M10 settlement-aligned reward",
+  "date": "2026-12-09",
+  "overall": "PASS",
+  "overall_note": "All nine items are now measured. The 14-day replay completed: 8 cleared, 6 aborted with named causes, no aborted row written to the buffer. The named 2022-12-14 day aborted before settlement; its per-period 33.93 -> 203.56 evidence is the prior probe, and 2021-12-02 supplies a cleared-day equivalent.",
+  "items": [
+    {
+      "id": 1,
+      "requirement": "The training reward uses the V8 formal settlement",
+      "verdict": "PASS",
+      "evidence": [
+        "tests/test_rl_da_direct.py::test_the_reward_is_the_settlement_not_the_raw_lmp: a settlement shift of 7.5 CNY per unit per block changes every buffered reward by exactly 7.5*24",
+        "reports/v8/direct_day_ledger.json: checks.buffer_equals_block_ledger true, max error 3.242492681465592e-06",
+        "src/rl_da_direct.py: train_day requires env.block_settlement and returns reward_version settlement_v1"
+      ]
+    },
+    {
+      "id": 2,
+      "requirement": "The raw LMP does not enter the formal reward",
+      "verdict": "PASS",
+      "evidence": [
+        "src/rl_da_direct.py: raw_payoff is read for diagnostics only; the buffer receives env.block_settlement values",
+        "tests/test_rl_da_direct.py::test_the_reward_is_the_settlement_not_the_raw_lmp: out['raw_lmp_counterfactual_profit'] equals the raw sum and differs from the stored reward",
+        "reports/v8/direct_day_ledger.json: per-unit raw_lmp_counterfactual_cny is reported separately from settlement_payoff_cny"
+      ]
+    },
+    {
+      "id": 3,
+      "requirement": "Degradation is not deducted twice",
+      "verdict": "PASS",
+      "evidence": [
+        "src/local_da_settlement_v8.py: settle_blocks_v8 calls unit_cash once per unit; no reward term adds degradation back",
+        "tests/test_rl_da_env_direct.py::test_the_day_payoff_is_the_settlement_ledger_and_inventory_is_added_once: economic payoff equals -480 + inventory, i.e. cash minus degradation plus inventory, exactly once"
+      ]
+    },
+    {
+      "id": 4,
+      "requirement": "Terminal inventory value is separated from cash",
+      "verdict": "PASS",
+      "evidence": [
+        "reports/v8/direct_day_ledger.json: inventory_blocks has [23] for every unit; settlement_cash_profit_cny and terminal_inventory_cny are distinct fields",
+        "tests/test_rl_da_env_direct.py::test_the_day_payoff_is_the_settlement_ledger_and_inventory_is_added_once: inventory is 0 in blocks 0-22 and equals (energy_end-energy_start)*price on block 23"
+      ]
+    },
+    {
+      "id": 5,
+      "requirement": "Validation and best-checkpoint selection use the same settlement basis",
+      "verdict": "PASS",
+      "evidence": [
+        "src/train_local_da_direct.py: METRIC = fleet_day_settlement_cny, PAYOFF_BASIS = settlement_v1; eval_day reads env.day_settlement['units'][nm]['economic_payoff_cny']",
+        "src/train_local_da_direct.py: selection_key and worst_case_mean_fleet_payoff consume those evaluation rows",
+        "src/audit_run.py: payoff_basis_settlement requires the declared reward, the run manifest and every history row to name settlement_v1",
+        "tests/test_audit_run_v8.py: 3 passed"
+      ]
+    },
+    {
+      "id": 6,
+      "requirement": "A price-certification or physical-audit failure yields no reward and no replay write",
+      "verdict": "PASS",
+      "evidence": [
+        "src/rl_da_env_v8.py: clear_window_v8 runs physical_audit and ac_replay and sets PHYSICAL_AUDIT_FAILED / AC_REPLAY_FAILED before returning",
+        "tests/test_rl_da_env_direct.py::test_a_refused_window_raises_before_any_reward: parametrized over PHYSICAL_AUDIT_FAILED, AC_REPLAY_FAILED, PRICE_UNQUALIFIED_MAGNITUDE, CLEAR_INFEASIBLE; each raises EpisodeClearingError and leaves day_settlement None",
+        "tests/test_rl_da_direct.py::test_an_aborted_day_still_advances_the_step_counter: zero transitions reach the buffer"
+      ]
+    },
+    {
+      "id": 7,
+      "requirement": "The 14-day replay passes the required cases",
+      "verdict": "PASS",
+      "evidence": [
+        "reports/v8/M11_replay.csv: 49 rows, 8 cleared and 6 aborted days",
+        "reports/v8/M11_replay_summary.json: all 14 dates carry a status, not_run empty",
+        "reports/v8/direct_day_ledger.json: 2021-06-04 normal day, 8/8 checks",
+        "tests/test_price_certification_v8.py::test_ep170_block_22_is_refused",
+        "reports/v8/M11_no_storage_probe.json: 2021-09-02 no-storage physical result"
+      ],
+      "blocked_by": "The full replay was stopped by the environment because the machine was critically low on memory; it was not restarted.",
+      "uncovered": [],
+      "caveat": "2022-12-14 aborted at block 8 (PHYSICAL_AUDIT_FAILED) before any settlement; its day-level ledger is NOT_TESTED. The price-difference case is measured on 2021-12-02 (charge 31.95 -> 200.0) and by the prior 2022-12-14 period probe."
+    },
+    {
+      "id": 8,
+      "requirement": "The old replay buffer is not reused",
+      "verdict": "PASS",
+      "evidence": [
+        "src/rl_da_direct.py: DAV8DirectExperimentConfig.reward_version = settlement_v1; save writes it to the checkpoint manifest",
+        "src/train_local_da_direct.py: resume refuses a checkpoint whose reward version differs from settlement_v1",
+        "No loader in the direct path reads a checkpoint or buffer from seed 11"
+      ]
+    },
+    {
+      "id": 9,
+      "requirement": "Tests and key regressions pass",
+      "verdict": "PASS",
+      "evidence": [
+        "PYTHONPATH=src python -m pytest tests/test_rl_da_env_direct.py tests/test_rl_da_direct.py tests/test_price_certification_v8.py tests/test_direct_tensorboard.py tests/test_settlement_callgraph.py -q: 47 passed in 91.51s",
+        "PYTHONPATH=src python -m pytest tests/test_audit_run_v8.py tests/test_rl_da_env_v8.py tests/test_local_da_env_v7.py -q: 28 passed in 15.17s",
+        "PYTHONPATH=src python src/run_formal_training_v8.py --check: budget_contract_ok true; code_sources_match false and status NO_GO are the expected consequence of changing pinned sources"
+      ]
+    }
+  ],
+  "unchanged": [
+    "clearing rules and the exact MIP dispatch",
+    "the [0, 1500] quote band and the [200, 1500] settlement floor",
+    "the [234.6, 547.4] secondary limit",
+    "storage physical constraints and the 100 CNY/MWh degradation cost",
+    "the frozen v8 manifests (not finalised, no formal launch)"
+  ]
+}

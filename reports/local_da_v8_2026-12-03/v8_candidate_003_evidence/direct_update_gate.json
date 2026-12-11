@@ -1,0 +1,247 @@
+{
+  "experiment": {
+    "experiment_id": "V8_direct_matd3_001",
+    "reward_mode": "B",
+    "gamma": 1.0,
+    "fixed_scale": 100.0,
+    "gate_temperature": 1.0,
+    "price_noise_std": 0.5,
+    "target_policy_noise": 0.1,
+    "target_noise_clip": 0.3,
+    "lr": 0.0003,
+    "tau": 0.005,
+    "policy_delay": 2,
+    "batch_size": 256,
+    "buffer_capacity": 100000,
+    "start_steps": 96,
+    "anchor_weight": 0.0,
+    "advantage_hinge_delta": 0.0,
+    "calibration_interval": 8,
+    "hinge_twin_gap_weight": 1.0,
+    "gate_logit_bound": 4.0,
+    "action_schema": "storage_quote_direct_v8",
+    "quote_map": "storage_quote_v8",
+    "gate_temperature_start": 4.0,
+    "gate_temperature_end": 1.0,
+    "gate_warmup_episodes": 106,
+    "exploration_epsilon_start": 0.2,
+    "exploration_epsilon_end": 0.05,
+    "exploration_decay_episodes": 159,
+    "exploration_charge_scale": 0.5,
+    "exploration_high_fraction": 0.5,
+    "uniform_fraction": 0.5,
+    "sampling_beta": 0.5,
+    "sampling_max_upweight": 5.0,
+    "actor_lr": 0.0001,
+    "critic_lr": 0.0003
+  },
+  "device": "cuda:0",
+  "seed": 71,
+  "seconds": 60.0,
+  "days_used": 12,
+  "aborted_days": [
+    {
+      "day": "2021-07-02",
+      "error": "CLEAR_UNPROVEN on 2021-07-02 block 8"
+    }
+  ],
+  "transitions": 264,
+  "updates": 9,
+  "actor_updates": 5,
+  "losses_finite": true,
+  "grads_finite": true,
+  "td_target_finite": true,
+  "online_moved": {
+    "actor": true,
+    "critic": true
+  },
+  "targets_moved": true,
+  "target_formula": {
+    "actor": 0.0,
+    "critic": 0.0
+  },
+  "replay_shapes_ok": true,
+  "replay_within_bounds": true,
+  "replay_matches_cleared": true,
+  "replay_mismatch": null,
+  "rss": [
+    {
+      "day": "2021-06-04",
+      "rss_mb": 1202.3,
+      "transitions": 24,
+      "updates": 0
+    },
+    {
+      "day": "2021-06-13",
+      "rss_mb": 1199.0,
+      "transitions": 48,
+      "updates": 0
+    },
+    {
+      "day": "2021-06-17",
+      "rss_mb": 1198.5,
+      "transitions": 72,
+      "updates": 0
+    },
+    {
+      "day": "2021-06-18",
+      "rss_mb": 1184.6,
+      "transitions": 96,
+      "updates": 0
+    },
+    {
+      "day": "2021-06-23",
+      "rss_mb": 1140.8,
+      "transitions": 120,
+      "updates": 0
+    },
+    {
+      "day": "2021-06-24",
+      "rss_mb": 1142.9,
+      "transitions": 144,
+      "updates": 0
+    },
+    {
+      "day": "2021-06-29",
+      "rss_mb": 1145.2,
+      "transitions": 168,
+      "updates": 0
+    },
+    {
+      "day": "2021-07-02",
+      "rss_mb": 1128.1,
+      "transitions": 168,
+      "updates": 0
+    },
+    {
+      "day": "2021-07-18",
+      "rss_mb": 1147.8,
+      "transitions": 192,
+      "updates": 0
+    },
+    {
+      "day": "2021-07-19",
+      "rss_mb": 1151.0,
+      "transitions": 216,
+      "updates": 0
+    },
+    {
+      "day": "2021-07-21",
+      "rss_mb": 1153.3,
+      "transitions": 240,
+      "updates": 0
+    },
+    {
+      "day": "2021-07-26",
+      "rss_mb": 1528.4,
+      "transitions": 264,
+      "updates": 9
+    }
+  ],
+  "update_rows": [
+    {
+      "total_steps": 264,
+      "updates": 1,
+      "critic_loss": 53.8400821685791,
+      "actor_loss": 2.273425817489624,
+      "q1_mean": -2.064651995897293,
+      "q2_mean": 1.5358538404107094,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 265,
+      "updates": 2,
+      "critic_loss": 29.754544973373413,
+      "actor_loss": null,
+      "q1_mean": -0.09157919883728027,
+      "q2_mean": -1.0233405530452728,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 266,
+      "updates": 3,
+      "critic_loss": 23.541033267974854,
+      "actor_loss": 1.3675320111215115,
+      "q1_mean": 0.7090263664722443,
+      "q2_mean": -1.7258900851011276,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 267,
+      "updates": 4,
+      "critic_loss": 16.551207304000854,
+      "actor_loss": null,
+      "q1_mean": 0.8816199898719788,
+      "q2_mean": -1.108281470835209,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 268,
+      "updates": 5,
+      "critic_loss": 9.693913698196411,
+      "actor_loss": 1.6257480457425117,
+      "q1_mean": -0.11588311195373535,
+      "q2_mean": -0.5117855966091156,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 269,
+      "updates": 6,
+      "critic_loss": 7.660895466804504,
+      "actor_loss": null,
+      "q1_mean": -1.5697992695495486,
+      "q2_mean": -0.16215495765209198,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 270,
+      "updates": 7,
+      "critic_loss": 8.68873906135559,
+      "actor_loss": 1.4541555121541023,
+      "q1_mean": -1.984418660402298,
+      "q2_mean": -0.20073804259300232,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 271,
+      "updates": 8,
+      "critic_loss": 6.381681144237518,
+      "actor_loss": null,
+      "q1_mean": -1.2218709830194712,
+      "q2_mean": -0.436930971685797,
+      "grads_finite": true,
+      "target_moved": true
+    },
+    {
+      "total_steps": 272,
+      "updates": 9,
+      "critic_loss": 3.8265069127082825,
+      "actor_loss": 1.206605613231659,
+      "q1_mean": -0.3515080902725458,
+      "q2_mean": -0.9306335393339396,
+      "grads_finite": true,
+      "target_moved": true
+    }
+  ],
+  "checks": {
+    "buffer_at_least_256": true,
+    "critic_updates_positive": true,
+    "actor_updates_positive": true,
+    "losses_finite": true,
+    "grads_finite": true,
+    "td_target_finite": true,
+    "online_moved": true,
+    "targets_moved": true,
+    "target_soft_update_formula": true,
+    "replay_shapes_ok": true,
+    "replay_within_bounds": true,
+    "replay_matches_cleared": true
+  }
+}

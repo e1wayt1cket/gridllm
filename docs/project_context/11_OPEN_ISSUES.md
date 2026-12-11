@@ -13,7 +13,10 @@
 
 ### I-01 CLAUDE.md 与规则文件把 v3 写成 live manifest
 
-- **严重度**：HIGH ・ **状态**：本次已修 CLAUDE.md；规则文件仍 OPEN
+- **严重度**：HIGH ・ **状态**：CLOSED（2026-12-02）
+- **关闭证据**：`.claude/rules/model_constraints.md` 已改为 `v7_12d` /
+  `storage_quote_v5` / `storage_quote_v8` / 33 与 44 个 pin；
+  `reports/audit_remediation_2026-11-15/SUPERSEDE_V7.md` 记录本次改写。
 - **证据**：M0 审计 §0.1 —— 工作树与 v3 的 19 个 pin 有 8 个不一致，与 v4 的 22 个 pin 全部一致；
   `formal_training_v4/formal_training_manifest.json` 为 `finalized` / `GO_FORMAL_TRAINING`。
 - **冲突点**：`CLAUDE.md` 原写 v3 live；`.claude/rules/model_constraints.md` 写

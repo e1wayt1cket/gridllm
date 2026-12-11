@@ -1,0 +1,502 @@
+{
+  "days": [
+    "2021-06-04",
+    "2021-06-13",
+    "2021-06-17"
+  ],
+  "episodes": [
+    {
+      "date": "2021-06-04",
+      "price_date": "2025-06-02",
+      "rewards_finite": true,
+      "clears": 24,
+      "none_clears": 0,
+      "soc_min": 0.10000000000006587,
+      "soc_max": 0.29619565217227467,
+      "declared_point_deviation": 0.0,
+      "inventory_terms": 1,
+      "block_seconds": [
+        1.1811996999995245,
+        1.1318231000004744,
+        1.1654831999994713,
+        1.120543799999723,
+        1.240467699999499,
+        1.1411715000003824,
+        1.6196683999996822,
+        1.0405028999994101,
+        1.4404967999998917,
+        1.075867499999731,
+        1.1214176000003135,
+        2.812462900000355,
+        1.0208873999999923,
+        1.1219474999998056,
+        1.136268299999756,
+        1.9891478999998071,
+        1.0450615999998263,
+        1.8596402000002854,
+        1.0419734999995853,
+        1.123780099999749,
+        0.9353417000002082,
+        0.7909533000001829,
+        0.6043392999999924,
+        0.44599139999991166
+      ],
+      "blocks": [
+        {
+          "block": 0,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 1,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 2,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 3,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 4,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 5,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 6,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 7,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 8,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 9,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 10,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 11,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 12,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 13,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 14,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 15,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 16,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 17,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 18,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 19,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 20,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 21,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 22,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 23,
+          "status": "cleared",
+          "failure": null
+        }
+      ],
+      "abort": false,
+      "episode_seconds": 29.20733990000008,
+      "probe": {
+        "date": "2021-06-04",
+        "block": 11,
+        "price_qualification": "SMOOTH_PASS",
+        "idle_direction_stable": true,
+        "qualified_for_settlement": true,
+        "failure": null
+      },
+      "probe_seconds": 1.8254493000004004,
+      "exact": 0.3389494000002742,
+      "price": 0.06487670000024082,
+      "baseline": 0.7867861000004268
+    },
+    {
+      "date": "2021-06-13",
+      "price_date": "2025-06-03",
+      "rewards_finite": true,
+      "clears": 8,
+      "none_clears": 1,
+      "soc_min": 0.1000000000000173,
+      "soc_max": 0.35926006407438876,
+      "declared_point_deviation": 0.0,
+      "inventory_terms": 0,
+      "block_seconds": [
+        1.6979848999999376,
+        3.2934183999996094,
+        2.0964928000003056,
+        2.635917800000243,
+        1.3184907000004387,
+        1.4761203999996724,
+        1.5832166000000143,
+        1.0928586999998515
+      ],
+      "blocks": [
+        {
+          "block": 0,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 1,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 2,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 3,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 4,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 5,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 6,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 7,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 8,
+          "status": "raised",
+          "failure": "DIRECTION_UNSTABLE"
+        }
+      ],
+      "abort": true,
+      "episode_seconds": 15.9802380000001,
+      "probe": null,
+      "probe_seconds": null,
+      "exact": 0.5977488000007725,
+      "price": 0.07848509999985254,
+      "baseline": 1.1278290999998717
+    },
+    {
+      "date": "2021-06-17",
+      "price_date": "2025-06-04",
+      "rewards_finite": true,
+      "clears": 4,
+      "none_clears": 1,
+      "soc_min": 0.10000000005457474,
+      "soc_max": 0.2674238808406207,
+      "declared_point_deviation": 0.0,
+      "inventory_terms": 0,
+      "block_seconds": [
+        1.765484400000787,
+        2.560784700000113,
+        1.3500641999999061,
+        1.4844341999996686
+      ],
+      "blocks": [
+        {
+          "block": 0,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 1,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 2,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 3,
+          "status": "cleared",
+          "failure": null
+        },
+        {
+          "block": 4,
+          "status": "raised",
+          "failure": "DIRECTION_UNSTABLE"
+        }
+      ],
+      "abort": true,
+      "episode_seconds": 7.852001299999756,
+      "probe": null,
+      "probe_seconds": null,
+      "exact": 0.47138559999984864,
+      "price": 0.09401950000028592,
+      "baseline": 1.0116594999999506
+    }
+  ],
+  "latency": {
+    "exact": 0.4693612666669651,
+    "price": 0.07912710000012642,
+    "baseline": 0.9754249000000831,
+    "probe_day": 1.8254493000004004,
+    "episode": 17.679859733333313
+  },
+  "block_seconds": 1.4322695861110586,
+  "roll_horizon": 20,
+  "fallback_horizon": 12,
+  "fallback": {
+    "episode_seconds": 13.056693900000027,
+    "block_seconds": 0.9557954666665864
+  },
+  "projected_hours": {
+    "horizon_20": {
+      "min": 5.060685870925741,
+      "max": 7.591028806388611
+    },
+    "horizon_12": {
+      "min": 3.3771439822219387,
+      "max": 5.0657159733329085
+    }
+  },
+  "shaded": {
+    "date": "2021-06-04",
+    "price_date": "2025-06-02",
+    "rewards_finite": true,
+    "clears": 24,
+    "none_clears": 0,
+    "soc_min": 0.09999999999983038,
+    "soc_max": 0.2961956518235113,
+    "declared_point_deviation": 0.008888888888888889,
+    "inventory_terms": 1,
+    "block_seconds": [
+      1.3601283999996667,
+      1.0750323000002027,
+      1.2294322000007014,
+      1.5014746999995623,
+      1.985026199999993,
+      1.4084099000001515,
+      1.3834658999994645,
+      1.2653949999994438,
+      1.0826532000000952,
+      1.1633884000002581,
+      1.0472811999998157,
+      2.728254200000265,
+      1.1434189000001425,
+      1.0912540999997873,
+      1.1909255999999004,
+      1.1123004000000947,
+      1.0547759000000951,
+      1.3456505000003744,
+      1.0529998000001797,
+      1.1108528000004299,
+      0.9731406000000788,
+      0.7876513000001069,
+      0.6654052000003503,
+      0.4481741999998121
+    ],
+    "blocks": [
+      {
+        "block": 0,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 1,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 2,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 3,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 4,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 5,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 6,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 7,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 8,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 9,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 10,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 11,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 12,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 13,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 14,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 15,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 16,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 17,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 18,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 19,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 20,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 21,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 22,
+        "status": "cleared",
+        "failure": null
+      },
+      {
+        "block": 23,
+        "status": "cleared",
+        "failure": null
+      }
+    ],
+    "abort": false,
+    "episode_seconds": 29.207403399999748,
+    "probe": {
+      "date": "2021-06-04",
+      "block": 11,
+      "price_qualification": "SMOOTH_PASS",
+      "idle_direction_stable": true,
+      "qualified_for_settlement": true,
+      "failure": null
+    },
+    "probe_seconds": 2.1614910999996937
+  }
+}

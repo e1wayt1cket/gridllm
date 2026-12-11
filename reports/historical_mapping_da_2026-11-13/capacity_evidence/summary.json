@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "additional_q_integral_mvarh": 12.388258798703323,
+      "additional_q_peak_mvar": 1.464034840417807,
+      "audit": {
+        "ac": {
+          "converged_periods": 96,
+          "passed": true,
+          "pcc_difference_max_mw": 1.8688552927415003e-09,
+          "voltage_difference_max_pu": 4.88654672281541e-11,
+          "voltage_max_pu": 1.0499999999687013,
+          "voltage_min_pu": 0.9299999999545625
+        },
+        "inverter_circle_violation_max_mva2": 1.6185391693568363e-08,
+        "passed": true,
+        "physical": {
+          "bound_violation_max": 0.0,
+          "complementarity_product_max_mw2": 0.0,
+          "cone_tightness_max_mw2": 9.203379681965718e-08,
+          "p_balance_max_mw": 4.9720000894204475e-09,
+          "passed": true,
+          "q_balance_max_mvar": 3.392117764825788e-10,
+          "simultaneous_max_mw": 0.0,
+          "soc_energy_recursion_max_mwh": 6.522560269672795e-16,
+          "voltage_drop_max_pu2": 9.10794217924896e-11
+        },
+        "shed_bound_violation_mw": 0.0
+      },
+      "capacity_bound_mvar": 1.4640326216145103,
+      "capacity_status": "OPTIMAL",
+      "minimum_capacity_mvar": 1.4640338404178068,
+      "pandapower_pcc_difference_mw": 4.619313820342086e-10,
+      "pandapower_voltage_difference_max_pu": 1.100886048988059e-11,
+      "q_basis": "native_node"
+    },
+    {
+      "additional_q_integral_mvarh": 5.729728677537565,
+      "additional_q_peak_mvar": 0.47009284971144494,
+      "audit": {
+        "ac": {
+          "converged_periods": 96,
+          "passed": true,
+          "pcc_difference_max_mw": 1.7099588411895184e-09,
+          "voltage_difference_max_pu": 4.675626552597123e-11,
+          "voltage_max_pu": 1.0499999999721028,
+          "voltage_min_pu": 0.9299999999572044
+        },
+        "inverter_circle_violation_max_mva2": 9.979040316299148e-09,
+        "passed": true,
+        "physical": {
+          "bound_violation_max": 0.0,
+          "complementarity_product_max_mw2": 0.0,
+          "cone_tightness_max_mw2": 8.229540275975222e-08,
+          "p_balance_max_mw": 7.606347063798527e-10,
+          "passed": true,
+          "q_balance_max_mvar": 8.369853587986142e-09,
+          "simultaneous_max_mw": 0.0,
+          "soc_energy_recursion_max_mwh": 1.1379786002407855e-15,
+          "voltage_drop_max_pu2": 2.0272682651648966e-11
+        },
+        "shed_bound_violation_mw": 0.0
+      },
+      "capacity_bound_mvar": 0.47009158037208704,
+      "capacity_status": "OPTIMAL",
+      "minimum_capacity_mvar": 0.47009184971144485,
+      "pandapower_pcc_difference_mw": 1.1484515560766795e-09,
+      "pandapower_voltage_difference_max_pu": 2.5006996473564413e-11,
+      "q_basis": "historical_pf"
+    }
+  ],
+  "diagnostic_only": true,
+  "main_scenario_resources_changed": false
+}

@@ -47,7 +47,8 @@ ROOT = Path.cwd()
 RUNS = ROOT / "runs"
 SNAPSHOTS = ROOT / "snapshots"
 ENV_NAME = "local_da_direct_v8"
-METRIC = "fleet_day_payoff_cny"
+METRIC = "fleet_day_settlement_cny"
+PAYOFF_BASIS = "settlement_v1"
 
 try:
     import psutil
@@ -64,6 +65,7 @@ def resident_mb():
 
 
 def fleet_payoff(day: dict) -> float:
+    """The fleet's settled day payoff; `G_policy` is on the V8 ledger."""
     return float(sum(day["G_policy"].values()))
 
 
@@ -113,7 +115,6 @@ def eval_day(trainer, env, pair) -> dict:
     reference arm, so the day carries the settled payoff and nothing else.
     """
     obs = env.reset(pair)
-    policy = {nm: 0.0 for nm in trainer.agent_names}
     soc_min = {nm: float("inf") for nm in trainer.agent_names}
     soc_max = {nm: -float("inf") for nm in trainer.agent_names}
     failure = None
@@ -125,7 +126,6 @@ def eval_day(trainer, env, pair) -> dict:
             failure = str(error)
             break
         for nm in trainer.agent_names:
-            policy[nm] += float(info["payoff"][nm])
             soc_min[nm] = min(soc_min[nm], float(env.prev_soc[nm]))
             soc_max[nm] = max(soc_max[nm], float(env.prev_soc[nm]))
         if done:
@@ -136,10 +136,39 @@ def eval_day(trainer, env, pair) -> dict:
                 "G_policy": None, "soc_min": None, "soc_max": None,
                 "gap_solved_blocks": env.gap_solved_blocks,
                 "price_retried_blocks": env.price_retried_blocks}
-    return {"pair_id": pair_id, "status": "cleared", "failure": "",
-            "G_policy": policy, "soc_min": soc_min, "soc_max": soc_max,
-            "gap_solved_blocks": env.gap_solved_blocks,
-            "price_retried_blocks": env.price_retried_blocks}
+    ledger = env.day_settlement
+    if ledger is None:
+        return {"pair_id": pair_id, "status": "aborted",
+                "failure": "SETTLEMENT_MISSING", "G_policy": None,
+                "soc_min": None, "soc_max": None,
+                "gap_solved_blocks": env.gap_solved_blocks,
+                "price_retried_blocks": env.price_retried_blocks}
+    units = trainer.agent_names
+    return {
+        "pair_id": pair_id, "status": "cleared", "failure": "",
+        "payoff_basis": PAYOFF_BASIS,
+        "G_policy": {nm: float(ledger["units"][nm]["economic_payoff_cny"])
+                     for nm in units},
+        "settlement_cash_profit": {
+            nm: float(ledger["units"][nm]["net_cash_cny"]) for nm in units},
+        "terminal_inventory_value": {
+            nm: float(ledger["units"][nm]["inventory_value_cny"])
+            for nm in units},
+        "degradation_cost": {
+            nm: float(ledger["units"][nm]["degradation_cny"]) for nm in units},
+        "trading_periods": {nm: int(env.day_activity[nm]["trading_periods"])
+                            for nm in units},
+        "charge_periods": {nm: int(env.day_activity[nm]["charge_periods"])
+                           for nm in units},
+        "discharge_periods": {nm: int(env.day_activity[nm]["discharge_periods"])
+                              for nm in units},
+        "charge_mwh": {nm: float(ledger["units"][nm]["charge_mwh"])
+                       for nm in units},
+        "discharge_mwh": {nm: float(ledger["units"][nm]["discharge_mwh"])
+                          for nm in units},
+        "soc_min": soc_min, "soc_max": soc_max,
+        "gap_solved_blocks": env.gap_solved_blocks,
+        "price_retried_blocks": env.price_retried_blocks}
 
 
 def evaluate(trainer, env, pairs: Sequence[dict]) -> dict:
@@ -148,8 +177,15 @@ def evaluate(trainer, env, pairs: Sequence[dict]) -> dict:
     units = trainer.agent_names
     cleared = [day for day in days if day["status"] == "cleared"]
     fleet = [fleet_payoff(day) for day in cleared]
+
+    def by_unit(key):
+        return {nm: (float(np.mean([day[key][nm] for day in cleared]))
+                     if cleared else None)
+                for nm in units}
+
     return {
         "metric": METRIC,
+        "payoff_basis": PAYOFF_BASIS,
         "days": days,
         "aborted_days": len(days) - len(cleared),
         "mean_fleet_payoff": float(np.mean(fleet)) if fleet else -math.inf,
@@ -160,6 +196,20 @@ def evaluate(trainer, env, pairs: Sequence[dict]) -> dict:
             nm: (float(np.mean([day["G_policy"][nm] for day in cleared]))
                  if cleared else None)
             for nm in units},
+        "mean_settlement_cash_profit_by_unit": by_unit(
+            "settlement_cash_profit"),
+        "mean_terminal_inventory_value_by_unit": by_unit(
+            "terminal_inventory_value"),
+        "mean_degradation_cost_by_unit": by_unit("degradation_cost"),
+        "mean_trading_periods_by_unit": by_unit("trading_periods"),
+        "mean_charge_mwh_by_unit": by_unit("charge_mwh"),
+        "mean_discharge_mwh_by_unit": by_unit("discharge_mwh"),
+        "total_charge_mwh": (float(sum(day["charge_mwh"][nm]
+                                      for day in cleared for nm in units))
+                             if cleared else None),
+        "total_discharge_mwh": (float(sum(day["discharge_mwh"][nm]
+                                         for day in cleared for nm in units))
+                                if cleared else None),
         "positive_days": int(sum(1 for value in fleet if value > 0)),
         "soc_min": (min(day["soc_min"][nm] for day in cleared for nm in units)
                     if cleared else None),
@@ -246,6 +296,13 @@ def main(argv: Sequence[str] | None = None) -> int:
             print("refused: the stop rule differs from the started run: "
                   + ", ".join(mismatches), file=sys.stderr)
             return 3
+        saved_reward = saved_manifest.get("experiment", {}).get(
+            "reward_version")
+        if saved_reward != DAV8DirectExperimentConfig().reward_version:
+            print("refused: the started run's reward version differs from the "
+                  "current trainer; a settlement_v1 run cannot resume from "
+                  "another basis", file=sys.stderr)
+            return 3
 
     random.seed(args.seed)
     np.random.seed(args.seed)
@@ -261,8 +318,17 @@ def main(argv: Sequence[str] | None = None) -> int:
     order_size = len(train)
     budget = episode_budget(order_size, args.exposures, args.max_episodes)
 
+    # CUDA when the machine has it. The device is a launch property, so the
+    # trainer is told rather than guessing; `train.log` records which one ran.
+    device = "cuda:0" if torch.cuda.is_available() else "cpu"
+    if device.startswith("cuda"):
+        print(f"device: {device} ({torch.cuda.get_device_name(device)})",
+              flush=True)
+    else:
+        print("device: cpu", flush=True)
     env = LocalDABiddingEnvDirect(seconds=args.seconds)
-    trainer = DirectMATD3Trainer(env, DAV8DirectExperimentConfig())
+    trainer = DirectMATD3Trainer(env, DAV8DirectExperimentConfig(),
+                                 device=device)
     run_dir.mkdir(parents=True, exist_ok=True)
     snap_dir.mkdir(parents=True, exist_ok=True)
     config_hash = hashlib.sha256(
@@ -286,6 +352,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         "protocol": ENV_NAME,
         "algorithm": "direct_matd3",
         "selection_metric": METRIC,
+        "payoff_basis": PAYOFF_BASIS,
+        "reward_version": DAV8DirectExperimentConfig().reward_version,
         "split": args.split,
         "seed": args.seed,
         "exposures": args.exposures,
@@ -329,7 +397,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     episode_fields = ["episode", "round", "status", "failure", "pair_id",
                       "payoff_fleet_cny", "critic_loss", "actor_loss",
                       "updates", "total_steps",
-                      "gap_solved_blocks", "price_retried_blocks"]
+                      "gap_solved_blocks", "price_retried_blocks",
+                      "settlement_cash_profit_fleet_cny",
+                      "terminal_inventory_fleet_cny",
+                      "degradation_fleet_cny",
+                      "raw_lmp_counterfactual_fleet_cny",
+                      "trading_periods_fleet"]
     legs = trainer.action_spec.action_names
     for nm in trainer.agent_names:
         episode_fields += [f"reward_{nm}", f"soc_end_{nm}",
@@ -351,7 +424,12 @@ def main(argv: Sequence[str] | None = None) -> int:
                 writer.writerow(row)
 
         log(f"start seed={args.seed} episode={episode}/{budget} "
-            f"rounds={rounds}/{args.max_rounds} metric={METRIC}")
+            f"rounds={rounds}/{args.max_rounds} metric={METRIC} "
+            f"device={trainer.device}")
+        if device.startswith("cuda"):
+            vram = torch.cuda.get_device_properties(device).total_memory
+            log(f"device {device} {torch.cuda.get_device_name(device)} "
+                f"{vram / 1024 ** 3:.2f} GB")
         while True:
             order = list(train)
             random.Random(args.seed * 1000 + rounds + 1).shuffle(order)
@@ -396,6 +474,16 @@ def main(argv: Sequence[str] | None = None) -> int:
                            sum(sum(values) for values in
                                out["per_block"].values())
                            * trainer.experiment.fixed_scale),
+                       "settlement_cash_profit_fleet_cny": float(
+                           sum(out["settlement_cash_profit"].values())),
+                       "terminal_inventory_fleet_cny": float(
+                           sum(out["terminal_inventory_value"].values())),
+                       "degradation_fleet_cny": float(
+                           sum(out["degradation_cost"].values())),
+                       "raw_lmp_counterfactual_fleet_cny": float(
+                           sum(out["raw_lmp_counterfactual_profit"].values())),
+                       "trading_periods_fleet": int(
+                           sum(out["trading_periods"].values())),
                        "critic_loss": out["critic_loss"],
                        "actor_loss": out["actor_loss"],
                        "updates": trainer.updates,

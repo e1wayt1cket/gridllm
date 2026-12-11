@@ -4,30 +4,45 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## CC engineering framework
 
-- Live formal manifest: `reports/v2_cy_jn_2025/formal_training_v7/`
-  (config hash `0f35fed8`, `protocol_version: 7`,
-  `V7_candidate_004`). `formal_training_v6/` (`ac0f78d2`),
-  `formal_training_v5/` (`6e32398b`), `formal_training_v4/` (`7834d0aa`),
-  `formal_training_v3/` (`1b47e0ed`), `formal_training_v2/` (`2148a577`) and
-  `formal_training_ready/` (`b21a97c1`, `SUPERSEDED_READ_ONLY`) are
-  historical and never the default. v7 carries the re-freeze record in
-  `reports/audit_remediation_2026-11-15/REFREEZE_V7_CONE_TOL.md`; v6's is
-  `REFREEZE_V6.md` beside it.
-- Frozen set: the live code manifest's `source_sha256` entries and its pinned
-  tests/audits, all seven manifest directories, and every
+- v8 protocol directory: `reports/v2_cy_jn_2025/formal_training_v8/`, now
+  `V8_candidate_009` (config hash `053d2a5f`), generated and finalised
+  2026-12-10: `GO_FORMAL_TRAINING`, every gate check `true`. It pins the
+  settlement_v1 reward (the day's settlement ledger, selection metric
+  `fleet_day_settlement_cny`) and the full default suite passed under
+  `energy_env`. Direct MATD3 on the settled day payoff, action
+  `storage_quote_direct_v8` over the rule's `[0, 1500]` CNY/MWh band, gamma
+  1.0, no differential reward, anchor or hinge. Candidate 008 (`fb77ed15`,
+  never finalised, never run) is archived in
+  `reports/local_da_v8_2026-12-10/v8_candidate_008_manifests/`; candidate 004
+  (`04c00186`, never finalised, never run) is archived in
+  `reports/local_da_v8_2026-12-04/v8_candidate_004_manifests/`; candidate 003
+  (`1e8b9f3b`, previously `GO_FORMAL_TRAINING`, authorisation in
+  `reports/audit_remediation_2026-11-15/V8_GO_DIRECT.md`) is archived in
+  `reports/local_da_v8_2026-12-03/v8_candidate_003_manifests/` and
+  `..._evidence/`; candidates 001 and 002 are archived in
+  `reports/local_da_v8_2026-12-02/v8_candidate_00{1,2}_manifests/`. Sealed
+  historical protocol: `formal_training_v7/` (`07ab27f7`,
+  `V7_candidate_009`) is read-only as of 2026-12-02; the sealing record is
+  `reports/audit_remediation_2026-11-15/SUPERSEDE_V7.md`.
+  `formal_training_v6/` (`ac0f78d2`), `formal_training_v5/` (`6e32398b`),
+  `formal_training_v4/` (`7834d0aa`), `formal_training_v3/` (`1b47e0ed`),
+  `formal_training_v2/` (`2148a577`) and `formal_training_ready/`
+  (`b21a97c1`, `SUPERSEDED_READ_ONLY`) are historical and never the default.
+- Frozen set: the sealed v7 code manifest's `source_sha256` entries and its
+  pinned tests/audits, all sealed manifest directories, and every
   `runs/FORMAL_<config>_seed<N>` / `snapshots/FORMAL_<config>_seed<N>` tree.
-  `.claude/hooks/protect_frozen.py` denies Edit/Write on them. Only the live
-  manifest's source pins are checked; older pins are superseded.
-- Formal launch gate: `src/run_formal_training.py --check` must report
-  `all_pass: true` and `budget_contract_ok: true`, and `status` must be
-  `GO_FORMAL_TRAINING`. v7 verifies `all_pass: true` with
-  `status: GO_FORMAL_TRAINING`: its `training_readiness_status` is written only
-  by `--finalize`, from a `pretraining_validation_results.json` produced on the
-  v7 sources by `tools/make_pretraining_validation_v7.py`. A protocol change
-  invalidates the previous protocol's validation, so a re-freeze needs that
-  record regenerated before any launch.
+  `.claude/hooks/protect_frozen.py` denies Edit/Write on them. The v8 pins are
+  enforced by the gate rather than the hook: editing a pinned v8 source makes
+  `code_sources_match` false and the gate `NO_GO`.
+- Formal launch gate: `src/run_formal_training_v8.py --check` is the gate for
+  the active set; it must report `all_pass: true`, `budget_contract_ok: true`
+  and `status: GO_FORMAL_TRAINING` before any launch. `src/run_formal_training.py
+  --check` remains the v7 gate for historical audit only. A protocol change
+  invalidates the previous protocol's validation, so a re-freeze needs a fresh
+  `pretraining_validation_results.json` before any launch.
   The budget invariants live in `src/training_contract.py` for v6 and in
-  `src/training_contract_v7.py` for v7, selected by `protocol_version`.
+  `src/training_contract_v7.py` for v7 and v8, selected by
+  `protocol_version`.
 - Rules: [training contract](.claude/rules/training_contract.md),
   [data governance](.claude/rules/data_governance.md),
   [model constraints](.claude/rules/model_constraints.md),
@@ -40,7 +55,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Never edit a frozen file to make a check pass. Create a new version
   directory or request an explicit re-freeze.
 - Known open issues: `TECHNICAL_DEBT.md`. Phase record:
-  `reports/cc01/README.md`.
+  `reports/cc01/README.md`. Protocol-v7 handoff: `docs/2026-11-25-v7-handoff.md`
+  (current state, what changed in candidate 009, open items); the measured
+  reason the deltas are bounded at zero: `docs/2026-11-25-truthful-headroom.md`.
 
 @.claude/rules/training_contract.md
 @.claude/rules/data_governance.md
@@ -71,10 +88,20 @@ Hard constraints that override convenience:
 - **A local IEEE33 nodal LMP is not a Jiangsu provincial nodal price.**
 - **The actual day-ahead price must not leak into the D-1 bidding strategy.**
 
-Current phase: the Jiangsu day-ahead rule audit (M1) is complete and awaiting
-review at `reports/market_mechanism_audit/M1_jiangsu_da_rule_audit_2026-11-12/`.
-Its `M1_decision_report.md` lists nine open decisions (Q-D1 to Q-D8, Q-E1) that
-must be settled before any clearing-engine work. No M2 work is authorized.
+Current state: protocol v7 is sealed (2026-12-02). v8 is the development
+protocol; `V8_candidate_009` (`053d2a5f`) carries the settlement_v1 reward,
+passed the full default suite and is finalised `GO_FORMAL_TRAINING` as of
+2026-12-10. A launch is authorised through
+`src/run_formal_training_v8.py`.
+`reports/v8/qualification_report.md` carries the certificate and the round
+count, `reports/v8/settle_day_callgraph_audit.md`,
+`P1_real_market_regression.md` and `execution_accounting_policy.md` carry the
+Stage 1-2 evidence and the fixed-calendar budget rule. The v7 sealing record is
+`reports/audit_remediation_2026-11-15/SUPERSEDE_V7.md`. The Jiangsu day-ahead
+rule audit (M1) is at
+`reports/market_mechanism_audit/M1_jiangsu_da_rule_audit_2026-11-12/`; its
+`M1_decision_report.md` lists nine decisions (Q-D1 to Q-D8, Q-E1) that remain
+the design basis. The active v8 work is recorded under `reports/v8/`.
 
 ## Development commands
 
