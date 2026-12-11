@@ -1,0 +1,19 @@
+{
+  "status": "PENDING_PRETRAINING_VALIDATION",
+  "training_readiness_status": null,
+  "scope": "formal training on the v3 local day-ahead library; Test and holiday are LEGACY_SEEN_TEST; the 40 H2 price dates were used for price-date adaptation only",
+  "accepted_candidate": "V8_candidate_004",
+  "data_manifest": "formal_training_data_manifest.json",
+  "code_manifest": "formal_training_code_manifest.json",
+  "config_file": "formal_training_config.yaml",
+  "config_sha256": "04c001868578edf1b06e7165ca9190f671e069f6bfa5420a95e8acd9b270b161",
+  "data_manifest_sha256": "451ed499a6ac77bb3a309538afb6a00f372b9f09d73f325a74ed050e7d61a7f9",
+  "code_manifest_sha256": "21d06984df1c1182f6d315938c31a1ab3a29c81ccb455aac53e5d674560383f7",
+  "checks": {
+    "library_counts": true,
+    "all_disjoint": true,
+    "legacy_label_declared": true,
+    "h2_declared": true,
+    "all_pass": true
+  }
+}

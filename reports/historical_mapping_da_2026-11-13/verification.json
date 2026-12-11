@@ -1,0 +1,113 @@
+{
+  "verdict": "PASS_HISTORICAL_MAPPING_AND_OPERATING_RECONCILIATION",
+  "original_delivery_files_unchanged": 111,
+  "runs": [
+    {
+      "q_basis_folder": "evidence",
+      "cases": [
+        {
+          "case": "full_q0",
+          "status": "INFEASIBLE_NO_SETTLEMENT",
+          "log_binary_variables": 0
+        },
+        {
+          "case": "full_qbounded",
+          "status": "INFEASIBLE_NO_SETTLEMENT",
+          "log_binary_variables": 0
+        },
+        {
+          "case": "emergency_q0",
+          "status": "PASS_DISPATCH_RECONCILIATION",
+          "periods": 96,
+          "shed_mwh": 7.855231267084209,
+          "p_balance_max_mw": 2.8768331575453054e-13,
+          "q_balance_max_mvar": 9.889027374754278e-09,
+          "cone_gap_max_mw2": 5.841844119558459e-08,
+          "pandapower_voltage_difference_max_pu": 7.869815910055422e-12,
+          "pandapower_pcc_difference_mw": 8.243095095394892e-11,
+          "log_binary_variables": 0
+        },
+        {
+          "case": "emergency_qbounded",
+          "status": "PASS_DISPATCH_RECONCILIATION",
+          "periods": 96,
+          "shed_mwh": 1.3113123509204627,
+          "p_balance_max_mw": 1.1437252844886957e-10,
+          "q_balance_max_mvar": 1.2981008117851352e-09,
+          "cone_gap_max_mw2": 7.745048377638675e-08,
+          "pandapower_voltage_difference_max_pu": 9.941603096308427e-12,
+          "pandapower_pcc_difference_mw": 1.6047474460378908e-10,
+          "log_binary_variables": 0
+        }
+      ]
+    },
+    {
+      "q_basis_folder": "historical_pf_evidence",
+      "cases": [
+        {
+          "case": "full_q0",
+          "status": "INFEASIBLE_NO_SETTLEMENT",
+          "log_binary_variables": 0
+        },
+        {
+          "case": "full_qbounded",
+          "status": "INFEASIBLE_NO_SETTLEMENT",
+          "log_binary_variables": 0
+        },
+        {
+          "case": "emergency_q0",
+          "status": "PASS_DISPATCH_RECONCILIATION",
+          "periods": 96,
+          "shed_mwh": 7.397517638394083,
+          "p_balance_max_mw": 1.3096186357586248e-09,
+          "q_balance_max_mvar": 5.759930222899398e-09,
+          "cone_gap_max_mw2": 6.507923488996425e-08,
+          "pandapower_voltage_difference_max_pu": 2.4539259513289835e-12,
+          "pandapower_pcc_difference_mw": 9.683276402938645e-11,
+          "log_binary_variables": 0
+        },
+        {
+          "case": "emergency_qbounded",
+          "status": "PASS_DISPATCH_RECONCILIATION",
+          "periods": 96,
+          "shed_mwh": 0.40356010273939225,
+          "p_balance_max_mw": 7.194812797666599e-09,
+          "q_balance_max_mvar": 1.0372622775179925e-09,
+          "cone_gap_max_mw2": 7.88951491151324e-08,
+          "pandapower_voltage_difference_max_pu": 1.4019785332664014e-11,
+          "pandapower_pcc_difference_mw": 3.2431657359666133e-10,
+          "log_binary_variables": 0
+        }
+      ]
+    }
+  ],
+  "capacity_diagnostics": [
+    {
+      "case": "native_node",
+      "status": "PASS_DISPATCH_RECONCILIATION",
+      "periods": 96,
+      "shed_mwh": 0.0,
+      "p_balance_max_mw": 4.9720000894204475e-09,
+      "q_balance_max_mvar": 3.392117764825788e-10,
+      "cone_gap_max_mw2": 9.203379681965718e-08,
+      "pandapower_voltage_difference_max_pu": 1.1014300582701253e-11,
+      "pandapower_pcc_difference_mw": 4.622155991285126e-10,
+      "log_binary_variables": 0,
+      "diagnostic_min_capacity_mvar": 1.4640338404178068
+    },
+    {
+      "case": "historical_pf",
+      "status": "PASS_DISPATCH_RECONCILIATION",
+      "periods": 96,
+      "shed_mwh": 0.0,
+      "p_balance_max_mw": 7.606347063798527e-10,
+      "q_balance_max_mvar": 8.369853587986142e-09,
+      "cone_gap_max_mw2": 8.229540275975222e-08,
+      "pandapower_voltage_difference_max_pu": 2.5000113090811737e-11,
+      "pandapower_pcc_difference_mw": 1.1481673389823754e-09,
+      "log_binary_variables": 0,
+      "diagnostic_min_capacity_mvar": 0.47009184971144485
+    }
+  ],
+  "verifier_sha256": "416f60ecc4bb159bff524c041812c7a17cf585858b54710a3d9b533359dce839"
+}

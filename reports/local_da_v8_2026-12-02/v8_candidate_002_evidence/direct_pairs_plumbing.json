@@ -1,0 +1,100 @@
+{
+  "checkpoint": "runs/SMOKE_direct4_seed71/best",
+  "untrained_b3": false,
+  "seconds": 60.0,
+  "seed": 71,
+  "days": [
+    {
+      "pair_id": "2021-10-18|2025-10-11",
+      "arms": {
+        "B0_truthful": {
+          "status": "cleared",
+          "failure": "",
+          "payoff": {
+            "ESS9": -45.63347444931259,
+            "ESS14": -50.18821498862485,
+            "ESS17": -43.410966261373886,
+            "ESS27": -42.58135941719985
+          }
+        },
+        "B1_fixed375": {
+          "status": "cleared",
+          "failure": "",
+          "payoff": {
+            "ESS9": -0.012207381685398477,
+            "ESS14": -0.0797450308300327,
+            "ESS17": -0.07283872682873227,
+            "ESS27": -1.8339560014777305
+          }
+        },
+        "B3_direct": {
+          "status": "cleared",
+          "failure": "",
+          "payoff": {
+            "ESS9": -45.678409541643504,
+            "ESS14": -59.919154044674315,
+            "ESS17": -45.18875483124148,
+            "ESS27": -43.46098604430864
+          }
+        },
+        "B2_opportunity": {
+          "status": "cleared",
+          "failure": "",
+          "payoff": {
+            "ESS9": 1.1981472035256977e-06,
+            "ESS14": 4.434471902207412e-05,
+            "ESS17": 1.3464268066653902,
+            "ESS27": 36.469882501119095
+          }
+        }
+      }
+    }
+  ],
+  "deltas": {
+    "B3_direct - B0_truthful": {
+      "days": 1,
+      "mean_cny": -12.43328934535677,
+      "median_cny": -12.43328934535677,
+      "ci95_cny": [
+        -12.43328934535677,
+        -12.43328934535677
+      ],
+      "positive_days": 0,
+      "zero_days": 0,
+      "worst_day_cny": -12.43328934535677,
+      "best_day_cny": -12.43328934535677
+    },
+    "B3_direct - B1_fixed375": {
+      "days": 1,
+      "mean_cny": -192.24855732104604,
+      "median_cny": -192.24855732104604,
+      "ci95_cny": [
+        -192.24855732104604,
+        -192.24855732104604
+      ],
+      "positive_days": 0,
+      "zero_days": 0,
+      "worst_day_cny": -192.24855732104604,
+      "best_day_cny": -192.24855732104604
+    },
+    "B3_direct - B2_opportunity": {
+      "days": 1,
+      "mean_cny": -232.06365931251867,
+      "median_cny": -232.06365931251867,
+      "ci95_cny": [
+        -232.06365931251867,
+        -232.06365931251867
+      ],
+      "positive_days": 0,
+      "zero_days": 0,
+      "worst_day_cny": -232.06365931251867,
+      "best_day_cny": -232.06365931251867
+    }
+  },
+  "aborted_days": {
+    "B0_truthful": [],
+    "B1_fixed375": [],
+    "B3_direct": [],
+    "B2_opportunity": []
+  }
+}

@@ -1,0 +1,394 @@
+\ Model independent_local_da_copy
+\ LP format - for model browsing. Use MPS format to capture full model detail.
+\ Signature: 0xbf1f2abbb5a6f867
+Minimize
+ 
+Subject To
+ soc_relation_R3: - 0.23 charge_ESS14[0]
+   + 0.2717391304347826 discharge_ESS14[0] - energy_ESS14[0]
+   + energy_ESS14[1] = 0
+ soc_relation_R7: - 0.23 charge_ESS27[0]
+   + 0.2717391304347826 discharge_ESS27[0] - energy_ESS27[0]
+   + energy_ESS27[1] = 0
+ voltage_relation_R8: voltage_sq[0,0] = 1
+ active_balance_0_0: - branch_p[0,0] + pcc_net_import[0] = 0
+ active_balance_0_1: branch_p[0,0] - branch_p[0,1] - branch_p[0,17]
+   - 5.7525911617239305e-04 current_sq[0,0] = 0
+ reactive_balance_0_1: branch_q[0,0] - branch_q[0,1] - branch_q[0,17]
+   - 2.9324488568440859e-04 current_sq[0,0] = 0
+ active_balance_0_2: branch_p[0,1] - branch_p[0,2] - branch_p[0,21]
+   - 0.00307595167324284 current_sq[0,1] = 0.015576
+ reactive_balance_0_2: branch_q[0,1] - branch_q[0,2] - branch_q[0,21]
+   - 0.00156667639990117 current_sq[0,1] = 0.00964085906168587
+ active_balance_0_3: branch_p[0,2] - branch_p[0,3]
+   - 0.00228356655660625 current_sq[0,2] = 0.032076
+ reactive_balance_0_3: branch_q[0,2] - branch_q[0,3]
+   - 0.00116299673811859 current_sq[0,2] = 0.0198536334914378
+ active_balance_0_4: branch_p[0,3] - branch_p[0,4]
+   - 0.00237777927519847 current_sq[0,3] = 0.141
+ reactive_balance_0_4: branch_q[0,3] - branch_q[0,4]
+   - 0.00121103898534774 current_sq[0,3] = 0.087272799672426
+ active_balance_0_5: branch_p[0,4] - branch_p[0,5] - branch_p[0,24]
+   - 0.00510994811437299 current_sq[0,4] = 0.4248
+ reactive_balance_0_5: branch_q[0,4] - branch_q[0,5] - branch_q[0,24]
+   - 0.00441115179103993 current_sq[0,4] = 0.26293251986416
+ active_balance_0_6: branch_p[0,5] - branch_p[0,6]
+   - 0.00116798814042811 current_sq[0,5] = 0
+ reactive_balance_0_6: branch_q[0,5] - branch_q[0,6]
+   - 0.00386084968641515 current_sq[0,5] = 0
+ active_balance_0_7: branch_p[0,6] - branch_p[0,7]
+   - 0.0044386045037423 current_sq[0,6] = 0
+ reactive_balance_0_7: branch_q[0,6] - branch_q[0,7]
+   - 0.00146684835371073 current_sq[0,6] = 0
+ active_balance_0_8: branch_p[0,7] - branch_p[0,8]
+   - 0.00642643047350938 current_sq[0,7] = 0
+ reactive_balance_0_8: branch_q[0,7] - branch_q[0,8]
+   - 0.00461704713630771 current_sq[0,7] = 0
+ active_balance_0_9: branch_p[0,8] - branch_p[0,9]
+   - 0.00651378 current_sq[0,8] - charge_ESS9[0] + discharge_ESS9[0]
+   + generation_Q_ESS9[0] = 0
+ reactive_balance_0_9: branch_q[0,8] - branch_q[0,9]
+   - 0.00461704713630771 current_sq[0,8] + reactive_Q_ESS9[0] = 0
+ active_balance_0_10: branch_p[0,9] - branch_p[0,10]
+   - 0.00122663711756499 current_sq[0,9] = 0
+ reactive_balance_0_10: branch_q[0,9] - branch_q[0,10]
+   - 4.0555143764865021e-04 current_sq[0,9] = 0
+ active_balance_0_11: branch_p[0,10] - branch_p[0,11]
+   - 0.00233597628085623 current_sq[0,10] = 0
+ reactive_balance_0_11: branch_q[0,10] - branch_q[0,11]
+   - 7.7241950739850602e-04 current_sq[0,10] = 0
+ active_balance_0_12: branch_p[0,11] - branch_p[0,12]
+   - 0.00915922323797259 current_sq[0,11] = 0
+ reactive_balance_0_12: branch_q[0,11] - branch_q[0,12]
+   - 0.00720633708437217 current_sq[0,11] = 0
+ active_balance_0_13: branch_p[0,12] - branch_p[0,13]
+   - 0.00337917936354629 current_sq[0,12] = 0
+ reactive_balance_0_13: branch_q[0,12] - branch_q[0,13]
+   - 0.00444796338307266 current_sq[0,12] = 0
+ active_balance_0_14: branch_p[0,13] - branch_p[0,14]
+   - 0.00368739845615927 current_sq[0,13] - charge_ESS14[0]
+   + discharge_ESS14[0] + generation_Q_ESS14[0] = 0
+ reactive_balance_0_14: branch_q[0,13] - branch_q[0,14]
+   - 0.00328184701851062 current_sq[0,13] + reactive_Q_ESS14[0] = 0
+ active_balance_0_15: branch_p[0,14] - branch_p[0,15]
+   - 0.00465635442949519 current_sq[0,14] = 0
+ reactive_balance_0_15: branch_q[0,14] - branch_q[0,15]
+   - 0.00340039282336176 current_sq[0,14] = 0
+ active_balance_0_16: branch_p[0,15] - branch_p[0,16]
+   - 0.00804239697121708 current_sq[0,15] = 0.0001445
+ reactive_balance_0_16: branch_q[0,15] - branch_q[0,16]
+   - 0.0107377542183589 current_sq[0,15] = 8.94391e-05
+ active_balance_0_17: branch_p[0,16] - 0.00456713311321249 current_sq[0,16]
+   - charge_ESS17[0] + discharge_ESS17[0] + generation_Q_ESS17[0] = 0
+ reactive_balance_0_17: branch_q[0,16]
+   - 0.00358133115708193 current_sq[0,16] + reactive_Q_ESS17[0] = 0
+ active_balance_0_18: branch_p[0,17] - branch_p[0,18]
+   - 0.00102323747345198 current_sq[0,17] = 0
+ reactive_balance_0_18: branch_q[0,17] - branch_q[0,18]
+   - 0.000976443 current_sq[0,17] = 0
+ active_balance_0_19: branch_p[0,18] - branch_p[0,19]
+   - 0.00938508419247846 current_sq[0,18] = 0
+ reactive_balance_0_19: branch_q[0,18] - branch_q[0,19]
+   - 0.00845668336290739 current_sq[0,18] = 0
+ reactive_balance_0_21: branch_q[0,20]
+   - 0.00584805173089354 current_sq[0,20] + reactive_PV21[0] = 0
+ active_balance_0_22: branch_p[0,21] - branch_p[0,22]
+   - 0.00281515090257032 current_sq[0,21] = 0
+ reactive_balance_0_22: branch_q[0,21] - branch_q[0,22]
+   - 0.00192356166503198 current_sq[0,21] = 0
+ active_balance_0_23: branch_p[0,22] - branch_p[0,23]
+   - 0.00560284909243827 current_sq[0,22] + generation_PV23[0] = 0.0754565
+ reactive_balance_0_23: branch_q[0,22] - branch_q[0,23]
+   - 0.00442425422210243 current_sq[0,22] + reactive_PV23[0]
+   = 0.0467042553793079
+ active_balance_0_24: branch_p[0,23] - 0.00559037058666447 current_sq[0,23]
+   = 0.0014
+ reactive_balance_0_24: branch_q[0,23]
+   - 0.00437434019900721 current_sq[0,23] = 8.6653843646380404e-04
+ active_balance_0_25: branch_p[0,24] - branch_p[0,25]
+   - 0.00126656833604117 current_sq[0,24] = 0.171512
+ reactive_balance_0_25: branch_q[0,24] - branch_q[0,25]
+   - 6.4513874850569901e-04 current_sq[0,24] = 0.1061583859391285
+ active_balance_0_26: branch_p[0,25] - branch_p[0,26]
+   - 0.00177319567045764 current_sq[0,25] = 0.183024
+ reactive_balance_0_26: branch_q[0,25] - branch_q[0,26]
+   - 9.0281989273476439e-04 current_sq[0,25] = 0.1132838077109652
+ active_balance_0_27: branch_p[0,26] - branch_p[0,27]
+   - 0.00660736880722955 current_sq[0,26] - charge_ESS27[0]
+   + discharge_ESS27[0] + generation_Q_ESS27[0] = 0.1076455
+ reactive_balance_0_27: branch_q[0,26] - branch_q[0,27]
+   - 0.00582559042050069 current_sq[0,26] + reactive_Q_ESS27[0]
+   = 0.0666278309016889
+ active_balance_0_28: branch_p[0,27] - branch_p[0,28]
+   - 0.00501760717164684 current_sq[0,27] = 0.866715
+ reactive_balance_0_28: branch_q[0,27] - branch_q[0,28]
+   - 0.00437122057256376 current_sq[0,27] = 0.5364584721140899
+ active_balance_0_29: branch_p[0,28] - branch_p[0,29]
+   - 0.00316642084010292 current_sq[0,28] = 0.5512
+ reactive_balance_0_29: branch_q[0,28] - branch_q[0,29]
+   - 0.00161284687126425 current_sq[0,28] = 0.3411685615563206
+ active_balance_0_30: branch_p[0,29] - branch_p[0,30]
+   - 0.00607952801299761 current_sq[0,29] + generation_WIND30[0]
+   = 0.0038468
+ reactive_balance_0_30: branch_q[0,29] - branch_q[0,30]
+   - 0.00600840053008693 current_sq[0,29] + reactive_WIND30[0] = 0.002381
+ active_balance_0_31: branch_p[0,30] - branch_p[0,31]
+   - 0.00193728802138317 current_sq[0,30] = 1.0132
+ reactive_balance_0_31: branch_q[0,30] - branch_q[0,31]
+   - 0.00225798561976995 current_sq[0,30] = 0.6271262455893759
+ active_balance_0_32: branch_p[0,31] - 0.00212758523443369 current_sq[0,31]
+   + generation_EXTERNAL33[0] = 0.088
+ reactive_balance_0_32: branch_q[0,31]
+   - 0.00330805188063561 current_sq[0,31] + reactive_EXTERNAL33[0]
+   = 0.0544681302920105
+ voltage_relation_R75: - voltage_sq[0,0] + voltage_sq[0,1]
+   + 0.00115051823234479 branch_p[0,0]
+   + 5.8648977136881717e-04 branch_q[0,0] - 4.16916e-07 current_sq[0,0]
+   = 0
+ voltage_relation_R76: - voltage_sq[0,1] + voltage_sq[0,2]
+   + 0.00615190334648568 branch_p[0,1] + 0.00313335279980234 branch_q[0,1]
+   - 1.1916e-05 current_sq[0,1] = 0
+ voltage_relation_R77: - voltage_sq[0,2] + voltage_sq[0,3]
+   + 0.00456713311321249 branch_p[0,2] + 0.00232599347623718 branch_q[0,2]
+   - 6.56724e-06 current_sq[0,2] = 0
+ voltage_relation_R78: - voltage_sq[0,3] + voltage_sq[0,4]
+   + 0.00475555855039694 branch_p[0,3] + 0.00242207797069548 branch_q[0,3]
+   - 7.12045e-06 current_sq[0,3] = 0
+ voltage_relation_R79: - voltage_sq[0,4] + voltage_sq[0,5]
+   + 0.010219896228746 branch_p[0,4] + 0.00882230358207987 branch_q[0,4]
+   - 4.55698e-05 current_sq[0,4] = 0
+ voltage_relation_R80: - voltage_sq[0,5] + voltage_sq[0,6]
+   + 0.00233597628085623 branch_p[0,5] + 0.0077216993728303 branch_q[0,5]
+   - 1.62704e-05 current_sq[0,5] = 0
+ voltage_relation_R81: - voltage_sq[0,6] + voltage_sq[0,7]
+   + 0.00887720900748461 branch_p[0,6] + 0.00293369670742147 branch_q[0,6]
+   - 2.18529e-05 current_sq[0,6] = 0
+ voltage_relation_R82: - voltage_sq[0,7] + voltage_sq[0,8]
+   + 0.0128528609470188 branch_p[0,7] + 0.00923409427261542 branch_q[0,7]
+   - 6.26161e-05 current_sq[0,7] = 0
+ voltage_relation_R83: - voltage_sq[0,8] + voltage_sq[0,9]
+   + 0.013027560027852 branch_p[0,8] + 0.00923409427261542 branch_q[0,8]
+   - 6.37465e-05 current_sq[0,8] = 0
+ voltage_relation_R84: - voltage_sq[0,9] + voltage_sq[0,10]
+   + 0.00245327423512999 branch_p[0,9]
+   + 8.1110287529730042e-04 branch_q[0,9] - 1.66911e-06 current_sq[0,9]
+   = 0
+ voltage_relation_R86: - voltage_sq[0,11] + voltage_sq[0,12]
+   + 0.0183184464759452 branch_p[0,11] + 0.0144126741687443 branch_q[0,11]
+   - 1.358226644966147e-04 current_sq[0,11] = 0
+ voltage_relation_R92: - voltage_sq[0,1] + voltage_sq[0,18]
+   + 0.00204647494690396 branch_p[0,17]
+   + 0.00195288615360042 branch_q[0,17] - 2.00046e-06 current_sq[0,17] = 0
+ voltage_relation_R93: - voltage_sq[0,18] + voltage_sq[0,19]
+   + 0.0187701683849569 branch_p[0,18] + 0.0169133667258148 branch_q[0,18]
+   - 1.5959529880038364e-04 current_sq[0,18] = 0
+ voltage_relation_R94: - voltage_sq[0,19] + voltage_sq[0,20]
+   + 0.00510994811437299 branch_p[0,19]
+   + 0.00596971716218813 branch_q[0,19] - 1.54373e-05 current_sq[0,19] = 0
+ voltage_relation_R99: - voltage_sq[0,5] + voltage_sq[0,25]
+   + 0.00253313667208234 branch_p[0,24] + 0.0012902774970114 branch_q[0,24]
+   - 2.0204e-06 current_sq[0,24] = 0
+ voltage_relation_R100: - voltage_sq[0,25] + voltage_sq[0,26]
+   + 0.00354639134091527 branch_p[0,25]
+   + 0.00180563978546953 branch_q[0,25] - 3.95931e-06 current_sq[0,25] = 0
+ voltage_relation_R101: - voltage_sq[0,26] + voltage_sq[0,27]
+   + 0.0132147376144591 branch_p[0,26] + 0.0116511808410014 branch_q[0,26]
+   - 7.75948e-05 current_sq[0,26] = 0
+ voltage_relation_R102: - voltage_sq[0,27] + voltage_sq[0,28]
+   + 0.0100352143432937 branch_p[0,27] + 0.00874244114512752 branch_q[0,27]
+   - 4.4284e-05 current_sq[0,27] = 0
+ voltage_relation_R103: - voltage_sq[0,28] + voltage_sq[0,29]
+   + 0.00633284168020585 branch_p[0,28]
+   + 0.00322569374252849 branch_q[0,28] - 1.26275e-05 current_sq[0,28] = 0
+ voltage_relation_R104: - voltage_sq[0,29] + voltage_sq[0,30]
+   + 0.0121590560259952 branch_p[0,29] + 0.0120168010601739 branch_q[0,29]
+   - 7.30615e-05 current_sq[0,29] = 0
+ voltage_relation_R105: - voltage_sq[0,30] + voltage_sq[0,31]
+   + 0.00387457604276633 branch_p[0,30]
+   + 0.00451597123953989 branch_q[0,30] - 8.85158e-06 current_sq[0,30] = 0
+ cone_0_1: [ - voltage_sq[0,1] * current_sq[0,1] + branch_p[0,1] ^2
+   + branch_q[0,1] ^2 ] <= 0
+ cone_0_2: [ - voltage_sq[0,2] * current_sq[0,2] + branch_p[0,2] ^2
+   + branch_q[0,2] ^2 ] <= 0
+ cone_0_3: [ - voltage_sq[0,3] * current_sq[0,3] + branch_p[0,3] ^2
+   + branch_q[0,3] ^2 ] <= 0
+ cone_0_4: [ - voltage_sq[0,4] * current_sq[0,4] + branch_p[0,4] ^2
+   + branch_q[0,4] ^2 ] <= 0
+ cone_0_6: [ - voltage_sq[0,6] * current_sq[0,6] + branch_p[0,6] ^2
+   + branch_q[0,6] ^2 ] <= 0
+ cone_0_7: [ - voltage_sq[0,7] * current_sq[0,7] + branch_p[0,7] ^2
+   + branch_q[0,7] ^2 ] <= 0
+ cone_0_8: [ - voltage_sq[0,8] * current_sq[0,8] + branch_p[0,8] ^2
+   + branch_q[0,8] ^2 ] <= 0
+ cone_0_9: [ - voltage_sq[0,9] * current_sq[0,9] + branch_p[0,9] ^2
+   + branch_q[0,9] ^2 ] <= 0
+ cone_0_10: [ - voltage_sq[0,10] * current_sq[0,10] + branch_p[0,10] ^2
+   + branch_q[0,10] ^2 ] <= 0
+ cone_0_11: [ - voltage_sq[0,11] * current_sq[0,11] + branch_p[0,11] ^2
+   + branch_q[0,11] ^2 ] <= 0
+ cone_0_12: [ - voltage_sq[0,12] * current_sq[0,12] + branch_p[0,12] ^2
+   + branch_q[0,12] ^2 ] <= 0
+ cone_0_13: [ - voltage_sq[0,13] * current_sq[0,13] + branch_p[0,13] ^2
+   + branch_q[0,13] ^2 ] <= 0
+ cone_0_14: [ - voltage_sq[0,14] * current_sq[0,14] + branch_p[0,14] ^2
+   + branch_q[0,14] ^2 ] <= 0
+ cone_0_15: [ - voltage_sq[0,15] * current_sq[0,15] + branch_p[0,15] ^2
+   + branch_q[0,15] ^2 ] <= 0
+ cone_0_16: [ - voltage_sq[0,16] * current_sq[0,16] + branch_p[0,16] ^2
+   + branch_q[0,16] ^2 ] <= 0
+ cone_0_17: [ - voltage_sq[0,1] * current_sq[0,17] + branch_p[0,17] ^2
+   + branch_q[0,17] ^2 ] <= 0
+ cone_0_18: [ - voltage_sq[0,18] * current_sq[0,18] + branch_p[0,18] ^2
+   + branch_q[0,18] ^2 ] <= 0
+ cone_0_19: [ - voltage_sq[0,19] * current_sq[0,19] + branch_p[0,19] ^2
+   + branch_q[0,19] ^2 ] <= 0
+ cone_0_20: [ - voltage_sq[0,20] * current_sq[0,20] + branch_p[0,20] ^2
+   + branch_q[0,20] ^2 ] <= 0
+ cone_0_24: [ - voltage_sq[0,5] * current_sq[0,24] + branch_p[0,24] ^2
+   + branch_q[0,24] ^2 ] <= 0
+ cone_0_25: [ - voltage_sq[0,25] * current_sq[0,25] + branch_p[0,25] ^2
+   + branch_q[0,25] ^2 ] <= 0
+ cone_0_26: [ - voltage_sq[0,26] * current_sq[0,26] + branch_p[0,26] ^2
+   + branch_q[0,26] ^2 ] <= 0
+ cone_0_27: [ - voltage_sq[0,27] * current_sq[0,27] + branch_p[0,27] ^2
+   + branch_q[0,27] ^2 ] <= 0
+ cone_0_28: [ - voltage_sq[0,28] * current_sq[0,28] + branch_p[0,28] ^2
+   + branch_q[0,28] ^2 ] <= 0
+ cone_0_29: [ - voltage_sq[0,29] * current_sq[0,29] + branch_p[0,29] ^2
+   + branch_q[0,29] ^2 ] <= 0
+ cone_0_30: [ - voltage_sq[0,30] * current_sq[0,30] + branch_p[0,30] ^2
+   + branch_q[0,30] ^2 ] <= 0
+ cone_0_31: [ - voltage_sq[0,31] * current_sq[0,31] + branch_p[0,31] ^2
+   + branch_q[0,31] ^2 ] <= 0
+ inverter_circle_WIND30_0: [ generation_WIND30[0] ^2
+   + reactive_WIND30[0] ^2 ] <= 1.21
+ inverter_circle_Q_ESS9_0: [ charge_ESS9[0] ^2
+   - 2 charge_ESS9[0] * discharge_ESS9[0] + discharge_ESS9[0] ^2
+   + reactive_Q_ESS9[0] ^2 ] <= 0.1936
+ inverter_circle_Q_ESS14_0: [ charge_ESS14[0] ^2
+   - 2 charge_ESS14[0] * discharge_ESS14[0] + discharge_ESS14[0] ^2
+   + reactive_Q_ESS14[0] ^2 ] <= 0.1936
+ inverter_circle_Q_ESS27_0: [ charge_ESS27[0] ^2
+   - 2 charge_ESS27[0] * discharge_ESS27[0] + discharge_ESS27[0] ^2
+   + reactive_Q_ESS27[0] ^2 ] <= 0.1936
+Bounds
+ 0.8649 <= voltage_sq[0,0] <= 1.1025
+ 0.8649 <= voltage_sq[0,1] <= 1.1025
+ 0.8649 <= voltage_sq[0,2] <= 1.1025
+ 0.8649 <= voltage_sq[0,3] <= 1.1025
+ 0.8649 <= voltage_sq[0,4] <= 1.1025
+ 0.8649 <= voltage_sq[0,5] <= 1.1025
+ 0.8649 <= voltage_sq[0,6] <= 1.1025
+ 0.8649 <= voltage_sq[0,7] <= 1.1025
+ 0.8649 <= voltage_sq[0,8] <= 1.1025
+ 0.8649 <= voltage_sq[0,9] <= 1.1025
+ 0.8649 <= voltage_sq[0,10] <= 1.1025
+ 0.8649 <= voltage_sq[0,11] <= 1.1025
+ 0.8649 <= voltage_sq[0,12] <= 1.1025
+ 0.8649 <= voltage_sq[0,13] <= 1.1025
+ 0.8649 <= voltage_sq[0,14] <= 1.1025
+ 0.8649 <= voltage_sq[0,15] <= 1.1025
+ 0.8649 <= voltage_sq[0,16] <= 1.1025
+ 0.8649 <= voltage_sq[0,18] <= 1.1025
+ 0.8649 <= voltage_sq[0,19] <= 1.1025
+ 0.8649 <= voltage_sq[0,20] <= 1.1025
+ 0.8649 <= voltage_sq[0,25] <= 1.1025
+ 0.8649 <= voltage_sq[0,26] <= 1.1025
+ 0.8649 <= voltage_sq[0,27] <= 1.1025
+ 0.8649 <= voltage_sq[0,28] <= 1.1025
+ 0.8649 <= voltage_sq[0,29] <= 1.1025
+ 0.8649 <= voltage_sq[0,30] <= 1.1025
+ 0.8649 <= voltage_sq[0,31] <= 1.1025
+ branch_p[0,0] free
+ branch_p[0,1] free
+ branch_p[0,2] free
+ branch_p[0,3] free
+ branch_p[0,4] free
+ branch_p[0,5] free
+ branch_p[0,6] free
+ branch_p[0,7] free
+ branch_p[0,8] free
+ branch_p[0,9] free
+ branch_p[0,10] free
+ branch_p[0,11] free
+ branch_p[0,12] free
+ branch_p[0,13] free
+ branch_p[0,14] free
+ branch_p[0,15] free
+ branch_p[0,16] free
+ branch_p[0,17] free
+ branch_p[0,18] free
+ branch_p[0,19] free
+ branch_p[0,20] free
+ branch_p[0,21] free
+ branch_p[0,22] free
+ branch_p[0,23] free
+ branch_p[0,24] free
+ branch_p[0,25] free
+ branch_p[0,26] free
+ branch_p[0,27] free
+ branch_p[0,28] free
+ branch_p[0,29] free
+ branch_p[0,30] free
+ branch_p[0,31] free
+ branch_q[0,0] free
+ branch_q[0,1] free
+ branch_q[0,2] free
+ branch_q[0,3] free
+ branch_q[0,4] free
+ branch_q[0,5] free
+ branch_q[0,6] free
+ branch_q[0,7] free
+ branch_q[0,8] free
+ branch_q[0,9] free
+ branch_q[0,10] free
+ branch_q[0,11] free
+ branch_q[0,12] free
+ branch_q[0,13] free
+ branch_q[0,14] free
+ branch_q[0,15] free
+ branch_q[0,16] free
+ branch_q[0,17] free
+ branch_q[0,18] free
+ branch_q[0,19] free
+ branch_q[0,20] free
+ branch_q[0,21] free
+ branch_q[0,22] free
+ branch_q[0,23] free
+ branch_q[0,24] free
+ branch_q[0,25] free
+ branch_q[0,26] free
+ branch_q[0,27] free
+ branch_q[0,28] free
+ branch_q[0,29] free
+ branch_q[0,30] free
+ branch_q[0,31] free
+ pcc_net_import[0] >= -2.5
+ charge_ESS9[0] <= 0.4
+ discharge_ESS9[0] <= 0.4
+ charge_ESS14[0] <= 0.4
+ discharge_ESS14[0] <= 0.4
+ 0.16 <= energy_ESS14[0] <= 1.44
+ 0.16 <= energy_ESS14[1] <= 1.44
+ charge_ESS17[0] = 0
+ discharge_ESS17[0] = 0
+ charge_ESS27[0] <= 0.4
+ discharge_ESS27[0] <= 0.4
+ 0.16 <= energy_ESS27[0] <= 1.44
+ 0.16 <= energy_ESS27[1] <= 1.44
+ -0.33 <= reactive_PV21[0] <= 0.33
+ generation_PV23[0] <= 0.0633513534476255
+ -0.33 <= reactive_PV23[0] <= 0.33
+ generation_WIND30[0] <= 0.1212048873755418
+ -1.1 <= reactive_WIND30[0] <= 1.1
+ generation_Q_ESS9[0] = 0
+ -0.44 <= reactive_Q_ESS9[0] <= 0.44
+ generation_Q_ESS14[0] = 0
+ -0.44 <= reactive_Q_ESS14[0] <= 0.44
+ generation_Q_ESS17[0] = 0
+ -0.44 <= reactive_Q_ESS17[0] <= 0.44
+ generation_Q_ESS27[0] = 0
+ -0.44 <= reactive_Q_ESS27[0] <= 0.44
+ generation_EXTERNAL33[0] = 0
+ reactive_EXTERNAL33[0] <= 0.5
+End

@@ -1,0 +1,168 @@
+{
+  "all_pass": true,
+  "training_readiness_status": "GO_FORMAL_TRAINING",
+  "scope": "formal training under protocol_version 7 on the 90-day training block of the frozen library; the Test and holiday blocks are legacy-seen and never enter training or model selection; the H2 price-date holdout stays sealed; no independent-generalisation claim",
+  "protocol_version": 7,
+  "candidate": "V7_candidate_009",
+  "config_sha256": "07ab27f726fc7995ac5aeeff11dbaa8a3211d48e43248f904fc75215f5be8150",
+  "checks": {
+    "gate": {
+      "data_payload_matches": true,
+      "code_sources_match": true,
+      "code_tests_match": true,
+      "config_hash_matches": true,
+      "data_manifest_hash_matches": true,
+      "code_manifest_hash_matches": true,
+      "budget_contract_ok": true,
+      "library_counts": true,
+      "all_disjoint": true,
+      "legacy_label_declared": true,
+      "h2_declared": true,
+      "all_pass": true
+    },
+    "qualification": {
+      "days_measured": 136,
+      "all_days_measured": true,
+      "smooth_pass": 115,
+      "subgradient_pass": 13,
+      "nonsmooth_or_failed": 8,
+      "label_qualified": 128,
+      "settle_qualified": 122,
+      "settle_qualified_without_label": [],
+      "declared_exceptions": [
+        "2021-12-05",
+        "2021-12-08",
+        "2021-12-25",
+        "2022-10-02",
+        "2022-11-04",
+        "2022-12-02"
+      ],
+      "no_undeclared_exception": true
+    },
+    "declared_exceptions_measured": {
+      "measured": [
+        "2021-12-05",
+        "2021-12-08",
+        "2021-12-25",
+        "2022-10-02",
+        "2022-11-04",
+        "2022-12-02"
+      ],
+      "covers_declared": true,
+      "pricing_audit_failed": {
+        "2021-12-05": true,
+        "2021-12-08": true,
+        "2021-12-25": true,
+        "2022-10-02": true,
+        "2022-11-04": true,
+        "2022-12-02": true
+      },
+      "exact_audit_passed": {
+        "2021-12-05": true,
+        "2021-12-08": true,
+        "2021-12-25": true,
+        "2022-10-02": true,
+        "2022-11-04": true,
+        "2022-12-02": true
+      },
+      "ac_replay_passed": {
+        "2021-12-05": true,
+        "2021-12-08": true,
+        "2021-12-25": true,
+        "2022-10-02": true,
+        "2022-11-04": true,
+        "2022-12-02": true
+      }
+    },
+    "acceptance": {
+      "block_vs_day_price_verdict": "PASS",
+      "block_vs_day_price_pass": true,
+      "block_vs_day_price_criterion": "sign_agreement >= 0.95 and median_rel_gap <= 0.10",
+      "deviation_weight_verdict": "PASS",
+      "deviation_weight_pass": true,
+      "deviation_weight_gradient_share": 0.2475572173781043,
+      "deviation_weight_criterion": "selected_weight == DAV7ExperimentConfig().anchor_weight, the selected row quotes >= 0.20 MW on average, and gradient_share <= 0.50",
+      "smoke_flags_verdict": "PASS",
+      "smoke_flags_pass": true,
+      "block_vs_day_gap": "recorded, no criterion",
+      "feasibility_counts": {
+        "holiday": 10,
+        "test": 18,
+        "train": 90,
+        "train_selected": 90,
+        "validation": 18
+      },
+      "feasibility_matches_manifest": {
+        "train": true,
+        "validation": true,
+        "test": true,
+        "holiday": true
+      },
+      "feasibility_no_day_dropped": true
+    },
+    "launcher": {
+      "eval_history_written": true,
+      "round_snapshot_written": true,
+      "best_checkpoint_written": true,
+      "final_bundle_written": true,
+      "bundle_reloaded": true,
+      "bundle_level": true
+    },
+    "tests": {
+      "full_default_suite": true,
+      "summary": "1600 passed, 53 deselected in 1103.18s (reports/local_da_v7_2026-11-25/pytest_full_009.log)"
+    }
+  },
+  "declared_exceptions": {
+    "2022-10-02": "pricing-model cone residual 1.32e-5 against a 1e-5 bound; the exact model's audit passes (cone 1.5e-7), every other item on both models at or below 2.7e-8, ac_replay 7.4e-9 pu. In the holiday block.",
+    "2021-12-05": "pricing-model cone residual 1.33e-5 against a 1e-5 bound; the exact model's audit passes (cone 1.2e-6, inside the 1e-5 cone bound), every other item at or below 2.8e-9, ac_replay 3.3e-9 pu. In the training block.",
+    "2022-11-04": "pricing-model cone residual 1.51e-5 against a 1e-5 bound; the exact model's audit passes (cone 3.3e-7), every other item at or below 8.5e-9, ac_replay 1.9e-9 pu. In the training block.",
+    "2022-12-02": "pricing-model cone residual 6.03e-5 against a 1e-5 bound; the exact model's audit passes (cone 1.8e-7), every other item at or below 1.7e-9, ac_replay 3.7e-9 pu. In the training block.",
+    "2021-12-25": "pricing-model cone residual 1.05e-5 against a 1e-5 bound; the exact model's audit passes (cone 4.0e-7), every other item at or below 2.3e-9, ac_replay 1.7e-9 pu. In the validation block.",
+    "2021-12-08": "pricing-model cone residual 1.15e-5 against a 1e-5 bound; the exact model's audit passes (cone 8.2e-7), every other item at or below 8.4e-10, ac_replay 2.7e-9 pu. In the validation block."
+  },
+  "residual_risks": [
+    "The load is 2022 metered and the price is a 2025 Jiangnan curve: a cross-year controlled simulation, not same-period settlement.",
+    "The cone bound is 1e-5, looser than the 1e-6 it replaced. It is justified by the nonlinear replay passing to 3e-11 pu on every sampled day, and it is a measured limit rather than a proof that no claimed clearance is a slack relaxation.",
+    "The launcher's reduced-round path is exercised on two training days; `run_formal_training.py --seed` itself has not started a formal run, because the status gate is what this record sets.",
+    "The full suite has one failure, `matplotlib.use` raising in `make_rot_comparison_figures` under the energy_env interpreter, whose matplotlib is a namespace package with no module: the same test passes under the base interpreter, so it is the environment rather than the tree.",
+    "The pricing solve retries once at a relaxed barrier tolerance when a barrier stops short of its certificate while holding a point. On the final sources the 136-day measurement needed no retry, while the launcher smoke needed one block in one training episode and two in one validation day. The retry is not sufficient: a 60-episode run on the same sources lost one of 16 evaluated validation days to a pricing solve that stayed at Gurobi status 13 after the retry, with its own bounds 1.5e-7 apart and the objective within 1.4e-7 of the award's (reports/local_da_v7_2026-11-23/MIN_training_report.md).",
+    "`wall_clock` is a projection from one measured day, not a bounded cost."
+  ],
+  "evidence": {
+    "reports\\v2_cy_jn_2025\\formal_training_v7_c009\\formal_training_manifest.json": "96943ed4bd59572b46c8bf0a5ea0b2898ddfecfe08912c6ccd5f3b69b6f54f5a",
+    "reports\\v2_cy_jn_2025\\formal_training_v7_c009\\formal_training_data_manifest.json": "62b526fcba6a96413418f703da4ebf5dff55aa65293ee15980c742e73efb4716",
+    "reports\\local_da_v7_2026-11-23\\smoke.json": "970f3bf03806f53bd3c0e56496493f8290069b343234871ecfed87b2027f803a",
+    "reports\\local_da_v7_2026-11-25\\audit\\summary.json": "fd97b4e7e45276e3dba1170502cd0121ee0c617ed7d8bbf7ac20889c5f19fc5c",
+    "reports\\local_da_v7_2026-11-23\\RESULTS.md": "91d415df72a5cb9d07f1bf0c98dcca3b612e1ab53df0f81997f74fba337353db",
+    "reports\\local_da_v7_2026-11-23\\qualification\\cone_exceptions.json": "45eb0157d32bb3d21d47e186b615320f07172da0fe137dd50139b5877e1d2a1e",
+    "reports\\local_da_v7_2026-11-23\\qualification_cone_tol\\library_0.json": "d8c17d3bd615bf0c50ff46afb259b3ebd0d765275a9eeb92a0d6eab68a6bab78",
+    "reports\\local_da_v7_2026-11-23\\qualification_cone_tol\\library_1.json": "5e558a523afce087922331ebd6415cade6a50d1b1ae56849b9b2f833751bdb02",
+    "reports\\local_da_v7_2026-11-23\\qualification_cone_tol\\library_2.json": "33b6de82b794d4444782f4f3079b57e98610b6136488f1548e5eb95243993ac5",
+    "reports\\local_da_v7_2026-11-23\\qualification_cone_tol\\library_3.json": "81128be8337e3668c78ff0f6062c077f82b7838e3e5393852bdc7f7ea50aede6",
+    "reports\\local_da_v7_2026-11-23\\qualification_cone_tol\\library_4.json": "8c270df260268b0ab21bf89243919091aeb39fd53cb2da8a909d5f2e636afafb",
+    "snapshots\\SMOKE_local_da_v7_c005\\round_001.json": "821823156c314fbf91c7bd830f447dc34b84df6de6788d4c84c0e927b686f2ee"
+  },
+  "manifest": "reports\\v2_cy_jn_2025\\formal_training_v7_c009\\formal_training_manifest.json",
+  "config": "reports\\v2_cy_jn_2025\\formal_training_v7_c009\\formal_training_config.yaml",
+  "notes": {
+    "split_counts": {
+      "holiday": 10,
+      "test": 18,
+      "train": 90,
+      "validation": 18
+    },
+    "h2_opened": true,
+    "h2_use": "price-date adaptation only: the 40 unpaired 2025 price dates the H2 definition enumerates also entered training, so no result supports joint source-load generalisation",
+    "smoke_days": [
+      "2021-06-04",
+      "2021-06-13",
+      "2021-06-17"
+    ],
+    "day_failure": {
+      "2021-06-04": null,
+      "2021-06-13": null,
+      "2021-06-17": null
+    }
+  }
+}

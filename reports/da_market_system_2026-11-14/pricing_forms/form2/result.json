@@ -1,0 +1,18 @@
+{
+  "result": {
+    "declared_binary_variables": 0,
+    "declared_integer_variables": 0,
+    "optimal": false,
+    "runtime_seconds": 0.125,
+    "solution_count": 0,
+    "solver_status": 12,
+    "solver_status_name": "NUMERIC"
+  },
+  "rules": {
+    "cone_form": "standard",
+    "external_q_bus": 32,
+    "external_q_capacity_mvar": 1.2,
+    "objective_scale": 1.0,
+    "seconds": 120.0
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "verdict": "PASS_DIAGNOSTIC_RECONCILIATION",
+  "frozen_unique_files_unchanged": 265,
+  "independent_linear_voltage_upper_bound_pu": 0.9215867562512502,
+  "checks": [
+    {
+      "case": "zero_ESS9",
+      "mode": "snapshot",
+      "final_status": "INFEASIBLE"
+    },
+    {
+      "case": "zero_ESS9",
+      "mode": "unlimited_exchange",
+      "final_status": "NUMERIC"
+    },
+    {
+      "case": "zero_ESS9",
+      "mode": "voltage_lower",
+      "algebra_error_max": 7.83541554971734e-08,
+      "all_96_ac_voltage_difference_max_pu": 6.371703165086728e-11,
+      "worst_period_pandapower_voltage_difference_max_pu": 2.8544167030020162e-11,
+      "minimum_voltage_pu": 0.9273134725146094
+    },
+    {
+      "case": "zero_ESS9",
+      "mode": "extra_q33",
+      "algebra_error_max": 9.052233122114339e-08,
+      "all_96_ac_voltage_difference_max_pu": 7.878697694252423e-11,
+      "worst_period_pandapower_voltage_difference_max_pu": 3.799671688398121e-11,
+      "minimum_voltage_pu": 0.93
+    },
+    {
+      "case": "zero_ESS14",
+      "mode": "snapshot",
+      "final_status": "INFEASIBLE"
+    },
+    {
+      "case": "zero_ESS14",
+      "mode": "unlimited_exchange",
+      "final_status": "SUBOPTIMAL"
+    },
+    {
+      "case": "zero_ESS14",
+      "mode": "voltage_lower",
+      "algebra_error_max": 7.095469393980647e-08,
+      "all_96_ac_voltage_difference_max_pu": 5.929512436608775e-11,
+      "worst_period_pandapower_voltage_difference_max_pu": 3.5704328382735184e-11,
+      "minimum_voltage_pu": 0.9273917944698288
+    },
+    {
+      "case": "zero_ESS14",
+      "mode": "extra_q33",
+      "algebra_error_max": 9.783675542288095e-08,
+      "all_96_ac_voltage_difference_max_pu": 5.743250319767412e-11,
+      "worst_period_pandapower_voltage_difference_max_pu": 3.3803959631484304e-11,
+      "minimum_voltage_pu": 0.93
+    },
+    {
+      "case": "zero_ESS17",
+      "mode": "snapshot",
+      "final_status": "INFEASIBLE"
+    },
+    {
+      "case": "zero_ESS17",
+      "mode": "unlimited_exchange",
+      "final_status": "NUMERIC"
+    },
+    {
+      "case": "zero_ESS17",
+      "mode": "voltage_lower",
+      "algebra_error_max": 9.921485669139862e-08,
+      "all_96_ac_voltage_difference_max_pu": 1.4899881328744868e-10,
+      "worst_period_pandapower_voltage_difference_max_pu": 3.3702929336243415e-11,
+      "minimum_voltage_pu": 0.9273914093877152
+    },
+    {
+      "case": "zero_ESS17",
+      "mode": "extra_q33",
+      "algebra_error_max": 7.430166652430681e-08,
+      "all_96_ac_voltage_difference_max_pu": 6.463407586920766e-11,
+      "worst_period_pandapower_voltage_difference_max_pu": 2.3906321366951033e-11,
+      "minimum_voltage_pu": 0.93
+    },
+    {
+      "case": "zero_ESS27",
+      "mode": "snapshot",
+      "final_status": "INFEASIBLE"
+    },
+    {
+      "case": "zero_ESS27",
+      "mode": "unlimited_exchange",
+      "final_status": "NUMERIC"
+    },
+    {
+      "case": "zero_ESS27",
+      "mode": "voltage_lower",
+      "algebra_error_max": 7.981643208171407e-08,
+      "all_96_ac_voltage_difference_max_pu": 6.821476716822872e-11,
+      "worst_period_pandapower_voltage_difference_max_pu": 3.1701530289751645e-11,
+      "minimum_voltage_pu": 0.9242632619401707
+    },
+    {
+      "case": "zero_ESS27",
+      "mode": "extra_q33",
+      "algebra_error_max": 9.505165557421869e-08,
+      "all_96_ac_voltage_difference_max_pu": 7.071132568370331e-11,
+      "worst_period_pandapower_voltage_difference_max_pu": 1.97634131282598e-11,
+      "minimum_voltage_pu": 0.93
+    },
+    {
+      "case": "all_zero_quantity",
+      "mode": "snapshot",
+      "final_status": "INFEASIBLE"
+    },
+    {
+      "case": "all_zero_quantity",
+      "mode": "unlimited_exchange",
+      "final_status": "NUMERIC"
+    },
+    {
+      "case": "all_zero_quantity",
+      "mode": "voltage_lower",
+      "algebra_error_max": 1.4123845174483785e-07,
+      "all_96_ac_voltage_difference_max_pu": 1.229281121339909e-10,
+      "worst_period_pandapower_voltage_difference_max_pu": 1.847300090673798e-11,
+      "minimum_voltage_pu": 0.9123591921237445
+    },
+    {
+      "case": "all_zero_quantity",
+      "mode": "extra_q33",
+      "algebra_error_max": 1.4533388015269821e-07,
+      "all_96_ac_voltage_difference_max_pu": 5.769377420250521e-09,
+      "worst_period_pandapower_voltage_difference_max_pu": 5.760758536865751e-11,
+      "minimum_voltage_pu": 0.93
+    }
+  ],
+  "settlement_or_training_started": false,
+  "verifier_sha256": "c73c03068d47b2277e7590a5280b1e3b6cc4d908bdbcb014e3b4cd8a0f236eb9"
+}

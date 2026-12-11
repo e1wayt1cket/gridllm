@@ -1,0 +1,9 @@
+{
+  "allow_emergency_shedding": false,
+  "bounded_reactive_support": true,
+  "inverter_smax_multiplier": 1.1,
+  "voltage_band_pu": [
+    0.93,
+    1.05
+  ]
+}

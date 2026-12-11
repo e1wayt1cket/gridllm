@@ -1,0 +1,17 @@
+[
+  {
+    "date": "2022-12-18",
+    "physical_qualified": true,
+    "status": "OPTIMAL"
+  },
+  {
+    "date": "2022-12-22",
+    "physical_qualified": true,
+    "status": "OPTIMAL"
+  },
+  {
+    "date": "2022-12-25",
+    "physical_qualified": false,
+    "status": "INFEASIBLE"
+  }
+]

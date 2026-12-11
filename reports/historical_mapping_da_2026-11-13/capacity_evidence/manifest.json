@@ -1,0 +1,19 @@
+{
+  "diagnostic_only": true,
+  "inputs": {
+    "reports\\historical_mapping_da_2026-11-13\\CAPACITY_SPEC.md": "5328dec85b8879aa894513a9ec125f9dbf454e5f7100ebd3c7abb73b17cc2030",
+    "reports\\historical_mapping_da_2026-11-13\\evidence\\loads.npz": "32b4bee24e66ee21ef932954e4daf2739375d8ffcfeddf90a2a22ee4a67fc8c3",
+    "reports\\historical_mapping_da_2026-11-13\\historical_pf_evidence\\loads.npz": "9bd547ed336b7ba6c9b08da5041078cb031aaf494d4bf60d1fb3809bcd3e43e6",
+    "reports\\historical_mapping_da_2026-11-13\\run_capacity_probe.py": "f0a84fc4dd103ac29e87369750d82bd172b952d3ada7c9bdb4ca5e82290cd583",
+    "src\\local_da_operating.py": "8a9cb285a9960c9134d9d089c31745c0bfa5472f960928f5f9bcd7388e8b6b49"
+  },
+  "outputs": {
+    "historical_pf.json": "2a6a9acb15f60a971244a9e9d064d2e89ca93672aae9874b0db385d21a79b85a",
+    "historical_pf.log": "2dffab64d5b8b02c361bc3d8575a9df59dbd5acaca9f77b25237ec21373b5a88",
+    "historical_pf.npz": "dd57a92c25311142cad2c35af8ca2f4da5418b8c9b7d523acb19f9685851f285",
+    "native_node.json": "3fd8b543fcd6f5ff9bfbbc0afa39123f20d8072b42bddbb58b3656b103bea55b",
+    "native_node.log": "541124e5a5576e5841e071f23479b44962d5951bf70e3037e549cfde7ac2066b",
+    "native_node.npz": "003767240d64dad796b4e663a712ebb89046404d00e8804ccb99e061c344fd7c",
+    "summary.json": "2522a55b94bcf98bb92e70b9d8798698d2b2326a54ee921d50c1ef3718e5079b"
+  }
+}

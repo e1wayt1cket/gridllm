@@ -1,0 +1,13 @@
+{
+  "bus_one_based": 32,
+  "linear_conflict_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)",
+  "linear_conflict_status": 2,
+  "max_voltage_pu_without_lower_bound": 0.9215867562512502,
+  "max_voltage_square_without_lower_bound": 0.8493221492977013,
+  "original_period": 61,
+  "pcc_bounds_or_soc_constraints_present": false,
+  "quadratic_constraints_present": false,
+  "required_min_voltage_pu": 0.93,
+  "solver": "SciPy HiGHS",
+  "time": "15:15"
+}

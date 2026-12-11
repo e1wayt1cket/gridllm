@@ -1,0 +1,41 @@
+{
+  "claims": "Historical map, explicit research Q capability, four independent ESS; no formal Jiangsu compliance claim",
+  "inputs": {
+    "data\\processed\\industry_meter_bus_map_v2.csv": "a5fae0850b2bd6a4d0f9db7412e71b1aac2c6771a867f11cb1f4c426386eb38b",
+    "data\\processed\\industry_meter_bus_map_v2_manifest.json": "438afdf44adb68fd87867155bdf09d65c034ea3cb1f8a43fe27ea606d1b1a51f",
+    "data\\processed\\v2_cy_jn_2025\\common_split.json": "fef4842872d3496a273aa2dd337950296ac7ad303c60dee72325ec05bd25d335",
+    "data\\processed\\v2_cy_jn_2025\\price_curves.npz": "316595de0e5e4a01fcf0f1637d6bd12f97dbc7d435b1c12377362bdd5a9b73e1",
+    "reports\\historical_mapping_da_2026-11-13\\SPEC.md": "35f60a05917d7e8c7b59bcee0ff60f25dec1913dc92249e3ea9e032c97fe0b73",
+    "reports\\multi_user_load_2026-11-13\\evidence\\bus_active_load_mw.npz": "49ea171ec4c11744473c28684f075862d5937ab038259b9c80c6354957dc6921",
+    "reports\\multi_user_load_2026-11-13\\evidence\\source_bus_mapping.csv": "c4ab5a3cbc2acd4a241b268b5a6557b2446ff35bb3cf2a9f52b368f6e89d38f1",
+    "src\\grid.py": "088969980fad15f2299a02ccaac9c8f616a58f7250ba916f2b144490e0c8b614",
+    "src\\local_da_accounting.py": "991a7ade6e2918737ef154387bc8ae9b4c7b4c094b95eb437bd85e311cfb7d28",
+    "src\\local_da_clearing.py": "01cc589846ff3563cf7f7ba58ff23d240c2669ee59091648b909bfa74e0d1e47",
+    "src\\local_da_contracts.py": "8e0a1afe998840dd7e1177a6839a6e8c6a31c2edc5610e6e073a964f49f33036",
+    "src\\local_da_operating.py": "8a9cb285a9960c9134d9d089c31745c0bfa5472f960928f5f9bcd7388e8b6b49",
+    "src\\run_historical_da.py": "376fb186a0931f52b83d865bf8f925b1c8c42f4d203eb78ee7c27fa771f47996",
+    "src\\run_local_da.py": "744348e3e0894eb704d7595ace99ec29b34e0060b8174853741b469885afa49d"
+  },
+  "outputs": {
+    "context.json": "125be37fddced0afce4713d3d5c2c9f11b0b9ede41c35789792e0b103b017a74",
+    "emergency_q0.json": "f2a26899529cc0ed2c655cb94bbb55bc660904bcbd9d6f316aa04290763ed79b",
+    "emergency_q0.log": "ee327bc9ca118d559aec4e08cf0a4ee88fd58aadf29b79e1095c186bc24bce4d",
+    "emergency_q0.npz": "3f1ca0d06e8477da9a1be2967b669bf6eb514961c8b4ac5368b1ab27a050358f",
+    "emergency_q0_rules.json": "9fc164c0bdd6a66e4b851bd538396f62613c8d49a798bb49217a5af258eba962",
+    "emergency_qbounded.json": "22b207c415f0a601db019dd6f507e1de1927556e3623e6845bc71cfa97f41599",
+    "emergency_qbounded.log": "76ad81f2106e2a34ddd04bda4d16dc1ec9146c5a7baf0afa8556742de29ae262",
+    "emergency_qbounded.npz": "2efda87364080a0dce99ef6bc1e09aeb5645aa86782e9abdedb3dce69fbc021f",
+    "emergency_qbounded_rules.json": "8fb9469c5309fbd5926cf2142c1a2ad5997478127845771addd58f21c612d606",
+    "full_q0.json": "780c3bf504af73c0fd567df1ccd526eb31d0f7b6e29382bc0e42055cb88801b8",
+    "full_q0.log": "a0ae18c8dc85973792feee8e1478566ea2fae9926aebbdff14b4ea6263d6c119",
+    "full_q0.npz": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+    "full_q0_rules.json": "c44e55eee2fd6f55ac901c25b8454e37602db0b47d28a641f9dba0f5db897f4e",
+    "full_qbounded.json": "ba6d3d34cd9930e6b514297a11e62d0f0272cfe5ed74b1843ecf1457551ea565",
+    "full_qbounded.log": "65f44df55c0221d63274b65377c4ed70925cd4a7216d819ed5b34c411a6046d8",
+    "full_qbounded.npz": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+    "full_qbounded_rules.json": "745a66a5ce2fde131aa528fbcd2d2e0c30b30c7aaa647f2d0129675e799bbc69",
+    "historical_source_mapping.json": "f3c4c7eed6fc7281893ca18c9757f2f824c75a9a8d59bbfd4e0aeb4ea4036be9",
+    "loads.npz": "32b4bee24e66ee21ef932954e4daf2739375d8ffcfeddf90a2a22ee4a67fc8c3",
+    "summary.json": "23d47726d64b2b457df420eb4cc5f4a1fce4afc09817c644850ce1a917e97646"
+  }
+}

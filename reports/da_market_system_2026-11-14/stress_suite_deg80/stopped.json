@@ -1,0 +1,6 @@
+{
+  "case": "high_charge",
+  "date": "2022-12-18",
+  "reason": "Required gate failed; no further expansion",
+  "status": "SOLVE_TIME_LIMIT"
+}

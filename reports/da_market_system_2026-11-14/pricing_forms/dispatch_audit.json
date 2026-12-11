@@ -1,0 +1,25 @@
+{
+  "ac": {
+    "converged_periods": 96,
+    "passed": true,
+    "pcc_difference_max_mw": 2.123354825300794e-09,
+    "voltage_difference_max_pu": 6.890388259961355e-11,
+    "voltage_max_pu": 1.049999999975922,
+    "voltage_min_pu": 0.9299999999310962
+  },
+  "capacitive_q_violation_mvar": 0.0,
+  "inverter_circle_violation_max_mva2": 9.56177029221017e-09,
+  "passed": true,
+  "physical": {
+    "bound_violation_max": 0.0,
+    "complementarity_product_max_mw2": 0.0,
+    "cone_tightness_max_mw2": 8.217107386231451e-08,
+    "p_balance_max_mw": 6.372580792784442e-10,
+    "passed": true,
+    "q_balance_max_mvar": 2.649572039431524e-10,
+    "simultaneous_max_mw": 0.0,
+    "soc_energy_recursion_max_mwh": 9.43689570931383e-16,
+    "voltage_drop_max_pu2": 5.820943184376661e-12
+  },
+  "shed_bound_violation_mw": 0.0
+}

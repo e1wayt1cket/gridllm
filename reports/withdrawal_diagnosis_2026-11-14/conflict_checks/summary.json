@@ -1,0 +1,117 @@
+{
+  "candidate_files_preserved": 93,
+  "cases": [
+    {
+      "case": "zero_ESS9",
+      "conflict": {
+        "iis_minimal": false,
+        "linear_count": 77,
+        "quadratic_count": 11,
+        "voltage_lower_buses_one_based": [
+          5,
+          6,
+          8,
+          9,
+          14,
+          26,
+          32
+        ]
+      },
+      "mode": "snapshot",
+      "mutual_exclusion_relaxed": true,
+      "original_status": "NUMERIC",
+      "status": "INFEASIBLE"
+    },
+    {
+      "case": "zero_ESS9",
+      "mode": "unlimited_exchange",
+      "mutual_exclusion_relaxed": true,
+      "original_status": "SUBOPTIMAL",
+      "status": "NUMERIC"
+    },
+    {
+      "case": "zero_ESS14",
+      "mode": "unlimited_exchange",
+      "mutual_exclusion_relaxed": true,
+      "original_status": "NUMERIC",
+      "status": "SUBOPTIMAL"
+    },
+    {
+      "case": "zero_ESS17",
+      "conflict": {
+        "iis_minimal": false,
+        "linear_count": 86,
+        "quadratic_count": 31,
+        "voltage_lower_buses_one_based": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      },
+      "mode": "snapshot",
+      "mutual_exclusion_relaxed": true,
+      "original_status": "NUMERIC",
+      "status": "INFEASIBLE"
+    },
+    {
+      "case": "zero_ESS17",
+      "mode": "unlimited_exchange",
+      "mutual_exclusion_relaxed": true,
+      "original_status": "NUMERIC",
+      "status": "NUMERIC"
+    },
+    {
+      "case": "zero_ESS27",
+      "mode": "unlimited_exchange",
+      "mutual_exclusion_relaxed": true,
+      "original_status": "NUMERIC",
+      "status": "NUMERIC"
+    },
+    {
+      "case": "all_zero_quantity",
+      "conflict": {
+        "iis_minimal": false,
+        "linear_count": 77,
+        "quadratic_count": 0,
+        "voltage_lower_buses_one_based": [
+          32
+        ]
+      },
+      "mode": "snapshot",
+      "mutual_exclusion_relaxed": true,
+      "original_status": "NUMERIC",
+      "status": "INFEASIBLE"
+    },
+    {
+      "case": "all_zero_quantity",
+      "mode": "unlimited_exchange",
+      "mutual_exclusion_relaxed": true,
+      "original_status": "SUBOPTIMAL",
+      "status": "NUMERIC"
+    }
+  ]
+}

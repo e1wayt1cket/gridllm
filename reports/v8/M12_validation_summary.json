@@ -1,0 +1,563 @@
+{
+  "days": [
+    "2021-10-18",
+    "2021-11-12",
+    "2021-12-04",
+    "2021-12-06",
+    "2021-12-07",
+    "2021-12-08",
+    "2021-12-14",
+    "2021-12-21",
+    "2021-12-25",
+    "2021-12-30",
+    "2022-08-01",
+    "2022-08-02",
+    "2022-08-05",
+    "2022-08-12",
+    "2022-08-14",
+    "2022-08-17",
+    "2022-08-28",
+    "2022-12-13"
+  ],
+  "scarcity_days": [],
+  "arms": {
+    "truthful": {
+      "days_cleared": 13,
+      "days_aborted": 5,
+      "failures": [
+        {
+          "load_date": "2021-12-04",
+          "failure": "PHYSICAL_AUDIT_FAILED on 2021-12-04 block 19"
+        },
+        {
+          "load_date": "2021-12-30",
+          "failure": "PRICE_UNQUALIFIED_STABILITY on 2021-12-30 block 20"
+        },
+        {
+          "load_date": "2022-08-01",
+          "failure": "PRICE_UNQUALIFIED_STABILITY on 2022-08-01 block 18"
+        },
+        {
+          "load_date": "2022-08-02",
+          "failure": "PRICE_UNQUALIFIED_STABILITY on 2022-08-02 block 15"
+        },
+        {
+          "load_date": "2022-08-05",
+          "failure": "PRICE_UNQUALIFIED_STABILITY on 2022-08-05 block 13"
+        }
+      ],
+      "fleet_settlement_cny": {
+        "n": 13,
+        "mean": -205.89198119764794,
+        "median": -185.35346487146404,
+        "min": -560.3075070806245,
+        "max": 482.51170985368987,
+        "std": 269.6956747567546,
+        "positive": 1,
+        "positive_share": 0.07692307692307693
+      },
+      "equivalent_cycles": {
+        "n": 13,
+        "mean": 0.5472094200698298,
+        "median": 0.488995085946796,
+        "min": 0.3679967933986198,
+        "max": 0.9020646703924771,
+        "std": 0.2007862160270344,
+        "positive": 13,
+        "positive_share": 1.0
+      }
+    },
+    "fixed_375": {
+      "days_cleared": 13,
+      "days_aborted": 5,
+      "failures": [
+        {
+          "load_date": "2021-12-08",
+          "failure": "PHYSICAL_AUDIT_FAILED on 2021-12-08 block 17"
+        },
+        {
+          "load_date": "2021-12-14",
+          "failure": "PHYSICAL_AUDIT_FAILED on 2021-12-14 block 14"
+        },
+        {
+          "load_date": "2021-12-21",
+          "failure": "PRICE_UNQUALIFIED_STABILITY on 2021-12-21 block 11"
+        },
+        {
+          "load_date": "2021-12-25",
+          "failure": "PHYSICAL_AUDIT_FAILED on 2021-12-25 block 10"
+        },
+        {
+          "load_date": "2022-08-01",
+          "failure": "PRICE_UNQUALIFIED_STABILITY on 2022-08-01 block 17"
+        }
+      ],
+      "fleet_settlement_cny": {
+        "n": 13,
+        "mean": -363.78119969343413,
+        "median": -309.55038714606405,
+        "min": -1557.6815018394605,
+        "max": 42.48234493086408,
+        "std": 458.7279605129092,
+        "positive": 3,
+        "positive_share": 0.23076923076923078
+      },
+      "equivalent_cycles": {
+        "n": 13,
+        "mean": 0.1455703607441389,
+        "median": 0.057464199418138136,
+        "min": 0.0036354244371699955,
+        "max": 0.7843299183442977,
+        "std": 0.211353691332343,
+        "positive": 13,
+        "positive_share": 1.0
+      }
+    },
+    "checkpoint": {
+      "days_cleared": 7,
+      "days_aborted": 11,
+      "failures": [
+        {
+          "load_date": "2021-10-18",
+          "failure": "PHYSICAL_AUDIT_FAILED on 2021-10-18 block 17"
+        },
+        {
+          "load_date": "2021-12-07",
+          "failure": "PHYSICAL_AUDIT_FAILED on 2021-12-07 block 11"
+        },
+        {
+          "load_date": "2021-12-08",
+          "failure": "PHYSICAL_AUDIT_FAILED on 2021-12-08 block 9"
+        },
+        {
+          "load_date": "2021-12-14",
+          "failure": "PHYSICAL_AUDIT_FAILED on 2021-12-14 block 11"
+        },
+        {
+          "load_date": "2021-12-21",
+          "failure": "PRICE_UNQUALIFIED_STABILITY on 2021-12-21 block 19"
+        },
+        {
+          "load_date": "2021-12-30",
+          "failure": "PRICE_UNQUALIFIED_STABILITY on 2021-12-30 block 22"
+        },
+        {
+          "load_date": "2022-08-01",
+          "failure": "PRICE_UNQUALIFIED_STABILITY on 2022-08-01 block 17"
+        },
+        {
+          "load_date": "2022-08-02",
+          "failure": "PRICE_UNQUALIFIED_STABILITY on 2022-08-02 block 16"
+        },
+        {
+          "load_date": "2022-08-05",
+          "failure": "PRICE_UNQUALIFIED_STABILITY on 2022-08-05 block 15"
+        },
+        {
+          "load_date": "2022-08-17",
+          "failure": "PRICE_UNQUALIFIED_STABILITY on 2022-08-17 block 16"
+        },
+        {
+          "load_date": "2022-12-13",
+          "failure": "PHYSICAL_AUDIT_FAILED on 2022-12-13 block 10"
+        }
+      ],
+      "fleet_settlement_cny": {
+        "n": 7,
+        "mean": 43.059744271798344,
+        "median": -42.890332202611546,
+        "min": -216.28674184350996,
+        "max": 552.566460026736,
+        "std": 273.17696159209737,
+        "positive": 2,
+        "positive_share": 0.2857142857142857
+      },
+      "equivalent_cycles": {
+        "n": 7,
+        "mean": 0.2174642316570105,
+        "median": 0.19481832050644635,
+        "min": 0.1051593045253248,
+        "max": 0.3587254920926271,
+        "std": 0.1001740424235537,
+        "positive": 7,
+        "positive_share": 1.0
+      }
+    }
+  },
+  "paired": {
+    "truthful_minus_fixed_375": {
+      "n": 9,
+      "mean": 219.7398050341197,
+      "median": 284.3442204695999,
+      "min": -465.77441119257935,
+      "max": 1447.6937063083842,
+      "std": 657.2918384608698,
+      "positive": 5,
+      "positive_share": 0.5555555555555556,
+      "worst_day": {
+        "load_date": "2021-12-07",
+        "delta_cny": -465.77441119257935
+      },
+      "best_day": {
+        "load_date": "2022-12-13",
+        "delta_cny": 1447.6937063083842
+      },
+      "scarcity_sum_cny": 0.0,
+      "non_scarcity_sum_cny": 1977.6582453070773
+    },
+    "truthful_minus_checkpoint": {
+      "n": 6,
+      "mean": -74.05536172015199,
+      "median": -117.33992900226843,
+      "min": -235.7979743862158,
+      "max": 211.15098078965082,
+      "std": 165.68339575038416,
+      "positive": 2,
+      "positive_share": 0.3333333333333333,
+      "worst_day": {
+        "load_date": "2021-12-06",
+        "delta_cny": -235.7979743862158
+      },
+      "best_day": {
+        "load_date": "2021-12-25",
+        "delta_cny": 211.15098078965082
+      },
+      "scarcity_sum_cny": 0.0,
+      "non_scarcity_sum_cny": -444.332170320912
+    },
+    "fixed_375_minus_truthful": {
+      "n": 9,
+      "mean": -219.7398050341197,
+      "median": -284.3442204695999,
+      "min": -1447.6937063083842,
+      "max": 465.77441119257935,
+      "std": 657.2918384608698,
+      "positive": 4,
+      "positive_share": 0.4444444444444444,
+      "worst_day": {
+        "load_date": "2022-12-13",
+        "delta_cny": -1447.6937063083842
+      },
+      "best_day": {
+        "load_date": "2021-12-07",
+        "delta_cny": 465.77441119257935
+      },
+      "scarcity_sum_cny": 0.0,
+      "non_scarcity_sum_cny": -1977.6582453070773
+    },
+    "fixed_375_minus_checkpoint": {
+      "n": 6,
+      "mean": -298.78062737689146,
+      "median": -425.33680144220205,
+      "min": -821.432046004812,
+      "max": 222.55273842007395,
+      "std": 409.55992577532936,
+      "positive": 2,
+      "positive_share": 0.3333333333333333,
+      "worst_day": {
+        "load_date": "2022-08-28",
+        "delta_cny": -821.432046004812
+      },
+      "best_day": {
+        "load_date": "2021-12-06",
+        "delta_cny": 222.55273842007395
+      },
+      "scarcity_sum_cny": 0.0,
+      "non_scarcity_sum_cny": -1792.6837642613486
+    },
+    "checkpoint_minus_truthful": {
+      "n": 6,
+      "mean": 74.05536172015199,
+      "median": 117.33992900226843,
+      "min": -211.15098078965082,
+      "max": 235.7979743862158,
+      "std": 165.68339575038416,
+      "positive": 4,
+      "positive_share": 0.6666666666666666,
+      "worst_day": {
+        "load_date": "2021-12-25",
+        "delta_cny": -211.15098078965082
+      },
+      "best_day": {
+        "load_date": "2021-12-06",
+        "delta_cny": 235.7979743862158
+      },
+      "scarcity_sum_cny": 0.0,
+      "non_scarcity_sum_cny": 444.332170320912
+    },
+    "checkpoint_minus_fixed_375": {
+      "n": 6,
+      "mean": 298.78062737689146,
+      "median": 425.33680144220205,
+      "min": -222.55273842007395,
+      "max": 821.432046004812,
+      "std": 409.55992577532936,
+      "positive": 4,
+      "positive_share": 0.6666666666666666,
+      "worst_day": {
+        "load_date": "2021-12-06",
+        "delta_cny": -222.55273842007395
+      },
+      "best_day": {
+        "load_date": "2022-08-28",
+        "delta_cny": 821.432046004812
+      },
+      "scarcity_sum_cny": 0.0,
+      "non_scarcity_sum_cny": 1792.6837642613486
+    }
+  },
+  "accreditation_different": {
+    "truthful_vs_fixed_375": [
+      {
+        "load_date": "2021-12-04",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-08",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-14",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-21",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-25",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-30",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2022-08-02",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2022-08-05",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      }
+    ],
+    "truthful_vs_checkpoint": [
+      {
+        "load_date": "2021-10-18",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-04",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-07",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-08",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-14",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-21",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2022-08-17",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2022-12-13",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      }
+    ],
+    "fixed_375_vs_truthful": [
+      {
+        "load_date": "2021-12-04",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-08",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-14",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-21",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-25",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-30",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2022-08-02",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2022-08-05",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      }
+    ],
+    "fixed_375_vs_checkpoint": [
+      {
+        "load_date": "2021-10-18",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-07",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-25",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-30",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2022-08-02",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2022-08-05",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2022-08-17",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2022-12-13",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      }
+    ],
+    "checkpoint_vs_truthful": [
+      {
+        "load_date": "2021-10-18",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-04",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-07",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-08",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-14",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-21",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2022-08-17",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2022-12-13",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      }
+    ],
+    "checkpoint_vs_fixed_375": [
+      {
+        "load_date": "2021-10-18",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-07",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2021-12-25",
+        "arm_status": "cleared",
+        "other_status": "aborted"
+      },
+      {
+        "load_date": "2021-12-30",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2022-08-02",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2022-08-05",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2022-08-17",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      },
+      {
+        "load_date": "2022-12-13",
+        "arm_status": "aborted",
+        "other_status": "cleared"
+      }
+    ]
+  }
+}

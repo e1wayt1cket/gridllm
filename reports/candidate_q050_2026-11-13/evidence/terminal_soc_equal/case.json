@@ -1,0 +1,5 @@
+{
+  "allow_emergency_shedding": false,
+  "label": "terminal_soc_equal",
+  "terminal_soc_equal": true
+}

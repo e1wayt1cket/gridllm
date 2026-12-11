@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2022-12-18",
+    "minimum_capacity_mvar": 0.8894983818143536,
+    "minimum_status": "OPTIMAL",
+    "recovery_qualified": true
+  },
+  {
+    "date": "2022-12-22",
+    "minimum_capacity_mvar": 1.1734113628811262,
+    "minimum_status": "OPTIMAL",
+    "recovery_qualified": true
+  },
+  {
+    "date": "2022-12-25",
+    "minimum_capacity_mvar": 1.9591387446699395,
+    "minimum_status": "OPTIMAL",
+    "recovery_qualified": true
+  }
+]

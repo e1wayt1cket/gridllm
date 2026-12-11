@@ -1,0 +1,12 @@
+{
+  "first_status": 12,
+  "fixed_generation": true,
+  "initial_soc": 0.5,
+  "label": "period47_curtail",
+  "mode": "curtail",
+  "original_periods": [
+    47
+  ],
+  "storage_complementarity": "relaxed; overlap explicitly audited",
+  "terminal_soc_equal": false
+}

@@ -1,0 +1,489 @@
+{
+  "pair": {
+    "pair_key": "2022-07-23|2025-07-13",
+    "load_date": "2022-07-23",
+    "price_date": "2025-07-13"
+  },
+  "records": [
+    {
+      "pcc_cap_mw": 6.0,
+      "base": {
+        "periods_at_cap": 6,
+        "lmp_mean": 126.39359840647276,
+        "cash_total": 1227.639830952598,
+        "cash_by_unit": {
+          "ESS9": 305.89479483231895,
+          "ESS14": 305.5974048979832,
+          "ESS17": 306.6661670576479,
+          "ESS27": 309.4814641646479
+        }
+      },
+      "perturbations": [
+        {
+          "pcc_cap_mw": 6.0,
+          "unit": "ESS9",
+          "offer_cny_per_mwh": 50.0,
+          "own_bus_lmp_delta_max": 20.052666214041224,
+          "own_bus_lmp_delta_mean": 0.5870750395682912,
+          "fleet_lmp_delta_max": 20.0967428328575,
+          "own_discharge_mwh_before": 2.7664010114120527,
+          "own_discharge_mwh_after": 2.0387380554092136,
+          "fleet_cash_delta_cny": -5.861350273561811,
+          "own_cash_after_cny": 286.1520143737366
+        },
+        {
+          "pcc_cap_mw": 6.0,
+          "unit": "ESS9",
+          "offer_cny_per_mwh": 150.0,
+          "own_bus_lmp_delta_max": 47.85671505613598,
+          "own_bus_lmp_delta_mean": 1.3517042868990086,
+          "fleet_lmp_delta_max": 48.21207582650524,
+          "own_discharge_mwh_before": 2.7664010114120527,
+          "own_discharge_mwh_after": 0.5888000227720043,
+          "fleet_cash_delta_cny": -145.97819427917602,
+          "own_cash_after_cny": 126.71205304399328
+        },
+        {
+          "pcc_cap_mw": 6.0,
+          "unit": "ESS9",
+          "offer_cny_per_mwh": 400.0,
+          "own_bus_lmp_delta_max": 47.85751238231296,
+          "own_bus_lmp_delta_mean": 1.4271006986902544,
+          "fleet_lmp_delta_max": 48.21289895585355,
+          "own_discharge_mwh_before": 2.7664010114120527,
+          "own_discharge_mwh_after": 1.3558195626625952e-08,
+          "fleet_cash_delta_cny": -271.50064801342944,
+          "own_cash_after_cny": -1.7882251364350448e-06
+        },
+        {
+          "pcc_cap_mw": 6.0,
+          "unit": "ESS14",
+          "offer_cny_per_mwh": 50.0,
+          "own_bus_lmp_delta_max": 20.58445547168516,
+          "own_bus_lmp_delta_mean": 0.608815285101102,
+          "fleet_lmp_delta_max": 20.59489898853856,
+          "own_discharge_mwh_before": 2.7664010048063705,
+          "own_discharge_mwh_after": 2.039189922835101,
+          "fleet_cash_delta_cny": -4.915415071694952,
+          "own_cash_after_cny": 286.32245205793953
+        },
+        {
+          "pcc_cap_mw": 6.0,
+          "unit": "ESS14",
+          "offer_cny_per_mwh": 150.0,
+          "own_bus_lmp_delta_max": 48.163822095865726,
+          "own_bus_lmp_delta_mean": 1.3847300217068141,
+          "fleet_lmp_delta_max": 48.32198496528211,
+          "own_discharge_mwh_before": 2.7664010048063705,
+          "own_discharge_mwh_after": 0.5888000101801494,
+          "fleet_cash_delta_cny": -144.98478578187883,
+          "own_cash_after_cny": 126.84996437461284
+        },
+        {
+          "pcc_cap_mw": 6.0,
+          "unit": "ESS14",
+          "offer_cny_per_mwh": 400.0,
+          "own_bus_lmp_delta_max": 48.16444786798414,
+          "own_bus_lmp_delta_mean": 1.4671805545392758,
+          "fleet_lmp_delta_max": 48.322668362193085,
+          "own_discharge_mwh_before": 2.7664010048063705,
+          "own_discharge_mwh_after": 1.1237992359972474e-08,
+          "fleet_cash_delta_cny": -270.45862473100567,
+          "own_cash_after_cny": -1.566273580630617e-06
+        },
+        {
+          "pcc_cap_mw": 6.0,
+          "unit": "ESS17",
+          "offer_cny_per_mwh": 50.0,
+          "own_bus_lmp_delta_max": 20.75304535703323,
+          "own_bus_lmp_delta_mean": 0.6204214879061578,
+          "fleet_lmp_delta_max": 20.772841464441854,
+          "own_discharge_mwh_before": 2.7664010011034197,
+          "own_discharge_mwh_after": 2.0397550035917513,
+          "fleet_cash_delta_cny": -4.824324626301177,
+          "own_cash_after_cny": 287.7341647710093
+        },
+        {
+          "pcc_cap_mw": 6.0,
+          "unit": "ESS17",
+          "offer_cny_per_mwh": 150.0,
+          "own_bus_lmp_delta_max": 48.58773633711266,
+          "own_bus_lmp_delta_mean": 1.4378949913940042,
+          "fleet_lmp_delta_max": 48.58773633711266,
+          "own_discharge_mwh_before": 2.7664010011034197,
+          "own_discharge_mwh_after": 0.5888002043612456,
+          "fleet_cash_delta_cny": -145.93574503867808,
+          "own_cash_after_cny": 127.41968644313182
+        },
+        {
+          "pcc_cap_mw": 6.0,
+          "unit": "ESS17",
+          "offer_cny_per_mwh": 400.0,
+          "own_bus_lmp_delta_max": 48.59013738272391,
+          "own_bus_lmp_delta_mean": 1.5351516504263172,
+          "fleet_lmp_delta_max": 48.59013738272391,
+          "own_discharge_mwh_before": 2.7664010011034197,
+          "own_discharge_mwh_after": 4.3791764686175855e-08,
+          "fleet_cash_delta_cny": -272.03088049642656,
+          "own_cash_after_cny": -6.277747246759993e-06
+        },
+        {
+          "pcc_cap_mw": 6.0,
+          "unit": "ESS27",
+          "offer_cny_per_mwh": 50.0,
+          "own_bus_lmp_delta_max": 20.019638996405007,
+          "own_bus_lmp_delta_mean": 0.5663100325785465,
+          "fleet_lmp_delta_max": 20.019638996405007,
+          "own_discharge_mwh_before": 2.766400995384199,
+          "own_discharge_mwh_after": 2.0394096006402953,
+          "fleet_cash_delta_cny": -6.295397660398066,
+          "own_cash_after_cny": 289.6486034329439
+        },
+        {
+          "pcc_cap_mw": 6.0,
+          "unit": "ESS27",
+          "offer_cny_per_mwh": 150.0,
+          "own_bus_lmp_delta_max": 48.22920235593642,
+          "own_bus_lmp_delta_mean": 1.3109614647215857,
+          "fleet_lmp_delta_max": 48.35505418026278,
+          "own_discharge_mwh_before": 2.766400995384199,
+          "own_discharge_mwh_after": 0.5888002274304176,
+          "fleet_cash_delta_cny": -148.96385073198417,
+          "own_cash_after_cny": 128.02415746427303
+        },
+        {
+          "pcc_cap_mw": 6.0,
+          "unit": "ESS27",
+          "offer_cny_per_mwh": 400.0,
+          "own_bus_lmp_delta_max": 48.229412935776665,
+          "own_bus_lmp_delta_mean": 1.37577908590577,
+          "fleet_lmp_delta_max": 48.35527692887679,
+          "own_discharge_mwh_before": 2.766400995384199,
+          "own_discharge_mwh_after": 8.903594608041239e-09,
+          "fleet_cash_delta_cny": -275.9677190206488,
+          "own_cash_after_cny": -1.146059882429922e-06
+        }
+      ]
+    },
+    {
+      "pcc_cap_mw": 5.0,
+      "base": {
+        "periods_at_cap": 25,
+        "lmp_mean": 140.21217168087037,
+        "cash_total": 733.8200923988546,
+        "cash_by_unit": {
+          "ESS9": 182.54543159814216,
+          "ESS14": 182.10806614876154,
+          "ESS17": 183.04407849994658,
+          "ESS27": 186.12251615200432
+        }
+      },
+      "perturbations": [
+        {
+          "pcc_cap_mw": 5.0,
+          "unit": "ESS9",
+          "offer_cny_per_mwh": 50.0,
+          "own_bus_lmp_delta_max": 26.571302997422066,
+          "own_bus_lmp_delta_mean": 2.3351905202893914,
+          "fleet_lmp_delta_max": 26.790197281548814,
+          "own_discharge_mwh_before": 2.7663985837074523,
+          "own_discharge_mwh_after": 1.2365231483180814,
+          "fleet_cash_delta_cny": 58.37895596449323,
+          "own_cash_after_cny": 179.0779984854883
+        },
+        {
+          "pcc_cap_mw": 5.0,
+          "unit": "ESS9",
+          "offer_cny_per_mwh": 150.0,
+          "own_bus_lmp_delta_max": 102.16394381756069,
+          "own_bus_lmp_delta_mean": 7.235673048565555,
+          "fleet_lmp_delta_max": 102.95159250289785,
+          "own_discharge_mwh_before": 2.7663985837074523,
+          "own_discharge_mwh_after": 0.5888003989062187,
+          "fleet_cash_delta_cny": 146.70268990783268,
+          "own_cash_after_cny": 126.71147976045367
+        },
+        {
+          "pcc_cap_mw": 5.0,
+          "unit": "ESS9",
+          "offer_cny_per_mwh": 400.0,
+          "own_bus_lmp_delta_max": 102.16024568219586,
+          "own_bus_lmp_delta_mean": 7.311972903790362,
+          "fleet_lmp_delta_max": 102.94774869969756,
+          "own_discharge_mwh_before": 2.7663985837074523,
+          "own_discharge_mwh_after": 1.6125879952969835e-08,
+          "fleet_cash_delta_cny": 21.19866589217736,
+          "own_cash_after_cny": -2.027044121158937e-06
+        },
+        {
+          "pcc_cap_mw": 5.0,
+          "unit": "ESS14",
+          "offer_cny_per_mwh": 50.0,
+          "own_bus_lmp_delta_max": 27.08093009162829,
+          "own_bus_lmp_delta_mean": 2.33240566977176,
+          "fleet_lmp_delta_max": 27.254735336845798,
+          "own_discharge_mwh_before": 2.255918421738082,
+          "own_discharge_mwh_after": 1.2379956372187992,
+          "fleet_cash_delta_cny": 60.229390041483725,
+          "own_cash_after_cny": 179.34461691652922
+        },
+        {
+          "pcc_cap_mw": 5.0,
+          "unit": "ESS14",
+          "offer_cny_per_mwh": 150.0,
+          "own_bus_lmp_delta_max": 102.55339176504215,
+          "own_bus_lmp_delta_mean": 7.2345065592261655,
+          "fleet_lmp_delta_max": 102.99397866745531,
+          "own_discharge_mwh_before": 2.255918421738082,
+          "own_discharge_mwh_after": 0.5888003485714665,
+          "fleet_cash_delta_cny": 147.47678778060174,
+          "own_cash_after_cny": 126.84922894911685
+        },
+        {
+          "pcc_cap_mw": 5.0,
+          "unit": "ESS14",
+          "offer_cny_per_mwh": 400.0,
+          "own_bus_lmp_delta_max": 102.55353258829804,
+          "own_bus_lmp_delta_mean": 7.31837862210912,
+          "fleet_lmp_delta_max": 102.99458769753444,
+          "own_discharge_mwh_before": 2.255918421738082,
+          "own_discharge_mwh_after": 2.178968114350882e-08,
+          "fleet_cash_delta_cny": 22.040653071056227,
+          "own_cash_after_cny": -2.763394237960327e-06
+        },
+        {
+          "pcc_cap_mw": 5.0,
+          "unit": "ESS17",
+          "offer_cny_per_mwh": 50.0,
+          "own_bus_lmp_delta_max": 27.58987240021048,
+          "own_bus_lmp_delta_mean": 2.615340112748458,
+          "fleet_lmp_delta_max": 27.60656340338018,
+          "own_discharge_mwh_before": 2.1775909672129874,
+          "own_discharge_mwh_after": 1.2399566612355346,
+          "fleet_cash_delta_cny": 67.38392185279201,
+          "own_cash_after_cny": 180.38830548685434
+        },
+        {
+          "pcc_cap_mw": 5.0,
+          "unit": "ESS17",
+          "offer_cny_per_mwh": 150.0,
+          "own_bus_lmp_delta_max": 103.0846548383695,
+          "own_bus_lmp_delta_mean": 8.120113473233916,
+          "fleet_lmp_delta_max": 103.0846548383695,
+          "own_discharge_mwh_before": 2.1775909672129874,
+          "own_discharge_mwh_after": 0.5888005162499286,
+          "fleet_cash_delta_cny": 170.1988529656836,
+          "own_cash_after_cny": 127.4194743608892
+        },
+        {
+          "pcc_cap_mw": 5.0,
+          "unit": "ESS17",
+          "offer_cny_per_mwh": 400.0,
+          "own_bus_lmp_delta_max": 103.09279745977715,
+          "own_bus_lmp_delta_mean": 8.22371719275417,
+          "fleet_lmp_delta_max": 103.09279745977715,
+          "own_discharge_mwh_before": 2.1775909672129874,
+          "own_discharge_mwh_after": 6.331440501757233e-08,
+          "fleet_cash_delta_cny": 44.17841773587645,
+          "own_cash_after_cny": -9.672150744800989e-06
+        },
+        {
+          "pcc_cap_mw": 5.0,
+          "unit": "ESS27",
+          "offer_cny_per_mwh": 50.0,
+          "own_bus_lmp_delta_max": 26.404066727012975,
+          "own_bus_lmp_delta_mean": 2.2456582212804252,
+          "fleet_lmp_delta_max": 26.447557184601692,
+          "own_discharge_mwh_before": 2.928158225277733,
+          "own_discharge_mwh_after": 1.2373367534524968,
+          "fleet_cash_delta_cny": 54.08385619537148,
+          "own_cash_after_cny": 181.41532109343578
+        },
+        {
+          "pcc_cap_mw": 5.0,
+          "unit": "ESS27",
+          "offer_cny_per_mwh": 150.0,
+          "own_bus_lmp_delta_max": 102.49273876670497,
+          "own_bus_lmp_delta_mean": 7.210845098431626,
+          "fleet_lmp_delta_max": 102.9414363372223,
+          "own_discharge_mwh_before": 2.928158225277733,
+          "own_discharge_mwh_after": 0.5888000386639204,
+          "fleet_cash_delta_cny": 143.1319697441503,
+          "own_cash_after_cny": 128.02431974970867
+        },
+        {
+          "pcc_cap_mw": 5.0,
+          "unit": "ESS27",
+          "offer_cny_per_mwh": 400.0,
+          "own_bus_lmp_delta_max": 102.49843897913192,
+          "own_bus_lmp_delta_mean": 7.276398799188428,
+          "fleet_lmp_delta_max": 102.94844382486095,
+          "own_discharge_mwh_before": 2.928158225277733,
+          "own_discharge_mwh_after": 1.2967076074084377e-08,
+          "fleet_cash_delta_cny": 16.116475716739387,
+          "own_cash_after_cny": -1.692239408026939e-06
+        }
+      ]
+    },
+    {
+      "pcc_cap_mw": 4.0,
+      "base": {
+        "periods_at_cap": 51,
+        "lmp_mean": 159.1536428632396,
+        "cash_total": 594.6465529528839,
+        "cash_by_unit": {
+          "ESS9": 147.43907906627385,
+          "ESS14": 147.6107892099783,
+          "ESS17": 148.7467055904679,
+          "ESS27": 150.8499790861639
+        }
+      },
+      "perturbations": [
+        {
+          "pcc_cap_mw": 4.0,
+          "unit": "ESS9",
+          "offer_cny_per_mwh": 50.0,
+          "own_bus_lmp_delta_max": 1.038446247848583,
+          "own_bus_lmp_delta_mean": 0.24062703454138226,
+          "fleet_lmp_delta_max": 1.038446247848583,
+          "own_discharge_mwh_before": 1.5235341663371362,
+          "own_discharge_mwh_after": 0.6734401490697317,
+          "fleet_cash_delta_cny": -12.025178150972465,
+          "own_cash_after_cny": 134.05212257785178
+        },
+        {
+          "pcc_cap_mw": 4.0,
+          "unit": "ESS9",
+          "offer_cny_per_mwh": 150.0,
+          "own_bus_lmp_delta_max": 1.068298710133405,
+          "own_bus_lmp_delta_mean": 0.26304083138877105,
+          "fleet_lmp_delta_max": 1.068298710133405,
+          "own_discharge_mwh_before": 1.5235341663371362,
+          "own_discharge_mwh_after": 0.5888000082238743,
+          "fleet_cash_delta_cny": -19.068801357795678,
+          "own_cash_after_cny": 126.81303655431162
+        },
+        {
+          "pcc_cap_mw": 4.0,
+          "unit": "ESS9",
+          "offer_cny_per_mwh": 400.0,
+          "own_bus_lmp_delta_max": 217.3183677600566,
+          "own_bus_lmp_delta_mean": 4.854241235097489,
+          "fleet_lmp_delta_max": 222.2236335006207,
+          "own_discharge_mwh_before": 1.5235341663371362,
+          "own_discharge_mwh_after": 0.09535916077665264,
+          "fleet_cash_delta_cny": 24.37415615307964,
+          "own_cash_after_cny": 38.14366287139335
+        },
+        {
+          "pcc_cap_mw": 4.0,
+          "unit": "ESS14",
+          "offer_cny_per_mwh": 50.0,
+          "own_bus_lmp_delta_max": 1.1579290561749076,
+          "own_bus_lmp_delta_mean": 0.21792507418276674,
+          "fleet_lmp_delta_max": 1.1579290561749076,
+          "own_discharge_mwh_before": 1.2720309667516854,
+          "own_discharge_mwh_after": 0.6734402742028639,
+          "fleet_cash_delta_cny": -11.905208088506015,
+          "own_cash_after_cny": 134.2136573305727
+        },
+        {
+          "pcc_cap_mw": 4.0,
+          "unit": "ESS14",
+          "offer_cny_per_mwh": 150.0,
+          "own_bus_lmp_delta_max": 1.178077781336384,
+          "own_bus_lmp_delta_mean": 0.2453263379760835,
+          "fleet_lmp_delta_max": 1.178077781336384,
+          "own_discharge_mwh_before": 1.2720309667516854,
+          "own_discharge_mwh_after": 0.588800022279371,
+          "fleet_cash_delta_cny": -18.939056196035267,
+          "own_cash_after_cny": 126.96386280761679
+        },
+        {
+          "pcc_cap_mw": 4.0,
+          "unit": "ESS14",
+          "offer_cny_per_mwh": 400.0,
+          "own_bus_lmp_delta_max": 216.78939306374897,
+          "own_bus_lmp_delta_mean": 4.8384835209371495,
+          "fleet_lmp_delta_max": 221.04007220277666,
+          "own_discharge_mwh_before": 1.2720309667516854,
+          "own_discharge_mwh_after": 0.09563463641527342,
+          "fleet_cash_delta_cny": 23.88147330255788,
+          "own_cash_after_cny": 38.25381215059127
+        },
+        {
+          "pcc_cap_mw": 4.0,
+          "unit": "ESS17",
+          "offer_cny_per_mwh": 50.0,
+          "own_bus_lmp_delta_max": 1.25783040662742,
+          "own_bus_lmp_delta_mean": 0.3049786190547185,
+          "fleet_lmp_delta_max": 1.25783040662742,
+          "own_discharge_mwh_before": 1.9771889579195978,
+          "own_discharge_mwh_after": 0.6734401447471794,
+          "fleet_cash_delta_cny": -12.16639445891633,
+          "own_cash_after_cny": 134.8936262307467
+        },
+        {
+          "pcc_cap_mw": 4.0,
+          "unit": "ESS17",
+          "offer_cny_per_mwh": 150.0,
+          "own_bus_lmp_delta_max": 1.3787857238855281,
+          "own_bus_lmp_delta_mean": 0.32998694190025635,
+          "fleet_lmp_delta_max": 1.3787857238855281,
+          "own_discharge_mwh_before": 1.9771889579195978,
+          "own_discharge_mwh_after": 0.5888000362961581,
+          "fleet_cash_delta_cny": -19.281759444640898,
+          "own_cash_after_cny": 127.55833131754608
+        },
+        {
+          "pcc_cap_mw": 4.0,
+          "unit": "ESS17",
+          "offer_cny_per_mwh": 400.0,
+          "own_bus_lmp_delta_max": 215.74905326466543,
+          "own_bus_lmp_delta_mean": 4.897579819712803,
+          "fleet_lmp_delta_max": 217.90097462718697,
+          "own_discharge_mwh_before": 1.9771889579195978,
+          "own_discharge_mwh_after": 0.09640514774771576,
+          "fleet_cash_delta_cny": 21.020613656316982,
+          "own_cash_after_cny": 38.56205601928102
+        },
+        {
+          "pcc_cap_mw": 4.0,
+          "unit": "ESS27",
+          "offer_cny_per_mwh": 50.0,
+          "own_bus_lmp_delta_max": 1.0146799615149575,
+          "own_bus_lmp_delta_mean": 0.25348714597521127,
+          "fleet_lmp_delta_max": 1.0146799615149575,
+          "own_discharge_mwh_before": 2.1681081200213668,
+          "own_discharge_mwh_after": 0.6734400733134815,
+          "fleet_cash_delta_cny": -14.235803215275041,
+          "own_cash_after_cny": 135.58740586654307
+        },
+        {
+          "pcc_cap_mw": 4.0,
+          "unit": "ESS27",
+          "offer_cny_per_mwh": 150.0,
+          "own_bus_lmp_delta_max": 1.0171837054425907,
+          "own_bus_lmp_delta_mean": 0.2721068063343699,
+          "fleet_lmp_delta_max": 1.0171837054425907,
+          "own_discharge_mwh_before": 2.1681081200213668,
+          "own_discharge_mwh_after": 0.5888000222780757,
+          "fleet_cash_delta_cny": -21.4786352628887,
+          "own_cash_after_cny": 128.1416805773005
+        },
+        {
+          "pcc_cap_mw": 4.0,
+          "unit": "ESS27",
+          "offer_cny_per_mwh": 400.0,
+          "own_bus_lmp_delta_max": 214.92368863658152,
+          "own_bus_lmp_delta_mean": 4.795982271109607,
+          "fleet_lmp_delta_max": 215.95290535446142,
+          "own_discharge_mwh_before": 2.1681081200213668,
+          "own_discharge_mwh_after": 0.0969058584172929,
+          "fleet_cash_delta_cny": 16.85728217142298,
+          "own_cash_after_cny": 38.76231551658145
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "docs\\2026-11-14-da-market-system-spec.md": "6c12c481d6b7927dc526a7d54dab06c079e91030942c1f78bc9f384f8884133c",
+    "reports\\da_market_system_2026-11-14\\compare_pricing_forms.py": "af5776fddb4058822990ddf37aa183b41c269d5368961e8f4aa2c328e2a2d5f3",
+    "src\\da_market_data.py": "e9d19e990858c2ae9341a006ea3f48dc984e7834450ddace913c6b4f98a95808",
+    "src\\da_market_model.py": "f12bdaf9c29288148b6ff62f61da34782b073c6901652f4c2b0c71be51b50a90"
+  },
+  "outputs": {
+    "context.json": "0721c8bfe47f95347e3eb4892b4b9e79b0e1bca812b7fc9e7bae422f43bd36ac",
+    "dispatch.json": "c4c25d1dc5e09db8d04518e86c1ef2c7ba0c1bc3fc43a880c6eab4544824b3e1",
+    "dispatch.log": "4d7553860331343de28d728d0a5cf9ceb4eb051dc2d3321c11d4886f29a72f7a",
+    "dispatch.npz": "05319cd0d1ccf34acdb798fe1da8e4ccda98b764ef8c8ebb50785833cf04084b",
+    "dispatch_audit.json": "62b88b2a3f936015a70ae61ac893aba8985ed1a49a2845c98a2a2fa0b8adb6c1",
+    "form1\\result.json": "3d9aa1392b4675d3d9e543c82131d52f295ff1beb28482675ddccfd081086091",
+    "form1\\result.npz": "b5ffcceae33b454a9add442d83482aaca029d7c0a51f789cff8aa3a4a39c85d7",
+    "form1\\solver.log": "c21630b0e919463a9f61a4e886b857dc0fddd7c104b50f2c3abf97fabcf8bd62",
+    "form2\\result.json": "3ad0564800d5c9efd825293e673cc7733b94c4184a1c691cd248d43edec4b95d",
+    "form2\\result.npz": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+    "form2\\solver.log": "4bda6c85267f0e64ba2bd5585644beae6256ccced6876e3db74584eaa559c503",
+    "form3\\result.json": "65b81c5929ed1e2e1ed2a7828807fafef0e10e99961d8ded47d80a5743ba5991",
+    "form3\\result.npz": "5f3670592c254c758a5deca217426e4efec8c9fbba9d04a020381eaf310998b8",
+    "form3\\solver.log": "0bb2962d74af5f94104ee0472ed482f6723eff347282c320854d1859f826876a",
+    "summary.json": "68e115820f9870aee00359f0911ec9ba473886b2003d06108d3fe55ca3af407a"
+  }
+}

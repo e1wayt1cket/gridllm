@@ -1,0 +1,5 @@
+{
+  "tests_run": 12,
+  "passed": true,
+  "method": "Direct pure test functions; full pytest bootstrap unavailable because ortools is missing"
+}

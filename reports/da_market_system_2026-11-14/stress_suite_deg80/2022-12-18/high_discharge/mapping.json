@@ -1,0 +1,281 @@
+[
+  {
+    "bus_one_based": 28,
+    "bus_zero_based": 27,
+    "industry": "\u7eba\u7ec7\u4e1a",
+    "original_bus_zero_based": 1,
+    "source_id": "M06d872451081",
+    "source_kind": "individual_meter",
+    "user_id": "U6e0c9c380ad3"
+  },
+  {
+    "bus_one_based": 26,
+    "bus_zero_based": 25,
+    "industry": "\u901a\u7528\u8bbe\u5907\u5236\u9020\u4e1a",
+    "original_bus_zero_based": 2,
+    "source_id": "M1561c8d837a0",
+    "source_kind": "individual_meter",
+    "user_id": "U018990a98eb1"
+  },
+  {
+    "bus_one_based": 30,
+    "bus_zero_based": 29,
+    "industry": "\u5370\u5237\u4e1a",
+    "original_bus_zero_based": 3,
+    "source_id": "M1710f9aaf890",
+    "source_kind": "individual_meter",
+    "user_id": "Ufbfdfb7de5b9"
+  },
+  {
+    "bus_one_based": 27,
+    "bus_zero_based": 26,
+    "industry": "\u7535\u5b50\u8bbe\u5907\u5236\u9020\u4e1a",
+    "original_bus_zero_based": 4,
+    "source_id": "M1ef0a6350731",
+    "source_kind": "individual_meter",
+    "user_id": "U074a148fa4c7"
+  },
+  {
+    "bus_one_based": 28,
+    "bus_zero_based": 27,
+    "industry": "\u7eba\u7ec7\u4e1a",
+    "original_bus_zero_based": 5,
+    "source_id": "M25de72eb6e92",
+    "source_kind": "individual_meter",
+    "user_id": "U73fcc2041874"
+  },
+  {
+    "bus_one_based": 28,
+    "bus_zero_based": 27,
+    "industry": "\u7eba\u7ec7\u4e1a",
+    "original_bus_zero_based": 6,
+    "source_id": "M25f801a5443a",
+    "source_kind": "individual_meter",
+    "user_id": "Ucf65d248ce93"
+  },
+  {
+    "bus_one_based": 28,
+    "bus_zero_based": 27,
+    "industry": "\u7eba\u7ec7\u4e1a",
+    "original_bus_zero_based": 7,
+    "source_id": "M3032c48abe88",
+    "source_kind": "individual_meter",
+    "user_id": "U1f2af72e4165"
+  },
+  {
+    "bus_one_based": 29,
+    "bus_zero_based": 28,
+    "industry": "\u673a\u68b0",
+    "original_bus_zero_based": 8,
+    "source_id": "M38f223064a8f",
+    "source_kind": "individual_meter",
+    "user_id": "Ud7aaf2cc7bd7"
+  },
+  {
+    "bus_one_based": 27,
+    "bus_zero_based": 26,
+    "industry": "\u7535\u5b50\u8bbe\u5907\u5236\u9020\u4e1a",
+    "original_bus_zero_based": 9,
+    "source_id": "M4197a6de6d0c",
+    "source_kind": "individual_meter",
+    "user_id": "U1f2d028ac65f"
+  },
+  {
+    "bus_one_based": 26,
+    "bus_zero_based": 25,
+    "industry": "\u901a\u7528\u8bbe\u5907\u5236\u9020\u4e1a",
+    "original_bus_zero_based": 10,
+    "source_id": "M526aeab3e05f",
+    "source_kind": "individual_meter",
+    "user_id": "U3a097bfc3f9e"
+  },
+  {
+    "bus_one_based": 6,
+    "bus_zero_based": 5,
+    "industry": "\u5546\u4e1a\u7efc\u5408\u4f53",
+    "original_bus_zero_based": 11,
+    "source_id": "M5502f66a05a6",
+    "source_kind": "individual_meter",
+    "user_id": "Ufe8fb8bfad44"
+  },
+  {
+    "bus_one_based": 33,
+    "bus_zero_based": 32,
+    "industry": "\u6570\u636e\u4e2d\u5fc3",
+    "original_bus_zero_based": 12,
+    "source_id": "M571b4b1c9b76",
+    "source_kind": "individual_meter",
+    "user_id": "U6ae415563f9f"
+  },
+  {
+    "bus_one_based": 27,
+    "bus_zero_based": 26,
+    "industry": "\u7535\u5b50\u8bbe\u5907\u5236\u9020\u4e1a",
+    "original_bus_zero_based": 13,
+    "source_id": "M57a166c69b0a",
+    "source_kind": "individual_meter",
+    "user_id": "U5765bec968a1"
+  },
+  {
+    "bus_one_based": 32,
+    "bus_zero_based": 31,
+    "industry": "\u7535\u52a8\u6c7d\u8f66\uff08\u5145\u6362\u7535\uff09",
+    "original_bus_zero_based": 14,
+    "source_id": "M6ed3731d7fec",
+    "source_kind": "individual_meter",
+    "user_id": "Udfed49bf706b"
+  },
+  {
+    "bus_one_based": 31,
+    "bus_zero_based": 30,
+    "industry": "\u7535\u5236\u6c22",
+    "original_bus_zero_based": 16,
+    "source_id": "M7bd5c69882e8",
+    "source_kind": "individual_meter",
+    "user_id": "U6e5b7a2d2097"
+  },
+  {
+    "bus_one_based": 32,
+    "bus_zero_based": 31,
+    "industry": "\u7535\u52a8\u6c7d\u8f66\uff08\u5145\u6362\u7535\uff09",
+    "original_bus_zero_based": 17,
+    "source_id": "M828fe93496be",
+    "source_kind": "individual_meter",
+    "user_id": "Ue5f08866ae4e"
+  },
+  {
+    "bus_one_based": 32,
+    "bus_zero_based": 31,
+    "industry": "\u7535\u52a8\u6c7d\u8f66\uff08\u5145\u6362\u7535\uff09",
+    "original_bus_zero_based": 18,
+    "source_id": "M98fbba6a12b3",
+    "source_kind": "individual_meter",
+    "user_id": "U46342f0b3576"
+  },
+  {
+    "bus_one_based": 17,
+    "bus_zero_based": 16,
+    "industry": "\u94a2\u94c1",
+    "original_bus_zero_based": 19,
+    "source_id": "Ma27e261b4c24",
+    "source_kind": "individual_meter",
+    "user_id": "U046530842875"
+  },
+  {
+    "bus_one_based": 29,
+    "bus_zero_based": 28,
+    "industry": "\u673a\u68b0",
+    "original_bus_zero_based": 20,
+    "source_id": "Mb2c051854708",
+    "source_kind": "individual_meter",
+    "user_id": "U9b80870a7722"
+  },
+  {
+    "bus_one_based": 24,
+    "bus_zero_based": 23,
+    "industry": "\u5316\u5de5\u4e1a",
+    "original_bus_zero_based": 21,
+    "source_id": "Mb401ac3d302f",
+    "source_kind": "individual_meter",
+    "user_id": "U2de6c0028077"
+  },
+  {
+    "bus_one_based": 4,
+    "bus_zero_based": 3,
+    "industry": "\u5546\u4e1a\u7efc\u5408\u4f53",
+    "original_bus_zero_based": 22,
+    "source_id": "Mc56eb2b363e2",
+    "source_kind": "individual_meter",
+    "user_id": "U656f86497702"
+  },
+  {
+    "bus_one_based": 26,
+    "bus_zero_based": 25,
+    "industry": "\u901a\u7528\u8bbe\u5907\u5236\u9020\u4e1a",
+    "original_bus_zero_based": 23,
+    "source_id": "Mcf0b2501b0a2",
+    "source_kind": "individual_meter",
+    "user_id": "Ue9e499c141dd"
+  },
+  {
+    "bus_one_based": 28,
+    "bus_zero_based": 27,
+    "industry": "\u7eba\u7ec7\u4e1a",
+    "original_bus_zero_based": 24,
+    "source_id": "Md0479903efd9",
+    "source_kind": "individual_meter",
+    "user_id": "Uf67c750d6c55"
+  },
+  {
+    "bus_one_based": 17,
+    "bus_zero_based": 16,
+    "industry": "\u94a2\u94c1",
+    "original_bus_zero_based": 25,
+    "source_id": "Md530733aa191",
+    "source_kind": "individual_meter",
+    "user_id": "U0abfaa684d80"
+  },
+  {
+    "bus_one_based": 25,
+    "bus_zero_based": 24,
+    "industry": "\u6c7d\u8f66\u5236\u9020\u4e1a",
+    "original_bus_zero_based": 26,
+    "source_id": "Mddeaeb2c4b1c",
+    "source_kind": "individual_meter",
+    "user_id": "Ub1da4ce43b04"
+  },
+  {
+    "bus_one_based": 24,
+    "bus_zero_based": 23,
+    "industry": "\u5316\u5de5\u4e1a",
+    "original_bus_zero_based": 27,
+    "source_id": "Me172f66dc22f",
+    "source_kind": "individual_meter",
+    "user_id": "U39e8a17aba10"
+  },
+  {
+    "bus_one_based": 3,
+    "bus_zero_based": 2,
+    "industry": "\u5546\u4e1a\u7efc\u5408\u4f53",
+    "original_bus_zero_based": 28,
+    "source_id": "Me182590a396d",
+    "source_kind": "individual_meter",
+    "user_id": "U45f85cc7e9db"
+  },
+  {
+    "bus_one_based": 31,
+    "bus_zero_based": 30,
+    "industry": "\u7535\u5236\u6c22",
+    "original_bus_zero_based": 29,
+    "source_id": "Me5d64321ee7f",
+    "source_kind": "individual_meter",
+    "user_id": "U2aa2cf305ab6"
+  },
+  {
+    "bus_one_based": 24,
+    "bus_zero_based": 23,
+    "industry": "\u5316\u5de5\u4e1a",
+    "original_bus_zero_based": 30,
+    "source_id": "Mef379fc0531d",
+    "source_kind": "individual_meter",
+    "user_id": "U481b69555b99"
+  },
+  {
+    "bus_one_based": 5,
+    "bus_zero_based": 4,
+    "industry": "\u5546\u4e1a\u7efc\u5408\u4f53",
+    "original_bus_zero_based": 31,
+    "source_id": "Mf1257e4b0f5e",
+    "source_kind": "individual_meter",
+    "user_id": "Ue7a335c557ca"
+  },
+  {
+    "bus_one_based": 24,
+    "bus_zero_based": 23,
+    "industry": "\u5316\u5de5\u4e1a",
+    "original_bus_zero_based": 32,
+    "source_id": "Mfe72f0188cef",
+    "source_kind": "individual_meter",
+    "user_id": "Ue971298ed105"
+  }
+]

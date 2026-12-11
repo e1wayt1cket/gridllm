@@ -1,0 +1,157 @@
+{
+  "cases": [
+    {
+      "case": "reference",
+      "clearing_objective_cny": 2737.5813671448245,
+      "date": "2022-12-18",
+      "external_q_peak_mvar": 1.1764762227982863,
+      "failure": null,
+      "mechanism_version": "independent_da_v2",
+      "payoffs_cny": {
+        "ESS14": 113.42476893411242,
+        "ESS17": 107.5182449089549,
+        "ESS27": 154.359765378965,
+        "ESS9": 126.84565451960833
+      },
+      "pcc_peak_mw": 3.432576068559906,
+      "price_qualification": "SMOOTH_PASS",
+      "qualified_for_settlement": true,
+      "status": "SETTLED",
+      "voltage_max_pu": 1.046216612233681,
+      "voltage_min_pu": 0.93
+    },
+    {
+      "case": "zero_ESS9",
+      "clearing_objective_cny": 3162.658880079598,
+      "date": "2022-12-18",
+      "external_q_peak_mvar": 1.1478920239476926,
+      "failure": null,
+      "mechanism_version": "independent_da_v2",
+      "payoffs_cny": {
+        "ESS14": 125.09330152143355,
+        "ESS17": 119.39977118631458,
+        "ESS27": 158.85566109275908,
+        "ESS9": 0.0
+      },
+      "pcc_peak_mw": 3.1701736278844512,
+      "price_qualification": "SMOOTH_PASS",
+      "qualified_for_settlement": true,
+      "status": "SETTLED",
+      "voltage_max_pu": 1.033986353337216,
+      "voltage_min_pu": 0.93
+    },
+    {
+      "case": "zero_ESS14",
+      "clearing_objective_cny": 3152.376036681388,
+      "date": "2022-12-18",
+      "external_q_peak_mvar": 1.150496905873875,
+      "failure": null,
+      "mechanism_version": "independent_da_v2",
+      "payoffs_cny": {
+        "ESS14": 0.0,
+        "ESS17": 125.44827585322463,
+        "ESS27": 158.61965702252013,
+        "ESS9": 138.10358547963983
+      },
+      "pcc_peak_mw": 3.17017362822814,
+      "price_qualification": "SMOOTH_PASS",
+      "qualified_for_settlement": true,
+      "status": "SETTLED",
+      "voltage_max_pu": 1.0264720439936466,
+      "voltage_min_pu": 0.93
+    },
+    {
+      "case": "zero_ESS17",
+      "clearing_objective_cny": 3149.4380046677766,
+      "date": "2022-12-18",
+      "external_q_peak_mvar": 1.15096356622418,
+      "failure": null,
+      "mechanism_version": "independent_da_v2",
+      "payoffs_cny": {
+        "ESS14": 131.03927403573044,
+        "ESS17": 0.0,
+        "ESS27": 158.562649695561,
+        "ESS9": 137.93628773791238
+      },
+      "pcc_peak_mw": 3.1701736281491053,
+      "price_qualification": "SMOOTH_PASS",
+      "qualified_for_settlement": true,
+      "status": "SETTLED",
+      "voltage_max_pu": 1.0204901753424367,
+      "voltage_min_pu": 0.93
+    },
+    {
+      "case": "zero_ESS27",
+      "clearing_objective_cny": 3188.6313895968315,
+      "date": "2022-12-18",
+      "external_q_peak_mvar": 1.2196149043017015,
+      "failure": null,
+      "mechanism_version": "independent_da_v2",
+      "payoffs_cny": {
+        "ESS14": 119.50814276496862,
+        "ESS17": 113.9328347547447,
+        "ESS27": 0.0,
+        "ESS9": 132.76901521191428
+      },
+      "pcc_peak_mw": 3.1701736280024746,
+      "price_qualification": "SMOOTH_PASS",
+      "qualified_for_settlement": true,
+      "status": "SETTLED",
+      "voltage_max_pu": 1.0408614423055835,
+      "voltage_min_pu": 0.93
+    },
+    {
+      "case": "all_zero_quantity",
+      "clearing_objective_cny": 4497.032237245567,
+      "date": "2022-12-18",
+      "external_q_peak_mvar": 1.2196369241934586,
+      "failure": null,
+      "mechanism_version": "independent_da_v2",
+      "payoffs_cny": {
+        "ESS14": 0.0,
+        "ESS17": 0.0,
+        "ESS27": 0.0,
+        "ESS9": 0.0
+      },
+      "pcc_peak_mw": 3.170173627996801,
+      "price_qualification": "SMOOTH_PASS",
+      "qualified_for_settlement": true,
+      "status": "SETTLED",
+      "voltage_max_pu": 1.0041582935718103,
+      "voltage_min_pu": 0.93
+    },
+    {
+      "case": "high_discharge",
+      "clearing_objective_cny": 4497.032228208515,
+      "date": "2022-12-18",
+      "external_q_peak_mvar": 1.2196299373213502,
+      "failure": null,
+      "mechanism_version": "independent_da_v2",
+      "payoffs_cny": {
+        "ESS14": 0.0,
+        "ESS17": 0.0,
+        "ESS27": 0.13919442542767138,
+        "ESS9": 0.0
+      },
+      "pcc_peak_mw": 3.170173627883104,
+      "price_qualification": "SMOOTH_PASS",
+      "qualified_for_settlement": true,
+      "status": "SETTLED",
+      "voltage_max_pu": 1.004158396885364,
+      "voltage_min_pu": 0.93
+    },
+    {
+      "case": "high_charge",
+      "date": "2022-12-18",
+      "failure": null,
+      "mechanism_version": "independent_da_v2",
+      "price_qualification": "NOT_TESTED",
+      "qualified_for_settlement": false,
+      "status": "SOLVE_TIME_LIMIT"
+    }
+  ],
+  "complete": false,
+  "formal_jiangsu_compliance": false,
+  "mechanism_version": "independent_da_v2",
+  "training_started": false
+}

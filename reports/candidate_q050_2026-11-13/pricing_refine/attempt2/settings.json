@@ -1,0 +1,7 @@
+{
+  "BarHomogeneous": 1,
+  "BarQCPConvTol": 1e-10,
+  "NumericFocus": 3,
+  "Presolve": 0,
+  "ScaleFlag": 2
+}

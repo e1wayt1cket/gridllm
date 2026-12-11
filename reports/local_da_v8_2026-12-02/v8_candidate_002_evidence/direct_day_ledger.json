@@ -1,0 +1,76 @@
+{
+  "day": "2021-06-04|2025-06-02",
+  "seconds": 60.0,
+  "seed": 71,
+  "aborted_days": [],
+  "blocks": 24,
+  "per_unit": {
+    "ESS9": {
+      "revenue_cny": 202.86518174231622,
+      "purchase_cny": 34.984033558710614,
+      "degradation_cny": 78.65180497190516,
+      "inventory_cny": -198.3999999997719,
+      "payoff_cny": -109.17065678807141,
+      "training_return_cny": -109.17065440748762
+    },
+    "ESS14": {
+      "revenue_cny": 234.70840067622478,
+      "purchase_cny": 61.266570513219214,
+      "degradation_cny": 109.65656508783309,
+      "inventory_cny": -186.08365151530683,
+      "payoff_cny": -122.29838644013435,
+      "training_return_cny": -122.29838222265244
+    },
+    "ESS17": {
+      "revenue_cny": 299.0074326355352,
+      "purchase_cny": 138.86345763410463,
+      "degradation_cny": 140.37786281385863,
+      "inventory_cny": -198.39999999961597,
+      "payoff_cny": -178.63388781204392,
+      "training_return_cny": -178.63388266414404
+    },
+    "ESS27": {
+      "revenue_cny": 380.6797521530429,
+      "purchase_cny": 179.80610729346284,
+      "degradation_cny": 185.39341804224807,
+      "inventory_cny": -198.3999999994913,
+      "payoff_cny": -182.9197731821593,
+      "training_return_cny": -182.91976641095664
+    }
+  },
+  "max_errors": {
+    "reward_cny": 3.2422645688257035e-06,
+    "payoff_cny": 0.0,
+    "degradation_cny": 0.0,
+    "throughput_mwh": 0.0,
+    "inventory_cny": 0.0,
+    "day_cny": 6.771202663458098e-06
+  },
+  "inventory_blocks": {
+    "ESS9": [
+      23
+    ],
+    "ESS14": [
+      23
+    ],
+    "ESS17": [
+      23
+    ],
+    "ESS27": [
+      23
+    ]
+  },
+  "checks": {
+    "blocks_in_order": true,
+    "twenty_four_blocks": true,
+    "buffer_len_24": true,
+    "done_last_only": true,
+    "reward_equals_payoff": true,
+    "ledger_identity_per_block": true,
+    "degradation_matches": true,
+    "throughput_matches": true,
+    "inventory_formula": true,
+    "inventory_once_at_last_block": true,
+    "day_ledger_equals_training_return": true
+  }
+}

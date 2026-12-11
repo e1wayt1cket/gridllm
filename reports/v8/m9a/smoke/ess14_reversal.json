@@ -1,0 +1,26 @@
+{
+  "agent": "ESS14",
+  "pair": "325_vs_375",
+  "note": "gap = target(375) - target(325); positive means 375 pays more",
+  "states": [
+    {
+      "date": "2021-06-18",
+      "block": 2,
+      "split": "fit",
+      "target_325": 0.0,
+      "target_375": 0.0,
+      "target_484": 0.0,
+      "gap_325_375": 0.0,
+      "class_primary": "EXACT_ZERO",
+      "sign": 0,
+      "usable": false,
+      "material": false,
+      "gap_solved": true,
+      "price_status": "OPTIMAL"
+    }
+  ],
+  "holdout_usable": 0,
+  "holdout_sign_set": [],
+  "holdout_sign_consistent": true,
+  "seed124_inversion": "NOT_TESTED: verifying the critic inversion needs a refit (M9-B)"
+}

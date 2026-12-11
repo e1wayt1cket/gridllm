@@ -1,0 +1,26 @@
+{
+  "all_288_period_arrays_checked": true,
+  "input_manifest_sha256": "9a6239a370a497dd1b36bbc1d1a4f5d190f8df3c77a4cc1fb3f27a17d58bce7e",
+  "market_feasibility_tested": false,
+  "network_matches_native_case33bw": true,
+  "primary_voltage_band_satisfied_load_only": false,
+  "three_worst_periods_reproduced": [
+    {
+      "date": "2022-12-22",
+      "period": 49,
+      "voltage_difference_pu": 0.0
+    },
+    {
+      "date": "2022-12-18",
+      "period": 51,
+      "voltage_difference_pu": 0.0
+    },
+    {
+      "date": "2022-12-25",
+      "period": 61,
+      "voltage_difference_pu": 0.0
+    }
+  ],
+  "verdict": "PASS_AC_DIAGNOSTIC_RECONCILIATION",
+  "verifier_sha256": "1185aa4736404ad0700339055852b3bca7db59d0520d22220938d1a06badf3c4"
+}

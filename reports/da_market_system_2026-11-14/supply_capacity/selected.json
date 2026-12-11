@@ -1,0 +1,6 @@
+{
+  "capacity_mvar": 2.0,
+  "economic_results_used": false,
+  "engineering_rating_qualified": false,
+  "rule": "Maximum of three minimum capacities rounded upward to 0.05 MVAr"
+}

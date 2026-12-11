@@ -1,0 +1,53 @@
+[
+  {
+    "assumed_q_peak_mvar": 1.7733417365079367,
+    "converged_periods": 96,
+    "date": "2022-12-22",
+    "load_peak_mw": 3.7150003000000003,
+    "loss_energy_mwh": 3.8740260704149874,
+    "max_abs_balance_residual": 5.072775532966034e-12,
+    "minimum_voltage_bus_zero_based": 17,
+    "minimum_voltage_period": 49,
+    "pcc_peak_import_mw": 3.9895327384459733,
+    "primary_violating_bus_periods": 683,
+    "primary_violating_periods": 84,
+    "strict_violating_bus_periods": 1271,
+    "strict_violating_periods": 96,
+    "v_max_pu": 1.0,
+    "v_min_pu": 0.8318171529991822
+  },
+  {
+    "assumed_q_peak_mvar": 1.642930942857143,
+    "converged_periods": 96,
+    "date": "2022-12-18",
+    "load_peak_mw": 3.5402319,
+    "loss_energy_mwh": 3.204757996556008,
+    "max_abs_balance_residual": 7.59170504238682e-13,
+    "minimum_voltage_bus_zero_based": 17,
+    "minimum_voltage_period": 51,
+    "pcc_peak_import_mw": 3.7992586481709623,
+    "primary_violating_bus_periods": 678,
+    "primary_violating_periods": 87,
+    "strict_violating_bus_periods": 1102,
+    "strict_violating_periods": 96,
+    "v_max_pu": 1.0,
+    "v_min_pu": 0.8672639788342354
+  },
+  {
+    "assumed_q_peak_mvar": 1.9057580452380958,
+    "converged_periods": 96,
+    "date": "2022-12-25",
+    "load_peak_mw": 3.7338155000000004,
+    "loss_energy_mwh": 3.026482486067883,
+    "max_abs_balance_residual": 1.0832168495511496e-12,
+    "minimum_voltage_bus_zero_based": 17,
+    "minimum_voltage_period": 61,
+    "pcc_peak_import_mw": 3.953261175355749,
+    "primary_violating_bus_periods": 497,
+    "primary_violating_periods": 72,
+    "strict_violating_bus_periods": 1176,
+    "strict_violating_periods": 96,
+    "v_max_pu": 1.0,
+    "v_min_pu": 0.8808835412786524
+  }
+]

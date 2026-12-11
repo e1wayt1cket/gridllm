@@ -1,0 +1,78 @@
+{
+  "manifest_id": "m1d_local_da_market_2026-11-12",
+  "generated": "2026-11-12",
+  "note": "Hashes of the files this audit created. No file under src/, config/, tests/, policies/, runs/ or snapshots/ is listed because none was touched.",
+  "file_count": 14,
+  "files": [
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/M1D_decision_report.md",
+      "sha256": "e3fc0cee4747990af8b9e5de6011b1becfacc942bf5d539454a713944661fd8c",
+      "bytes": 11481
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/local_da_market_design.md",
+      "sha256": "219ecb44a923e858a0d2e4b24c3ea64401356568d039bedb5ee61c52fd4da043",
+      "bytes": 8707
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/local_lmp_formation.md",
+      "sha256": "e130c6636b73b0c8ac8712b1e76851de67fed19716fa6885943c27df21b57bac",
+      "bytes": 5439
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/matd3_local_market_interface.md",
+      "sha256": "04e13a01899b1476a93b8824b496dca56a2b21caaa82b53f4996beb130c11b1e",
+      "bytes": 7922
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/pcc_boundary_model.md",
+      "sha256": "196432cd887dc7ba4151383243a049149f1a8514de75bd5111e98275827e1c1a",
+      "bytes": 6204
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/storage_price_impact_analysis.md",
+      "sha256": "d6308b9ff2a707775e9a27cb94e99c1ab8824cce2da2503930b227b9a4585a3d",
+      "bytes": 6623
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/prototype/probe_bid_impact.py",
+      "sha256": "24175e34c53564b3e69a55131055136b114560d51bbeae6793c928e09c98f015",
+      "bytes": 3644
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/prototype/probe_bid_impact_result.json",
+      "sha256": "abe0b9dfc2ba83bfb830815f7be78997c11359fc20fd291297b5dd4d7141ace1",
+      "bytes": 19749
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/prototype/probe_current_structure.py",
+      "sha256": "a3bb3e84722af1c65a578a67d5e99fb8f027626a2abf0e820b248a6cbc065dad",
+      "bytes": 8347
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/prototype/probe_current_structure_result.json",
+      "sha256": "cd8903c7df5c73e4083ba4d21e6b00172e5a241161022abdeda956769fe67a1f",
+      "bytes": 5612
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/prototype/probe_fleet_common_offer.py",
+      "sha256": "3e46cd8cf1264b8c32bd1d36eba734d28bd46e27ce5790075d6b19f35359e8b7",
+      "bytes": 2930
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/prototype/probe_fleet_common_offer_result.json",
+      "sha256": "38643c3c12746dfa96237efb2a2ee17d8d4b82475a6e98cd0343079c6af51195",
+      "bytes": 9914
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/prototype/probe_pcc_capacity.py",
+      "sha256": "556d9b54cf4639bbf2b8568b4a8e74610cfc79d92b20cc517a5104a38fa8a036",
+      "bytes": 9984
+    },
+    {
+      "path": "reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/prototype/probe_pcc_capacity_result.json",
+      "sha256": "af2a8db20dae156c5633c321db64845beacd758f3c582f0dcfb8cd6332745005",
+      "bytes": 2764
+    }
+  ]
+}

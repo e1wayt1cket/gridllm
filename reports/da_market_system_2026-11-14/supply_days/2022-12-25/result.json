@@ -1,0 +1,62 @@
+{
+  "audit": {
+    "passed": false
+  },
+  "context": {
+    "active_load_scaled": false,
+    "bid_price_bounds": "0..600 CNY/MWh research interval, not verified Jiangsu formal limits",
+    "excluded_energy_mwh": 0.07968067499999704,
+    "excluded_sources": [
+      {
+        "bus_one_based": "16",
+        "bus_zero_based": "15",
+        "industry": "5G\u57fa\u7ad9",
+        "reason": "the user's industry is listed in `excluded_industries` and must not shape a load bus",
+        "source_id": "M7487316405f3",
+        "source_kind": "individual_meter",
+        "user_id": "U007aebb8ae8c"
+      }
+    ],
+    "external_q_bus_one_based": 33,
+    "external_q_capacity_mvar": 1.2,
+    "formal_jiangsu_compliance": false,
+    "generator_q_limits_mvar": "Declared bounded inverter capabilities",
+    "historical_energy_mwh": 60.925831825,
+    "historical_mapping_sha256": "a5fae0850b2bd6a4d0f9db7412e71b1aac2c6771a867f11cb1f4c426386eb38b",
+    "historical_peak_mw": 3.7301637,
+    "inverter_rating_basis": "1.10 nameplate multiplier research assumption",
+    "load_date": "2022-12-25",
+    "load_power_factor": 0.8503,
+    "mapping_path": "data\\processed\\industry_meter_bus_map_v2.csv",
+    "mapping_rule": "U1_user_round_robin",
+    "mapping_version": "industry-bus-map-v2/a5fae0850b2b",
+    "mechanism_version": "independent_da_v2",
+    "native_background_added": false,
+    "network": "Native case33bw R/X, slack 1.0 pu, no thermal rating inference",
+    "original_peak_mw": 3.7338155000000004,
+    "pair_key": "2022-12-25|2025-12-27",
+    "populated_load_buses": 15,
+    "price_date": "2025-12-27",
+    "price_unit_status": "Historical inferred CNY/MWh; not externally confirmed",
+    "q_basis": "Uniform PF research assumption",
+    "quote_reference": "zero-price, full-quantity reference",
+    "reactive_and_capital_costs_included": false,
+    "reactive_obligation": "Retained independently of active-energy bids",
+    "renewables": "Existing synthetic profile formulas; PV .3 MW at 21/23, wind 1 MW at 30; clipped to declared nameplate",
+    "retained_sources": 31,
+    "scenario_kind": "Cross-year perfect-forecast research diagnostic",
+    "selected_sources": 32,
+    "terminal_soc": "equal",
+    "thermal_limits_qualified": false,
+    "training_protocol_compatible": false
+  },
+  "dispatch": {
+    "declared_binary_variables": 0,
+    "declared_integer_variables": 0,
+    "optimal": false,
+    "runtime_seconds": 0.20300000000042928,
+    "solution_count": 0,
+    "solver_status": 3,
+    "solver_status_name": "INFEASIBLE"
+  }
+}

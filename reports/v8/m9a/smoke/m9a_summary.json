@@ -1,0 +1,386 @@
+{
+  "scope": "M9-A paired dataset audit; 18 recorded days x 7 blocks",
+  "split": {
+    "fit": [
+      "2021-06-18",
+      "2021-10-14",
+      "2021-12-24",
+      "2021-10-22",
+      "2021-10-06",
+      "2022-11-27",
+      "2022-09-07",
+      "2021-11-16",
+      "2022-06-21",
+      "2022-11-18",
+      "2022-09-02",
+      "2021-07-02"
+    ],
+    "select": [
+      "2021-11-29",
+      "2022-12-14"
+    ],
+    "holdout": [
+      "2021-07-30",
+      "2021-07-27",
+      "2022-10-30",
+      "2021-07-21"
+    ]
+  },
+  "resolved_dates": [
+    "2021-06-04",
+    "2021-06-13",
+    "2021-06-17",
+    "2021-06-18",
+    "2021-06-23",
+    "2021-06-24",
+    "2021-06-29",
+    "2021-07-02",
+    "2021-07-18",
+    "2021-07-19",
+    "2021-07-21",
+    "2021-07-26",
+    "2021-07-27",
+    "2021-07-28",
+    "2021-07-30",
+    "2021-08-01",
+    "2021-08-06",
+    "2021-08-07",
+    "2021-08-13",
+    "2021-08-14",
+    "2021-08-16",
+    "2021-08-24",
+    "2021-09-18",
+    "2021-10-06",
+    "2021-10-08",
+    "2021-10-09",
+    "2021-10-14",
+    "2021-10-17",
+    "2021-10-20",
+    "2021-10-22",
+    "2021-10-23",
+    "2021-10-24",
+    "2021-10-25",
+    "2021-11-05",
+    "2021-11-07",
+    "2021-11-16",
+    "2021-11-18",
+    "2021-11-19",
+    "2021-11-20",
+    "2021-11-29",
+    "2021-12-02",
+    "2021-12-05",
+    "2021-12-18",
+    "2021-12-22",
+    "2021-12-24",
+    "2021-12-26",
+    "2022-06-03",
+    "2022-06-04",
+    "2022-06-05",
+    "2022-06-12",
+    "2022-06-18",
+    "2022-06-21",
+    "2022-06-22",
+    "2022-07-03",
+    "2022-07-10",
+    "2022-07-12",
+    "2022-07-17",
+    "2022-07-26",
+    "2022-07-28",
+    "2022-07-31",
+    "2022-09-02",
+    "2022-09-07",
+    "2022-09-08",
+    "2022-09-12",
+    "2022-09-18",
+    "2022-09-20",
+    "2022-09-24",
+    "2022-09-26",
+    "2022-10-08",
+    "2022-10-09",
+    "2022-10-10",
+    "2022-10-11",
+    "2022-10-14",
+    "2022-10-27",
+    "2022-10-28",
+    "2022-10-30",
+    "2022-10-31",
+    "2022-11-02",
+    "2022-11-04",
+    "2022-11-11",
+    "2022-11-16",
+    "2022-11-18",
+    "2022-11-23",
+    "2022-11-27",
+    "2022-12-02",
+    "2022-12-14",
+    "2022-12-21",
+    "2022-12-24",
+    "2022-12-25",
+    "2022-12-27"
+  ],
+  "constants": {
+    "quotes": [
+      325.0,
+      375.0,
+      484.0
+    ],
+    "pairs": [
+      [
+        325.0,
+        375.0
+      ],
+      [
+        375.0,
+        484.0
+      ],
+      [
+        325.0,
+        484.0
+      ]
+    ],
+    "floor_reward": 0.1,
+    "scale": 100.0,
+    "tolerance_reward": 0.001,
+    "secondary_floor_reward": 0.001
+  },
+  "pairing": {
+    "paired_rows": 12,
+    "unpaired_rows": 0,
+    "state_identical": 12,
+    "others_identical": 12,
+    "accounting_ok": 12,
+    "missing_targets": 0,
+    "unpaired": []
+  },
+  "reproduction": {
+    "regenerated": {
+      "states": 1,
+      "clears": 9,
+      "failed_days": {},
+      "failures": []
+    },
+    "recorded": {
+      "states": 126,
+      "clears": 1134,
+      "failed_days": {}
+    },
+    "counts_match": false,
+    "signal_drift": {
+      "325_vs_375": {
+        "n": [
+          0,
+          112
+        ],
+        "median_abs": [
+          null,
+          0.0
+        ],
+        "p90_abs": [
+          null,
+          0.2743038078174794
+        ],
+        "max_abs": [
+          null,
+          0.8320682636133602
+        ],
+        "above_floor_fraction": [
+          null,
+          0.16071428571428573
+        ]
+      },
+      "375_vs_484": {
+        "n": [
+          0,
+          112
+        ],
+        "median_abs": [
+          null,
+          0.0
+        ],
+        "p90_abs": [
+          null,
+          0.017053073448593227
+        ],
+        "max_abs": [
+          null,
+          0.6899850434046845
+        ],
+        "above_floor_fraction": [
+          null,
+          0.0625
+        ]
+      },
+      "325_vs_484": {
+        "n": [
+          0,
+          112
+        ],
+        "median_abs": [
+          null,
+          0.0
+        ],
+        "p90_abs": [
+          null,
+          0.40002665229336953
+        ],
+        "max_abs": [
+          null,
+          0.8924711803511222
+        ],
+        "above_floor_fraction": [
+          null,
+          0.20535714285714285
+        ]
+      }
+    },
+    "paired_rows": 12,
+    "failures": []
+  },
+  "target_distribution": {
+    "primary": {
+      "EXACT_ZERO": 8
+    },
+    "secondary": {
+      "EXACT_ZERO": 8
+    },
+    "by_agent_primary": {
+      "ESS14": {
+        "EXACT_ZERO": 2
+      },
+      "ESS17": {
+        "EXACT_ZERO": 2
+      },
+      "ESS27": {
+        "EXACT_ZERO": 2
+      },
+      "ESS9": {
+        "EXACT_ZERO": 2
+      }
+    },
+    "by_month_primary": {
+      "2021-06": {
+        "EXACT_ZERO": 8
+      }
+    },
+    "by_split_primary": {
+      "fit": {
+        "EXACT_ZERO": 8
+      }
+    }
+  },
+  "pair_distribution": {
+    "325_vs_375": {
+      "primary": {
+        "EXACT_ZERO": 4
+      },
+      "by_agent_primary": {
+        "ESS14": {
+          "EXACT_ZERO": 1
+        },
+        "ESS17": {
+          "EXACT_ZERO": 1
+        },
+        "ESS27": {
+          "EXACT_ZERO": 1
+        },
+        "ESS9": {
+          "EXACT_ZERO": 1
+        }
+      },
+      "by_block_primary": {
+        "2": {
+          "EXACT_ZERO": 4
+        }
+      },
+      "by_month_primary": {
+        "2021-06": {
+          "EXACT_ZERO": 4
+        }
+      }
+    },
+    "375_vs_484": {
+      "primary": {
+        "EXACT_ZERO": 4
+      },
+      "by_agent_primary": {
+        "ESS14": {
+          "EXACT_ZERO": 1
+        },
+        "ESS17": {
+          "EXACT_ZERO": 1
+        },
+        "ESS27": {
+          "EXACT_ZERO": 1
+        },
+        "ESS9": {
+          "EXACT_ZERO": 1
+        }
+      },
+      "by_block_primary": {
+        "2": {
+          "EXACT_ZERO": 4
+        }
+      },
+      "by_month_primary": {
+        "2021-06": {
+          "EXACT_ZERO": 4
+        }
+      }
+    },
+    "325_vs_484": {
+      "primary": {
+        "EXACT_ZERO": 4
+      },
+      "by_agent_primary": {
+        "ESS14": {
+          "EXACT_ZERO": 1
+        },
+        "ESS17": {
+          "EXACT_ZERO": 1
+        },
+        "ESS27": {
+          "EXACT_ZERO": 1
+        },
+        "ESS9": {
+          "EXACT_ZERO": 1
+        }
+      },
+      "by_block_primary": {
+        "2": {
+          "EXACT_ZERO": 4
+        }
+      },
+      "by_month_primary": {
+        "2021-06": {
+          "EXACT_ZERO": 4
+        }
+      }
+    }
+  },
+  "ess14_reversal": {
+    "agent": "ESS14",
+    "pair": "325_vs_375",
+    "note": "gap = target(375) - target(325); positive means 375 pays more",
+    "states": [
+      {
+        "date": "2021-06-18",
+        "block": 2,
+        "split": "fit",
+        "target_325": 0.0,
+        "target_375": 0.0,
+        "target_484": 0.0,
+        "gap_325_375": 0.0,
+        "class_primary": "EXACT_ZERO",
+        "sign": 0,
+        "usable": false,
+        "material": false,
+        "gap_solved": true,
+        "price_status": "OPTIMAL"
+      }
+    ],
+    "holdout_usable": 0,
+    "holdout_sign_set": [],
+    "holdout_sign_consistent": true,
+    "seed124_inversion": "NOT_TESTED: verifying the critic inversion needs a refit (M9-B)"
+  }
+}

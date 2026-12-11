@@ -1,0 +1,122 @@
+{
+  "bids": {
+    "ESS14": {
+      "charge_price_cny_mwh": {
+        "npz_key": "result/bids/ESS14/charge_price_cny_mwh",
+        "shape": [
+          96
+        ]
+      },
+      "charge_quantity_mw": {
+        "npz_key": "result/bids/ESS14/charge_quantity_mw",
+        "shape": [
+          96
+        ]
+      },
+      "discharge_price_cny_mwh": {
+        "npz_key": "result/bids/ESS14/discharge_price_cny_mwh",
+        "shape": [
+          96
+        ]
+      },
+      "discharge_quantity_mw": {
+        "npz_key": "result/bids/ESS14/discharge_quantity_mw",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "ESS17": {
+      "charge_price_cny_mwh": {
+        "npz_key": "result/bids/ESS17/charge_price_cny_mwh",
+        "shape": [
+          96
+        ]
+      },
+      "charge_quantity_mw": {
+        "npz_key": "result/bids/ESS17/charge_quantity_mw",
+        "shape": [
+          96
+        ]
+      },
+      "discharge_price_cny_mwh": {
+        "npz_key": "result/bids/ESS17/discharge_price_cny_mwh",
+        "shape": [
+          96
+        ]
+      },
+      "discharge_quantity_mw": {
+        "npz_key": "result/bids/ESS17/discharge_quantity_mw",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "ESS27": {
+      "charge_price_cny_mwh": {
+        "npz_key": "result/bids/ESS27/charge_price_cny_mwh",
+        "shape": [
+          96
+        ]
+      },
+      "charge_quantity_mw": {
+        "npz_key": "result/bids/ESS27/charge_quantity_mw",
+        "shape": [
+          96
+        ]
+      },
+      "discharge_price_cny_mwh": {
+        "npz_key": "result/bids/ESS27/discharge_price_cny_mwh",
+        "shape": [
+          96
+        ]
+      },
+      "discharge_quantity_mw": {
+        "npz_key": "result/bids/ESS27/discharge_quantity_mw",
+        "shape": [
+          96
+        ]
+      }
+    },
+    "ESS9": {
+      "charge_price_cny_mwh": {
+        "npz_key": "result/bids/ESS9/charge_price_cny_mwh",
+        "shape": [
+          96
+        ]
+      },
+      "charge_quantity_mw": {
+        "npz_key": "result/bids/ESS9/charge_quantity_mw",
+        "shape": [
+          96
+        ]
+      },
+      "discharge_price_cny_mwh": {
+        "npz_key": "result/bids/ESS9/discharge_price_cny_mwh",
+        "shape": [
+          96
+        ]
+      },
+      "discharge_quantity_mw": {
+        "npz_key": "result/bids/ESS9/discharge_quantity_mw",
+        "shape": [
+          96
+        ]
+      }
+    }
+  },
+  "day_p": {
+    "npz_key": "result/day_p",
+    "shape": [
+      96,
+      33
+    ]
+  },
+  "day_q": {
+    "npz_key": "result/day_q",
+    "shape": [
+      96,
+      33
+    ]
+  }
+}

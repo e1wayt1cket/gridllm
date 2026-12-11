@@ -1,0 +1,37 @@
+{
+  "fit": [
+    "2021-06-18",
+    "2021-10-14",
+    "2021-12-24",
+    "2021-10-22",
+    "2021-10-06",
+    "2022-11-27",
+    "2022-09-07",
+    "2021-11-16",
+    "2022-06-21",
+    "2022-11-18",
+    "2022-09-02",
+    "2021-07-02"
+  ],
+  "select": [
+    "2021-11-29",
+    "2022-12-14"
+  ],
+  "holdout": [
+    "2021-07-30",
+    "2021-07-27",
+    "2022-10-30",
+    "2021-07-21"
+  ],
+  "sha256_sorted": {
+    "fit": "f0c38dee700b6d9c62a7d8629e895a6fd3e533168e2bc22aa100d2d6ecaa6830",
+    "select": "bbeb2e9f4ab900a67b553836af5947b1bc39f3d8b9548d7a96adb4cc0b1c867a",
+    "holdout": "97e77f7d805d63887d9a01b14bedfb399c5ca04c2c475cefa6e86be6a1e9a2fd"
+  },
+  "disjoint": true,
+  "all_in_train_block": true,
+  "outside_validation": true,
+  "outside_test": true,
+  "outside_holiday": true,
+  "pool_dates": 90
+}

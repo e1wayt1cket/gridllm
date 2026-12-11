@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "reports\\withdrawal_diagnosis_2026-11-14\\LINEAR_CHECK_SPEC.md": "ac1c8aa52f8ba7ddd99dd0495e6a2023d9bd31a81035fdbf3cd7b1eba1da7d85",
+    "reports\\withdrawal_diagnosis_2026-11-14\\conflict_checks\\all_zero_quantity_snapshot\\conflict.ilp": "a92ffb1e4f5b18c8d3b1236702b6d9f142a30577651019fe61b2cb06ea996ad7",
+    "reports\\withdrawal_diagnosis_2026-11-14\\conflict_checks\\manifest.json": "4c48805b33a102286e9ef792e066f901f5b533c17d5415e3ec89ea1920799265",
+    "reports\\withdrawal_diagnosis_2026-11-14\\linear_certificate.py": "75f3fbe8af9f4b3ae02e76b81cfdcf1cac5787bf710b74dab72264484333d12d"
+  },
+  "outputs": {
+    "matrix.npz": "ae6c69f89f73042c4f47141054b50dec98b2957299255ccf8357a38b14b505d2",
+    "matrix_names.json": "6d8894320418c786c921acc6e194371407bae1b1bde8ba32bbb124e598f44072",
+    "result.json": "e761f71b1e56e479cbca5b00193021810aa4a97021bf884ba0c1825a0e372902"
+  }
+}

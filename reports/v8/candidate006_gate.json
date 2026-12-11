@@ -1,0 +1,16 @@
+{
+  "candidate": "V8_candidate_006",
+  "config_sha256": "a4725fb33e049bfe99efaf7208a20d133973ca5433971213b4adc7666577c8af",
+  "protocol_version": 8,
+  "checked_on": "2026-12-04",
+  "withdrawn": true,
+  "status": "WITHDRAWN_UNRUN",
+  "reason": "the set pinned an edit to src/training_contract_v7.py, which the sealed v7 code manifest freezes; that edit was reverted and the file restored to its sealed hash 1a0b6d49, so this set no longer matches the tree",
+  "never_finalised": true,
+  "never_run": true,
+  "archive": "reports/local_da_v8_2026-12-04/v8_candidate_006_manifests/",
+  "archive_sha256": "reports/local_da_v8_2026-12-04/v8_candidate_006_manifests_sha256.txt",
+  "superseded_by": "V8_candidate_007 (04ff0f8d)",
+  "gate_json": "reports/v8/candidate007_gate.json",
+  "record": "reports/audit_remediation_2026-11-15/REFREEZE_V8_007.md"
+}

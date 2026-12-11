@@ -1,0 +1,563 @@
+{
+  "bounds": [
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,0]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,1]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,2]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,3]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,4]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,5]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,6]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,7]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,8]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,9]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,10]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,11]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,12]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,13]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,14]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,15]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,16]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,18]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,19]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,20]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,25]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,26]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,27]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,28]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,29]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,30]"
+    },
+    {
+      "lower": 0.8649000000000001,
+      "upper": 1.1025,
+      "variable": "voltage_sq[0,31]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,1]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,2]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,3]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,4]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,5]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,6]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,7]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,8]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,9]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,10]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,11]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,12]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,13]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,14]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,15]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,16]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,17]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,18]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,19]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,20]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,21]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,22]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,23]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,24]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,25]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,26]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,27]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,28]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,29]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,30]"
+    },
+    {
+      "lower": 0.0,
+      "upper": null,
+      "variable": "current_sq[0,31]"
+    },
+    {
+      "lower": -2.5,
+      "upper": null,
+      "variable": "pcc_net_import[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.4,
+      "variable": "charge_ESS9[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.4,
+      "variable": "discharge_ESS9[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.4,
+      "variable": "charge_ESS14[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.4,
+      "variable": "discharge_ESS14[0]"
+    },
+    {
+      "lower": 0.16000000000000003,
+      "upper": 1.4400000000000002,
+      "variable": "energy_ESS14[0]"
+    },
+    {
+      "lower": 0.16000000000000003,
+      "upper": 1.4400000000000002,
+      "variable": "energy_ESS14[1]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.0,
+      "variable": "charge_ESS17[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.0,
+      "variable": "discharge_ESS17[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.4,
+      "variable": "charge_ESS27[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.4,
+      "variable": "discharge_ESS27[0]"
+    },
+    {
+      "lower": 0.16000000000000003,
+      "upper": 1.4400000000000002,
+      "variable": "energy_ESS27[0]"
+    },
+    {
+      "lower": 0.16000000000000003,
+      "upper": 1.4400000000000002,
+      "variable": "energy_ESS27[1]"
+    },
+    {
+      "lower": -0.33,
+      "upper": 0.33,
+      "variable": "reactive_PV21[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.06335135344762555,
+      "variable": "generation_PV23[0]"
+    },
+    {
+      "lower": -0.33,
+      "upper": 0.33,
+      "variable": "reactive_PV23[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.12120488737554179,
+      "variable": "generation_WIND30[0]"
+    },
+    {
+      "lower": -1.1,
+      "upper": 1.1,
+      "variable": "reactive_WIND30[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.0,
+      "variable": "generation_Q_ESS9[0]"
+    },
+    {
+      "lower": -0.44000000000000006,
+      "upper": 0.44000000000000006,
+      "variable": "reactive_Q_ESS9[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.0,
+      "variable": "generation_Q_ESS14[0]"
+    },
+    {
+      "lower": -0.44000000000000006,
+      "upper": 0.44000000000000006,
+      "variable": "reactive_Q_ESS14[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.0,
+      "variable": "generation_Q_ESS17[0]"
+    },
+    {
+      "lower": -0.44000000000000006,
+      "upper": 0.44000000000000006,
+      "variable": "reactive_Q_ESS17[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.0,
+      "variable": "generation_Q_ESS27[0]"
+    },
+    {
+      "lower": -0.44000000000000006,
+      "upper": 0.44000000000000006,
+      "variable": "reactive_Q_ESS27[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.0,
+      "variable": "generation_EXTERNAL33[0]"
+    },
+    {
+      "lower": 0.0,
+      "upper": 0.5,
+      "variable": "reactive_EXTERNAL33[0]"
+    }
+  ],
+  "iis_minimal": false,
+  "linear_constraints": [
+    "soc_relation_R3",
+    "soc_relation_R7",
+    "voltage_relation_R8",
+    "active_balance_0_0",
+    "active_balance_0_1",
+    "reactive_balance_0_1",
+    "active_balance_0_2",
+    "reactive_balance_0_2",
+    "active_balance_0_3",
+    "reactive_balance_0_3",
+    "active_balance_0_4",
+    "reactive_balance_0_4",
+    "active_balance_0_5",
+    "reactive_balance_0_5",
+    "active_balance_0_6",
+    "reactive_balance_0_6",
+    "active_balance_0_7",
+    "reactive_balance_0_7",
+    "active_balance_0_8",
+    "reactive_balance_0_8",
+    "active_balance_0_9",
+    "reactive_balance_0_9",
+    "active_balance_0_10",
+    "reactive_balance_0_10",
+    "active_balance_0_11",
+    "reactive_balance_0_11",
+    "active_balance_0_12",
+    "reactive_balance_0_12",
+    "active_balance_0_13",
+    "reactive_balance_0_13",
+    "active_balance_0_14",
+    "reactive_balance_0_14",
+    "active_balance_0_15",
+    "reactive_balance_0_15",
+    "active_balance_0_16",
+    "reactive_balance_0_16",
+    "active_balance_0_17",
+    "reactive_balance_0_17",
+    "active_balance_0_18",
+    "reactive_balance_0_18",
+    "active_balance_0_19",
+    "reactive_balance_0_19",
+    "reactive_balance_0_21",
+    "active_balance_0_22",
+    "reactive_balance_0_22",
+    "active_balance_0_23",
+    "reactive_balance_0_23",
+    "active_balance_0_24",
+    "reactive_balance_0_24",
+    "active_balance_0_25",
+    "reactive_balance_0_25",
+    "active_balance_0_26",
+    "reactive_balance_0_26",
+    "active_balance_0_27",
+    "reactive_balance_0_27",
+    "active_balance_0_28",
+    "reactive_balance_0_28",
+    "active_balance_0_29",
+    "reactive_balance_0_29",
+    "active_balance_0_30",
+    "reactive_balance_0_30",
+    "active_balance_0_31",
+    "reactive_balance_0_31",
+    "active_balance_0_32",
+    "reactive_balance_0_32",
+    "voltage_relation_R75",
+    "voltage_relation_R76",
+    "voltage_relation_R77",
+    "voltage_relation_R78",
+    "voltage_relation_R79",
+    "voltage_relation_R80",
+    "voltage_relation_R81",
+    "voltage_relation_R82",
+    "voltage_relation_R83",
+    "voltage_relation_R84",
+    "voltage_relation_R86",
+    "voltage_relation_R92",
+    "voltage_relation_R93",
+    "voltage_relation_R94",
+    "voltage_relation_R99",
+    "voltage_relation_R100",
+    "voltage_relation_R101",
+    "voltage_relation_R102",
+    "voltage_relation_R103",
+    "voltage_relation_R104",
+    "voltage_relation_R105"
+  ],
+  "original_period": 62,
+  "quadratic_constraints": [
+    "cone_0_1",
+    "cone_0_2",
+    "cone_0_3",
+    "cone_0_4",
+    "cone_0_6",
+    "cone_0_7",
+    "cone_0_8",
+    "cone_0_9",
+    "cone_0_10",
+    "cone_0_11",
+    "cone_0_12",
+    "cone_0_13",
+    "cone_0_14",
+    "cone_0_15",
+    "cone_0_16",
+    "cone_0_17",
+    "cone_0_18",
+    "cone_0_19",
+    "cone_0_20",
+    "cone_0_24",
+    "cone_0_25",
+    "cone_0_26",
+    "cone_0_27",
+    "cone_0_28",
+    "cone_0_29",
+    "cone_0_30",
+    "cone_0_31",
+    "inverter_circle_WIND30_0",
+    "inverter_circle_Q_ESS9_0",
+    "inverter_circle_Q_ESS14_0",
+    "inverter_circle_Q_ESS27_0"
+  ],
+  "time": "15:30"
+}

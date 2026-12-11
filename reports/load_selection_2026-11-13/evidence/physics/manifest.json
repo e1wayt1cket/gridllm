@@ -1,0 +1,101 @@
+{
+  "b0_static_reference": {
+    "active_load_mw": 3.715,
+    "balance_p_mw": -6.089573290068984e-14,
+    "balance_q_mvar": 3.749778265671466e-14,
+    "loss_mw": 0.2026771264559462,
+    "pcc_import_mw": 3.917677126455885,
+    "reactive_load_mvar": 2.3,
+    "v_max_pu": 1.0,
+    "v_min_pu": 0.9130904793610601
+  },
+  "day_summaries": [
+    {
+      "assumed_q_peak_mvar": 1.7733417365079367,
+      "converged_periods": 96,
+      "date": "2022-12-22",
+      "load_peak_mw": 3.7150003000000003,
+      "loss_energy_mwh": 3.8740260704149874,
+      "max_abs_balance_residual": 5.072775532966034e-12,
+      "minimum_voltage_bus_zero_based": 17,
+      "minimum_voltage_period": 49,
+      "pcc_peak_import_mw": 3.9895327384459733,
+      "primary_violating_bus_periods": 683,
+      "primary_violating_periods": 84,
+      "strict_violating_bus_periods": 1271,
+      "strict_violating_periods": 96,
+      "v_max_pu": 1.0,
+      "v_min_pu": 0.8318171529991822
+    },
+    {
+      "assumed_q_peak_mvar": 1.642930942857143,
+      "converged_periods": 96,
+      "date": "2022-12-18",
+      "load_peak_mw": 3.5402319,
+      "loss_energy_mwh": 3.204757996556008,
+      "max_abs_balance_residual": 7.59170504238682e-13,
+      "minimum_voltage_bus_zero_based": 17,
+      "minimum_voltage_period": 51,
+      "pcc_peak_import_mw": 3.7992586481709623,
+      "primary_violating_bus_periods": 678,
+      "primary_violating_periods": 87,
+      "strict_violating_bus_periods": 1102,
+      "strict_violating_periods": 96,
+      "v_max_pu": 1.0,
+      "v_min_pu": 0.8672639788342354
+    },
+    {
+      "assumed_q_peak_mvar": 1.9057580452380958,
+      "converged_periods": 96,
+      "date": "2022-12-25",
+      "load_peak_mw": 3.7338155000000004,
+      "loss_energy_mwh": 3.026482486067883,
+      "max_abs_balance_residual": 1.0832168495511496e-12,
+      "minimum_voltage_bus_zero_based": 17,
+      "minimum_voltage_period": 61,
+      "pcc_peak_import_mw": 3.953261175355749,
+      "primary_violating_bus_periods": 497,
+      "primary_violating_periods": 72,
+      "strict_violating_bus_periods": 1176,
+      "strict_violating_periods": 96,
+      "v_max_pu": 1.0,
+      "v_min_pu": 0.8808835412786524
+    }
+  ],
+  "der_or_storage_dispatched": false,
+  "inputs": {
+    "reports\\load_selection_2026-11-13\\PHYSICS_SPEC.md": "b1b46e847caf8e605609023216bac7edebedc524df37c1822df6ddf5940422d4",
+    "reports\\load_selection_2026-11-13\\evidence\\selection_extended\\bus_active_load_mw.npz": "49ea171ec4c11744473c28684f075862d5937ab038259b9c80c6354957dc6921",
+    "reports\\load_selection_2026-11-13\\evidence\\selection_extended\\manifest.json": "39bd63765c8016010562836ccbd5ac07d49b5218da1c5baedfc0cd23cd9a476b",
+    "reports\\load_selection_2026-11-13\\evidence\\verification_final.json": "83c8c5f6eee4e75f483e5f9400fe65e4135e1b3976aa0de0ef65b674e24981fb",
+    "reports\\load_selection_2026-11-13\\prototype\\run_physics.py": "715f9c50713a1081fb2e015c02942efa44f3f47aacf751918590e0930f5a2163"
+  },
+  "market_or_price_qualification": false,
+  "model": "Native pandapower case33bw, forced-service load only",
+  "network_parameters_modified": false,
+  "outputs": {
+    "ac_load_only_results.npz": "d6176bb01ef40eef823c39151c6608f3520c09f6ce393f0356d2e09275f6ca07",
+    "case33bw_original.json": "c56e514a8d09af8605c0d52635994842344b478e21ae670eefa8263688a463ef",
+    "day_summary.csv": "6ed74d9ff24423e981e55c0a6bd12d32f7da916863e6773430bf9e5cd9f195a0",
+    "original_buses.csv": "40a969aea8a52725a25280f89e8bd1237f001366132c14d0eb7dd80a3adff82a",
+    "original_lines.csv": "966d5577e1f110f5d4bd082a40d1d7a273003a8284c04278a5adaa7d9657d552",
+    "original_loads.csv": "9c2480c47e4b5d0481c12f7e417815cb8ed65f307ea3baf64f0663b37a753da5",
+    "progress.json": "23b5c30e653afe27bee9ba2254d9aa8bd9f42e08a5abc878397b97aabc6dbda6"
+  },
+  "packages": {
+    "gurobipy": "13.0.1",
+    "numpy": "1.26.4",
+    "pandapower": "2.14.1",
+    "pandas": "2.2.3",
+    "scipy": "1.13.1"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "power_flow_count": 289,
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "reactive_power": "Assumed bus-native Q0/P0 applied to mapped measured active power",
+  "real_reactive_power": false,
+  "slack_voltage_modified": false,
+  "thermal_congestion_conclusion": null,
+  "thermal_limits_qualified": false,
+  "verdict": "AC_DIAGNOSTIC_COMPLETE"
+}

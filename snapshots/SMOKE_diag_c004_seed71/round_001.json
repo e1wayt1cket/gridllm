@@ -1,0 +1,52 @@
+{
+  "round": 1,
+  "episode": 1,
+  "checkpoint": "C:\\Projects\\00_WorkSpace\\01_Projects\\MakerB\\runs\\SMOKE_diag_c004_seed71\\checkpoints\\step_00000024",
+  "validation": {
+    "metric": "fleet_day_payoff_cny",
+    "days": [
+      {
+        "pair_id": "2021-10-18|2025-10-11",
+        "status": "cleared",
+        "failure": "",
+        "G_policy": {
+          "ESS9": -45.678409541643504,
+          "ESS14": -59.919154044674315,
+          "ESS17": -45.18875483124148,
+          "ESS27": -43.46098604430864
+        },
+        "soc_min": {
+          "ESS9": 0.10000000000093039,
+          "ESS14": 0.10000000000058784,
+          "ESS17": 0.10000000000002333,
+          "ESS27": 0.1000000000016756
+        },
+        "soc_max": {
+          "ESS9": 0.5,
+          "ESS14": 0.5,
+          "ESS17": 0.5,
+          "ESS27": 0.5
+        },
+        "gap_solved_blocks": 24,
+        "price_retried_blocks": 0
+      }
+    ],
+    "aborted_days": 0,
+    "mean_fleet_payoff": -194.24730446186794,
+    "worst_case_mean_fleet_payoff": -194.24730446186794,
+    "median_fleet_payoff": -194.24730446186794,
+    "mean_payoff_by_unit": {
+      "ESS9": -45.678409541643504,
+      "ESS14": -59.919154044674315,
+      "ESS17": -45.18875483124148,
+      "ESS27": -43.46098604430864
+    },
+    "positive_days": 0,
+    "soc_min": 0.10000000000002333,
+    "soc_max": 0.5,
+    "round": 1,
+    "episode": 1,
+    "timestamp": "2026-12-03T12:35:59"
+  },
+  "timestamp": "2026-12-03T12:35:59"
+}

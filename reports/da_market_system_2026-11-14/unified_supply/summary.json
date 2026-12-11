@@ -1,0 +1,20 @@
+[
+  {
+    "capacity_mvar": 2.0,
+    "date": "2022-12-18",
+    "qualified": true,
+    "status": "OPTIMAL"
+  },
+  {
+    "capacity_mvar": 2.0,
+    "date": "2022-12-22",
+    "qualified": true,
+    "status": "OPTIMAL"
+  },
+  {
+    "capacity_mvar": 2.0,
+    "date": "2022-12-25",
+    "qualified": true,
+    "status": "OPTIMAL"
+  }
+]

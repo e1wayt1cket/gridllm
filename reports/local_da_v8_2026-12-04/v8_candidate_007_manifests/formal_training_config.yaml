@@ -1,0 +1,536 @@
+formal_training:
+  experiment_id: FORMAL_LOCAL_DA_V8_DIRECT
+  protocol_version: 8
+  accepted_candidate: V8_candidate_007
+  dataset: 'v3 candidate-day library: Jiangsu 2021-2022 bus load paired with 2025
+    day-ahead price dates'
+  split: reports\candidate_days_v3_2026-11-17\evidence\split.json
+  split_view: v3_candidate_library
+  split_seed: 20261117
+  trainer: src/train_local_da_direct.py
+  trainer_split: local_da_direct_v8
+  reward_mode: B
+  gamma: 1.0
+  fixed_scale: 100.0
+  terminal_soc:
+    mode: free
+    initial: 0.5
+    valuation: inventory_value at the day end
+  cycle_cost_cny_per_mwh: 100.0
+  clearing_engine: exact MIP dispatch with a binary charge/discharge disjunction,
+    fixed-direction conditional pricing
+  training_gap_tolerance: 0.01
+  training_window_seconds: 300.0
+  voltage_band_pu:
+  - 0.93
+  - 1.07
+  reactive_support: declared zero-active shunt asset at buses 17, 31, 32 carried by
+    the library day and by every training window
+  settlement: local day-ahead settlement ledger v8
+  observation:
+    name: v7_12d
+    version: 7
+    dimensions: 12
+  action:
+    name: storage_quote_direct_v8
+    version: 8
+    quote_map: storage_quote_v8
+    dimensions_per_unit: 4
+    quote_order:
+    - charge_price
+    - charge_quantity
+    - discharge_price
+    - discharge_quantity
+    bounds:
+      charge_price:
+      - 0.0
+      - 1500.0
+      charge_quantity:
+      - 0.0
+      - 0.4
+      discharge_price:
+      - 0.0
+      - 1500.0
+      discharge_quantity:
+      - 0.0
+      - 0.4
+    truthful:
+      charge_price: 0.0
+      charge_quantity: 0.4
+      discharge_price: 0.0
+      discharge_quantity: 0.4
+    ess_order:
+    - ESS9
+    - ESS14
+    - ESS17
+    - ESS27
+  gate:
+    per_unit: 2
+    total: 8
+    estimator: straight_through_bernoulli
+    temperature_start: 4.0
+    temperature_end: 1.0
+    warmup_episodes: 106
+    evaluation_temperature: 1.0
+    logit_bound: 4.0
+  networks:
+    actor: 256-128-4
+    critic: centralized twin 256-256 no dropout
+  optimizer:
+    name: Adam
+    tau: 0.005
+    policy_delay: 2
+    batch_size: 256
+    buffer_capacity: 100000
+    start_steps: 96
+    actor_weight_decay: 1.0e-05
+    calibration_interval: 8
+    actor_lr: 0.0001
+    critic_lr: 0.0003
+  anchor:
+    weight: 0.0
+    form: 'disabled: the direct protocol has no anchor term'
+    calibrated_by: 'not applicable: the direct protocol has no anchor'
+    selection_rule: largest weight that keeps the probed quote spread within 30% of
+      the no-penalty row, quotes at least 0.20 MW on average, and claims at most half
+      the economic gradient
+    note: disabled; the direct actor learns only the settled payoff
+  hinge:
+    advantage_hinge_delta: 0.0
+    twin_gap_weight: 0.0
+    floor: 'not applicable: the direct protocol has no advantage hinge'
+  sampler:
+    uniform_fraction: 0.5
+    beta: 0.5
+    max_upweight: 5.0
+  exploration:
+    epsilon_start: 0.2
+    epsilon_end: 0.05
+    decay_episodes: 159
+    charge_scale: 0.5
+    high_fraction: 0.5
+  target:
+    policy_noise: 0.1
+    noise_clip: 0.3
+  episode:
+    blocks: 24
+    commit_periods: 4
+    lookahead_periods: 16
+    roll_horizon: 20
+    probe_block: 11
+  budget:
+    seeds:
+    - 11
+    - 23
+    minimum_rounds: 12
+    exposures_per_day_min: 12
+    exposures_per_day_max: 15
+    episodes_per_seed_min: 1080
+    episodes_per_seed_max: 1350
+    block_steps_per_seed_min: 25920
+    block_steps_per_seed_max: 32400
+    critic_updates_per_block: 1
+    actor_updates_every_blocks: 2
+    block_steps_effective_floor: 21600
+  wall_clock:
+    hours_per_seed_min: 12.0
+    hours_per_seed_max: 18.0
+    status: recorded for the reader; not a gate
+    source: reports/local_da_v7_2026-11-18/RESULTS.md latency table at roll horizon
+      20
+    hard_block_seconds: 300
+    hard_block_note: a block that reaches the solver limit spends it; the projection
+      is the typical block rate and does not bound a day whose blocks all bind
+  validation:
+    passes: after each full pass over the 90 training days
+    metric: mean fleet delta G over the 18 validation days (settlement, not reward)
+    best_checkpoint: 'highest worst-case block mean fleet delta G: the cleared-day
+      mean with every aborted day carried at that round''s own worst cleared delta,
+      over the full 18-day block'
+    resume_checkpoint: every round
+    final_checkpoint: end of budget or early stop
+    early_stop_patience: 3
+  compatibility:
+    supersedes: reports/v2_cy_jn_2025/formal_training_v6
+    reward_scale: fixed_scale 100, unchanged from v4 to v7
+    checkpoints: 'v7 runs refuse to load a checkpoint from any earlier protocol: the
+      observation name, the quote box and the clearing market all differ, so an earlier
+      checkpoint does not describe a v7 policy'
+  boundaries:
+    train_only_in_replay: true
+    validation_not_in_replay: true
+    test_evaluated: false
+    holiday_evaluated: false
+    h2_opened: true
+    h2_use: 'price-date adaptation only: the 40 unpaired 2025 price dates the H2 definition
+      enumerates also entered training, so no result supports joint source-load generalisation'
+    test_label: LEGACY_SEEN_TEST
+    independent_generalisation_claim: false
+  claims:
+    allowed: limited price-date adaptation on 40 unpaired 2025 price dates with historical
+      load scenarios, under this frozen protocol
+    not_allowed: a joint source-load generalisation claim or any independent generalisation
+      claim
+    gap_accepted_payoffs: a training payoff may be read off an incumbent inside training_gap_tolerance
+      and is then known only to that gap; no settlement payment and no audit price
+      was read off an uncertified incumbent
+  code:
+    candidate: V8_candidate_007
+    source_sha256:
+      rl_da_env_v8.py: ce45af3ed77f0ebf2133d0038fdf8fcc063e6fd91071d3cc709b8419a9142037
+      rl_da_gate_v8.py: d77b5ca9865c14ac503035da7d4612d9cfe4f02344e300cd46300c544ffe1d62
+      train_local_da_v8.py: 2b1c55dedc0f9e5c373c9271ce41cd1953a13f165178a7c132b2cfa2af0f03f2
+      rl_da_env_direct.py: e0b85fc0403c29b4379223ca5252228818b8121f7ef8846cf6c06ff2dba7d977
+      rl_da_direct.py: 46f26389e7699a6cd9db42a955bd3e0a4181893f30e9edd583569bd91910ab8d
+      rl_spec_direct.py: aa58c4d08c6d9cdadf473886baca00b07fa4f07a43b3a51516e688e60fb1435c
+      train_local_da_direct.py: 5a85400de44a665269c71e61957653bafb36b18ba741e62ae6595757e8492400
+      direct_tensorboard.py: 622f2499d839dbeb6b3307fe089820e1eff2c15df6f5d37e23aa9755d8273d8d
+      da_quote_map_v8.py: 057c3bbcf0f7512b5f700213b091b8a27ca00662d69d7ea676b1b133b3c9414a
+      rl_spec_v8.py: 49d89e3a6f3c2e776a31ff6fddc1507dd353b7f71c6535edef9286d7f2f0f3a9
+      local_da_days_v8.py: 2b5c08b4c407c49a71d545481b5ad6e24f22549e36424150f20766649728000d
+      local_da_settlement_v8.py: 37389199d17bbc5d6e959e45a7c5cfad746479a500d29fbea9326e755af2dd21
+      local_da_benchmark_v8.py: 48d239790e29e9a564348b83b5587d760b758f53d5ed2b7f40f672479d71686e
+      calibrate_dev_penalty_v8.py: 143f56e6887a3995d761ad106c7228fde370c94544f1a04046548ca69eb2dcb9
+      local_da_price_certification.py: 0175b281084e9707973f5a9beadb144ef1be16721b9a4ad16c08e0b11644577b
+      audit_run.py: d7e247b2afc38d239876568743915366206c1acdd418f4e5446dc0f318a44c3f
+      formal_training_v8.py: 8df97783fe14005e42589d8d64bb8decfb565fdf926ea11fe43b8d24dfe8c62f
+      make_formal_training_manifests_v8.py: d2d295f4c83ae1cf4985ba4a12f9a575a71b3727e5d5bd7a575085f43ab90b6b
+      run_formal_training_v8.py: d8d664b7b0125aa7f5fade76adcf2d1c3f643b7d84f8b8d0a4ac60d8ea97c474
+      rl_da_env.py: 22e9ca1580e64f5a39dc2ab10683fadcfb772b9d1c49fbc1b41134163107ebc4
+      rl_da_gate.py: 334938afcca5684e9e2ad3ca319562d4129c93776466c9e790fa9919af32d99a
+      rl_da_gate_v7.py: eadf2641b4bad3ee6ac91bc43a9b3314a0b7fe22ce8095583a3bab0580f96c36
+      da_quote_map.py: 821d7a3052b77d3884569c69a277fa36781f6ea13e964b2b6f5b2c2816980358
+      da_quote_map_v5.py: 5504d07d6adbb964f7239130b7939c0fe8d8e54aed65b82a444707a59b4b0bf0
+      rl_spec.py: ef686b7692b9306b3d32f0340a74121f315327aa44f8ab1974303164b857c3c1
+      rl_spec_v7.py: 3f87dcfe7d61b1edd8f3e086e8b9200ea8a10c1c5e8e7fdcb0b4b023a10b31fd
+      rl_env.py: 5b1567060b8a3d21e6693617fedd9aa6b6620d35ff19b0d5e872325987149deb
+      rl_td3.py: e795cbc455be5a171ca764589470ab86615f93b12e575e1ab16cdce2defe3e75
+      rl_bidding.py: a697e5f42b92a86c860154f222a0556697fd64374c0c65cefa9c03d6f54b940c
+      rl_b_c2_gate.py: f4a16326db621a2cfd340aa7ddecb7eebd0283c17df1cd27707a697eac85dea7
+      truthful_gate_actor_adapter.py: c1878a288449ca2cf272e1fb34378e0f694d44028300b8d506bed1ff8e1a013b
+      da_replay.py: 9ee8fe0eec1356fccb1762b97ddc8a43b5c3adcc071687d31b7c0a57ef06bb53
+      c2_reward.py: 81a25150b112f83b6bdcda99397a6b55e3329d97da282c8e6ed07e1e2ce5756c
+      daily_reward_b.py: c3467ddce0a0c568977b385fee2319ccc6b1445a4c79522abfcce40c1b613541
+      price_forecaster.py: 99be0f321478c5f1ead5e189f799642a4f6ff3555fe1c6454f3e994afa4e17a4
+      participant_payoff.py: 2051aa59f743239e4b2db200e25686825897eb8ee6f5e65362ab2c989dc1078d
+      money.py: de58573dc07ac60b4049cb7851c9c7c137d2abc65d67f4f4952f1ee31ed19a12
+      local_da_days.py: a09586beca841531ef6cfbbd3e4fe384b32c23e222d410b1e41bf77c97bf7b33
+      local_da_contracts.py: a3edb80ad88f850f1df67f139d491aa5d7ad52572895a21c27cb0bf6a4b6ef73
+      local_da_clearing.py: e2d85c2e95dfb4b7c00dc5d9402c09a5f77cac6bf83cfd39293bdcffed208c54
+      local_da_operating.py: 432fbed7a4b1ad58080fb2104d5f21f25d9683b96c33f33114475e8819776cce
+      local_da_accounting.py: 6d423cc90e393b2f969853ad1028ef32bd51e236c1d908942c9f06b272e0d1e7
+      local_da_audit.py: 73412c1424bf5a3288c9dfe94fd7f75cc2f32f3c7d9511640f369c5587282ff3
+      run_local_da.py: 2f26325dc7bb8aaa21c5dafc618c86a72bf51adf3e00ae6670a24a3aa929440c
+      checkpoint_writer_v2.py: bac5c3c909d38f37d86c12929bb83580ce2f9d60412ceae31a5b2587b21cfd90
+      checkpoint_loader_v2.py: 23726dca7f3e7dd8fd218965988360d9c55fcf6f08f6e0def59a7f2841810cbe
+      validate_checkpoint_schema.py: 78893c7cd88c87810843748e2ac1cedd5ed0a35f26595db04420efd70628da2f
+      training_contract.py: db4bda665106ff1fad9ee50fb2e31e1510b63ac3d7f1d2792ff4501bbd3c1fe4
+      training_contract_v7.py: 1a0b6d49774d3c7deb1a97051be4c0a40fda21a171819831d8501629c8f9d99d
+      run_formal_training.py: d98e5733f757189159ab5dcb3f14990ef074cc13f58cc30d2252b750478409d1
+      make_formal_training_manifests.py: 7f8d3ea75a78c79661c0d91d69d522c373f42cb811c8eda8592732099b43bd21
+    git:
+      revision: b452115
+      dirty: true
+      dirty_paths:
+      - claude/hooks/protect_frozen.py
+      - .claude/rules/data_governance.md
+      - .claude/rules/model_constraints.md
+      - .claude/rules/training_contract.md
+      - CLAUDE.md
+      - docs/2026-09-18-matd3-smoke.md
+      - docs/2026-09-20-external-wholesale-price.md
+      - ACADEMIC_AUDIT.md -> docs/archive/ACADEMIC_AUDIT.md
+      - TYPICAL_DAY_BASELINE_REVIEW.md -> docs/archive/TYPICAL_DAY_BASELINE_REVIEW.md
+      - TYPICAL_DAY_CONSOLIDATION_HANDOFF.md -> docs/archive/TYPICAL_DAY_CONSOLIDATION_HANDOFF.md
+      - TYPICAL_DAY_PHYSICAL_BASELINE.md -> docs/archive/TYPICAL_DAY_PHYSICAL_BASELINE.md
+      - docs/project_context/09_CURRENT_STATE.md
+      - docs/project_context/10_DECISION_LOG.md
+      - docs/project_context/11_OPEN_ISSUES.md
+      - reports/v2_cy_jn_2025/formal_training_v7/formal_training_code_manifest.json
+      - reports/v2_cy_jn_2025/formal_training_v7/formal_training_config.yaml
+      - reports/v2_cy_jn_2025/formal_training_v7/formal_training_manifest.json
+      - reports/v2_cy_jn_2025/formal_training_v7/manifest_generation.json
+      - reports/v2_cy_jn_2025/formal_training_v7/pretraining_validation_results.json
+      - scripts/finalize_run.ps1
+      - scripts/launch_seed.ps1
+      - scripts/preflight.ps1
+      - src/audit_run.py
+      - src/calibrate_dev_penalty_v7.py
+      - src/grid.py
+      - src/local_da_accounting.py
+      - src/local_da_audit.py
+      - src/local_da_clearing.py
+      - src/make_formal_training_manifests.py
+      - src/rl_da_direct.py
+      - src/rl_da_env.py
+      - src/rl_da_gate.py
+      - src/rl_da_gate_v7.py
+      - src/rl_spec_v7.py
+      - src/smoke_local_da_v7.py
+      - src/train_local_da_direct.py
+      - src/train_local_da_v7.py
+      - tests/test_direct_tensorboard.py
+      - tests/test_local_da_env_v7.py
+      - tests/test_local_da_env_v7_probe.py
+      - tests/test_local_da_market.py
+      - tests/test_rl_da_gate_v7.py
+      - tests/test_scenario_scale.py
+      - tests/test_smoke_local_da_v7.py
+      - tools/audit_local_da_v7.py
+      - tools/check_checkpoint_obs.py
+      - tools/demo_snapshot.py
+      - tools/make_pretraining_validation_v7.py
+      - .agents/
+      - .codex/
+      - config/independent_da.json
+      - data/processed/industry_meter_bus_map_v2.csv
+      - docs/2026-11-13-ieee33-load-mapping-proposal.md
+      - docs/2026-11-13-local-da-market-integrated-plan.md
+      - docs/2026-11-13-multi-user-load-revision.md
+      - docs/2026-11-15-old-engine-rule-alignment-plan.md
+      - docs/2026-11-25-truthful-headroom.md
+      - docs/2026-11-25-v7-handoff.md
+      - docs/archive/README.md
+      - reports/2026-11-14-two-week-briefing.md
+      - reports/PROTOTYPE_INDEX.md
+      - reports/audit_remediation_2026-11-15/REFREEZE_V7_006.md
+      - reports/audit_remediation_2026-11-15/REFREEZE_V7_007.md
+      - reports/audit_remediation_2026-11-15/REFREEZE_V7_008.md
+      - reports/audit_remediation_2026-11-15/REFREEZE_V7_009.md
+      - reports/audit_remediation_2026-11-15/REFREEZE_V8.md
+      - reports/audit_remediation_2026-11-15/REFREEZE_V8_005.md
+      - reports/audit_remediation_2026-11-15/REFREEZE_V8_006.md
+      - reports/audit_remediation_2026-11-15/SUPERSEDE_V7.md
+      - reports/audit_remediation_2026-11-15/V8_GO_DIRECT.md
+      - reports/candidate_days_2026-11-16/
+      - reports/candidate_days_clearing_2026-11-16/
+      - reports/candidate_days_v3_2026-11-17/source_pool/
+      - reports/candidate_days_v3_clear_tol_2026-11-18/
+      - reports/candidate_q050_2026-11-13/
+      - reports/da_market_system_2026-11-14/
+      - reports/full_project_audit_2026-11-15/
+      - reports/historical_mapping_da_2026-11-13/
+      - reports/load_selection_2026-11-13/
+      - reports/local_da_clearing_2026-11-13/
+      - reports/local_da_v7_2026-11-20/
+      - reports/local_da_v7_2026-11-23/
+      - reports/local_da_v7_2026-11-24/
+      - reports/local_da_v7_2026-11-25/
+      - reports/local_da_v8_2026-12-02/
+      - reports/local_da_v8_2026-12-03/
+      - reports/local_da_v8_2026-12-04/
+      - reports/market_mechanism_audit/M1D_local_da_market_2026-11-12/
+      - reports/market_mechanism_audit/M1E_local_market_robustness_2026-11-13/
+      - reports/market_mechanism_audit/M2_current_mechanism_diagnosis.md
+      - reports/market_mechanism_audit/M2_current_mechanism_diagnosis_2026-11-25/
+      - reports/market_mechanism_audit/M3_bid_cap_sensitivity.md
+      - reports/market_mechanism_audit/M3_bid_cap_sensitivity_2026-11-25/
+      - reports/multi_user_load_2026-11-13/
+      - reports/physical_infeasibility_2026-11-13/
+      - reports/v2_cy_jn_2025/formal_training_v8_staging/
+      - reports/v8/D_direct_matd3_design.md
+      - reports/v8/M4_model_fidelity.md
+      - reports/v8/M5C2_handoff.md
+      - reports/v8/M5C3_fold_b.md
+      - reports/v8/M5C3_proven_gap.md
+      - reports/v8/M5C4_train_fitted_level.md
+      - reports/v8/M5C5_train_baseline_check.md
+      - reports/v8/M5_benchmark_v2.md
+      - reports/v8/M6_action_space.md
+      - reports/v8/M7_D4_decision.md
+      - reports/v8/M7_algorithm_design.md
+      - reports/v8/M8_phase4_execution.md
+      - reports/v8/M8_phase4_implementation_plan.md
+      - reports/v8/M8_phase4b_acceptance.md
+      - reports/v8/M9A_paired_dataset_audit.md
+      - reports/v8/M9A_plus_plus_profit_bound_audit.md
+      - reports/v8/M9A_plus_solver_precision_audit.md
+      - reports/v8/M9C_stage_a_audit.md
+      - reports/v8/M9C_stage_a_execution_note.md
+      - reports/v8/M9C_stage_b_application.md
+      - reports/v8/M9C_stage_b_audit.md
+      - reports/v8/M9C_threshold_time_basis.md
+      - reports/v8/P0_remediation_2026-12-03.md
+      - reports/v8/P1_real_market_regression.md
+      - reports/v8/P1_regression_cases.json
+      - reports/v8/_dates6_part0.txt
+      - reports/v8/_dates6_part1.txt
+      - reports/v8/_dates6_part2.txt
+      - reports/v8/_dates6_part3.txt
+      - reports/v8/_dates6_part4.txt
+      - reports/v8/_dates6_part5.txt
+      - reports/v8/_dates_part0.txt
+      - reports/v8/_dates_part1.txt
+      - reports/v8/_dates_part2.txt
+      - reports/v8/_dates_part3.txt
+      - reports/v8/_dates_part4.txt
+      - reports/v8/_dates_part5.txt
+      - reports/v8/calibration/
+      - reports/v8/calibration_run.err
+      - reports/v8/calibration_run.json
+      - reports/v8/candidate004_freeze_report.md
+      - reports/v8/candidate004_gate.json
+      - reports/v8/candidate004_gate_check.json
+      - reports/v8/candidate006_gate.json
+      - reports/v8/charge_leg_full_day.err
+      - reports/v8/charge_leg_full_day.json
+      - reports/v8/critic_diagnostic/
+      - reports/v8/direct_day_ledger.json
+      - reports/v8/direct_pairs_plumbing.json
+      - reports/v8/direct_update_gate.json
+      - reports/v8/execution_accounting_policy.md
+      - reports/v8/m9a/
+      - reports/v8/m9a_plus/
+      - reports/v8/m9a_plus_plus/
+      - reports/v8/m9c_stage_a/
+      - reports/v8/m9c_stage_b/
+      - reports/v8/m9c_stage_b_smoke/
+      - reports/v8/m9c_stage_b_smoke_final/
+      - reports/v8/m9c_stage_b_smoke_final2/
+      - reports/v8/prototype/m5c2_failure_probe.py
+      - reports/v8/prototype/m5c2_scan.py
+      - reports/v8/prototype/m5c3_merge_scan.py
+      - reports/v8/prototype/m5c3_optimize_1d.py
+      - reports/v8/prototype/m5c3_proven_gap.py
+      - reports/v8/prototype/measure_m4.py
+      - reports/v8/prototype/measure_m5.py
+      - reports/v8/qualification_certified/
+      - reports/v8/qualification_parts/
+      - reports/v8/qualification_probe/
+      - reports/v8/qualification_report.md
+      - reports/v8/qualification_summary.json
+      - reports/v8/quote_diagnostics_smoke.json
+      - reports/v8/settle_day_callgraph_audit.md
+      - reports/withdrawal_diagnosis_2026-11-14/
+      - reports/workspace_occupancy_2026-11-17.md
+      - runs_min_c008_seed71.out
+      - runs_min_c009_seed71.out
+      - scripts/scan_train90.ps1
+      - snapshots/CHECK_direct_updates_seed72/
+      - snapshots/FORMAL_1e8b9f3b_seed11/
+      - snapshots/FORMAL_c7fe0c8a_seed11/
+      - snapshots/MIN_local_da_v7_c006_seed71b/
+      - snapshots/MIN_local_da_v7_c007_seed71/
+      - snapshots/MIN_local_da_v7_c008_seed71/
+      - snapshots/MIN_local_da_v7_c009_seed71/
+      - snapshots/SMOKE_diag_c003_seed71/
+      - snapshots/SMOKE_diag_c004_seed71/
+      - snapshots/SMOKE_diag_seed71/
+      - snapshots/SMOKE_direct2_seed71/
+      - snapshots/SMOKE_direct3_seed71/
+      - snapshots/SMOKE_direct4_seed71/
+      - snapshots/SMOKE_direct_seed71/
+      - snapshots/SMOKE_local_da_v7_bundle/
+      - snapshots/SMOKE_local_da_v7_c005/
+      - snapshots/SMOKE_local_da_v7_round/
+      - src/calibrate_dev_penalty_v8.py
+      - src/da_quote_map_v8.py
+      - src/formal_training_v8.py
+      - src/local_da_benchmark_v8.py
+      - src/local_da_price_certification.py
+      - src/local_da_settlement_v8.py
+      - src/make_formal_training_manifests_v8.py
+      - src/rl_da_env_direct.py
+      - src/rl_da_env_v8.py
+      - src/rl_da_gate_v8.py
+      - src/rl_spec_direct.py
+      - src/rl_spec_v8.py
+      - src/run_formal_training_v8.py
+      - src/train_local_da_v8.py
+      - tests/test_audit_run_v8.py
+      - tests/test_calibrate_dev_penalty_v8.py
+      - tests/test_da_quote_map_v8.py
+      - tests/test_diagnose_critic_quotes_v8.py
+      - tests/test_formal_training_v8.py
+      - tests/test_local_da_benchmark_v8.py
+      - tests/test_local_da_settlement_v8.py
+      - tests/test_local_da_v7_training.py
+      - tests/test_m5c2_failure_probe.py
+      - tests/test_m5c2_scan.py
+      - tests/test_m5c3.py
+      - tests/test_m9a_audit.py
+      - tests/test_m9a_plus_audit.py
+      - tests/test_m9a_plus_plus_bounds.py
+      - tests/test_m9c_stage_a.py
+      - tests/test_m9c_stage_b.py
+      - tests/test_price_certification_v8.py
+      - tests/test_reward_separation_v8.py
+      - tests/test_rl_da_direct.py
+      - tests/test_rl_da_env_direct.py
+      - tests/test_rl_da_env_v8.py
+      - tests/test_rl_da_gate_v8.py
+      - tests/test_rl_spec_v8.py
+      - tests/test_settlement_callgraph.py
+      - tmp/p0_directions_probe.py
+      - tmp/refreeze_v5/src/
+      - tools/audit_m9c_stage_a.py
+      - tools/audit_m9c_stage_b.py
+      - tools/audit_paired_clears_m9a.py
+      - tools/audit_profit_bounds_m9a_pp.py
+      - tools/audit_reward_separation_v8.py
+      - tools/audit_solver_precision_m9a_plus.py
+      - tools/check_direct_day_ledger.py
+      - tools/check_direct_update_path.py
+      - tools/diagnose_critic_quotes_v8.py
+      - tools/eval_direct_pairs.py
+      - tools/make_pretraining_validation_v8.py
+      - tools/measure_charge_leg_v8.py
+      - tools/p1_real_market_regression.py
+      - tools/qualify_days_batched.py
+      - tools/qualify_days_certified.py
+      - tools/run_candidate_q050.py
+      - tools/run_da_market.py
+      - tools/summarize_qualification.py
+      - tools/summarize_quote_diagnostics.py
+      - '"v8\351\224\233\345\235\2041e8b9f3b`\351\224\233\345\256\215V8_candidate_003`\351\224\233\345\244\213\346\247\270\350\244\260\346\222\263\345\242\240\351\215\227\345\277\232\356\206\205\351\224\233\345\261\275\345\207\241"'
+  data:
+    counts:
+      holiday: 10
+      test: 18
+      train: 90
+      validation: 18
+    legacy_seen_test_pairs:
+    - 2021-09-02|2025-09-15
+    - 2021-09-11|2025-09-16
+    - 2021-09-16|2025-09-17
+    - 2021-09-19|2025-09-19
+    - 2021-09-20|2025-09-20
+    - 2021-09-23|2025-09-21
+    - 2021-09-30|2025-09-22
+    - 2021-10-01|2025-10-01
+    - 2021-10-02|2025-10-02
+    - 2021-10-03|2025-10-03
+    - 2021-10-04|2025-10-04
+    - 2021-10-05|2025-10-05
+    - 2021-12-10|2025-12-07
+    - 2021-12-27|2025-12-15
+    - 2022-10-01|2025-10-17
+    - 2022-10-02|2025-10-18
+    - 2022-10-03|2025-10-19
+    - 2022-10-04|2025-10-20
+    - 2022-10-05|2025-10-21
+    - 2022-10-07|2025-10-22
+    - 2022-12-06|2025-12-18
+    - 2022-12-10|2025-12-19
+    - 2022-12-15|2025-12-22
+    - 2022-12-16|2025-12-23
+    - 2022-12-18|2025-12-24
+    - 2022-12-20|2025-12-25
+    - 2022-12-30|2025-12-30
+    - 2022-12-31|2025-12-31
+    h2_price_dates_used: 40
+    input_sha256:
+      manifest.json: 07b9fdf920e6916ec39f35109626c3dceccd5251c9c4cbbe6478ffe849dffc11
+      split.json: 582a4a22380073f4b1dd5c8ed20791311398b7521f487078615e0617a91edf38
+      bus_active_load_mw.npz: f5a6fddf538928db62b208da47745b26ba1476fb7ae8736ae11f149bd1591897
+      bus_reactive_load_mvar.npz: 8ff8bd5ed8687aa0c8d3a3ee34e810f063da94479877535d2ef9001b5927b365
+      price_curves.npz: 316595de0e5e4a01fcf0f1637d6bd12f97dbc7d435b1c12377362bdd5a9b73e1
+      holdout_manifest.json: 3cf3ec2af241ebc3895d0a63929a02cb2f4c6028a0757c2a4c610ce0b1989c29
+  reward_reference:
+    name: settled_day_payoff
+    role: actor and critics learn the day's settled payoff; no reference clear, no
+      differential reward, no anchor and no hinge
+    kpi: counterfactual_eval paired day clear; a training payoff never replaces it
+  clearing_bid_band_cny_mwh:
+  - 0.0
+  - 1500.0

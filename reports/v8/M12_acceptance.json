@@ -1,0 +1,188 @@
+{
+  "milestone": "M12",
+  "date": "2026-12-10",
+  "run": "runs/M12_trial_seed101b",
+  "scope": "short trial under settlement_v1; not a formal launch; candidate not finalised",
+  "pre_training_checks": [
+    {
+      "check": "reward_version is settlement_v1",
+      "result": "PASS",
+      "evidence": "run_manifest.json reward_version and payoff_basis"
+    },
+    {
+      "check": "new actor and critic from scratch",
+      "result": "PASS",
+      "evidence": "fresh run id M12_trial_seed101b; run_manifest.json resume.resumed = false"
+    },
+    {
+      "check": "new replay buffer instance",
+      "result": "PASS",
+      "evidence": "run_manifest.json resume.resumed = false; buffer writes begin at episode 1"
+    },
+    {
+      "check": "no old replay buffer loaded",
+      "result": "PASS",
+      "evidence": "run_manifest.json resume.resumed = false; no load call"
+    },
+    {
+      "check": "no old critic loaded",
+      "result": "PASS",
+      "evidence": "run_manifest.json resume.resumed = false; no load call"
+    },
+    {
+      "check": "replay writes env.block_settlement only",
+      "result": "PASS",
+      "evidence": "rl_da_direct.train_day replaces the collected payoff with env.block_settlement; ledger identity max 1.7e-13 in M12_training_metrics.csv"
+    },
+    {
+      "check": "validation and best checkpoint use fleet_day_settlement_cny",
+      "result": "PASS",
+      "evidence": "run_manifest.json selection_metric; eval_history.json metric"
+    },
+    {
+      "check": "price certification, physical audit and AC replay enabled",
+      "result": "PASS",
+      "evidence": "aborts occur at these stages: 1 price, 2 physical in training; 6 price, 5 physical in checkpoint validation"
+    },
+    {
+      "check": "failed windows produce no normal reward and no replay write",
+      "result": "PASS",
+      "evidence": "5 aborted training episodes have empty payoffs and buffer_writes 0; total writes 360 = 15 cleared days x 24"
+    },
+    {
+      "check": "code, config and data dates traceable",
+      "result": "PASS",
+      "evidence": "code_revision b452115, config_sha256 12ebb7bc..., pair_id per episode, train_days 10 and validation_days 18 in run_manifest.json"
+    }
+  ],
+  "training": {
+    "seed": 101,
+    "rounds": 2,
+    "episodes": 20,
+    "train_days": 10,
+    "validation_days": 18,
+    "nominal_windows": 480,
+    "effective_windows": 380,
+    "effective_periods": 1520,
+    "replay_writes": 360,
+    "aborts": {
+      "clearing": 2,
+      "price_certification": 1,
+      "physical_audit": 2,
+      "ac_replay": 0
+    },
+    "gradient_updates": 105,
+    "first_update_episode": 13,
+    "episode_seconds_mean": 148.9,
+    "clearing_seconds_mean": 148.6,
+    "elapsed_seconds": 7759,
+    "best_round": 2,
+    "best_checkpoint": "runs/M12_trial_seed101b/best/checkpoints/step_00000380",
+    "final_checkpoint": "runs/M12_trial_seed101b/final/checkpoints/step_00000380"
+  },
+  "reward_checks": {
+    "ledger_identity_max_cny": 1.7e-13,
+    "raw_lmp_in_reward": false,
+    "degradation_counted_once": true,
+    "terminal_inventory_counted_once": true,
+    "failed_windows_written": 0
+  },
+  "policy_checks": {
+    "executed_quotes_outside_band": 0,
+    "raw_price_range_cny_per_mwh": [0.0, 411.39],
+    "raw_quantity_entries_outside_box": 1726,
+    "simultaneous_charge_discharge_periods": 0,
+    "cleared_window_physical_violations": 0,
+    "equivalent_cycles_mean": 0.217,
+    "inactive_unit_days": "ESS9 and ESS27 settle at exactly zero on 5 of 7 cleared days"
+  },
+  "validation": {
+    "days": 18,
+    "scarcity_days": [],
+    "arms": {
+      "truthful": {
+        "days_cleared": 13,
+        "mean_cny": -205.89198119764794,
+        "median_cny": -185.35346487146404,
+        "positive_days": 1
+      },
+      "fixed_375": {
+        "days_cleared": 13,
+        "mean_cny": -363.78119969343413,
+        "median_cny": -309.55038714606405,
+        "positive_days": 3
+      },
+      "checkpoint": {
+        "days_cleared": 7,
+        "mean_cny": 43.059744271798344,
+        "median_cny": -42.890332202611546,
+        "positive_days": 2
+      }
+    },
+    "paired": {
+      "checkpoint_minus_truthful": {
+        "n": 6,
+        "mean_cny": 74.05536172015199,
+        "median_cny": 117.33992900226843,
+        "min_cny": -211.15098078965082,
+        "max_cny": 235.7979743862158,
+        "std_cny": 165.68339575038416,
+        "positive": 4
+      },
+      "checkpoint_minus_fixed_375": {
+        "n": 6,
+        "mean_cny": 298.78062737689146,
+        "median_cny": 425.33680144220205,
+        "min_cny": -222.55273842007395,
+        "max_cny": 821.432046004812,
+        "std_cny": 409.55992577532936,
+        "positive": 4
+      },
+      "truthful_minus_fixed_375": {
+        "n": 9,
+        "mean_cny": 219.7398050341197,
+        "median_cny": 284.3442204695999,
+        "positive": 5
+      }
+    },
+    "accreditation_differences": {
+      "truthful_vs_fixed_375": 8,
+      "truthful_vs_checkpoint": 8,
+      "fixed_375_vs_checkpoint": 8
+    }
+  },
+  "verdicts": [
+    {
+      "claim": "training pipeline runs end to end with fresh weights and buffer",
+      "verdict": "TRAINING_PIPELINE_PASS",
+      "evidence": "20 episodes, 2 rounds, best and final checkpoints, 18-day validation"
+    },
+    {
+      "claim": "reward equals the settled day ledger and only cleared windows are written",
+      "verdict": "REWARD_ALIGNMENT_PASS",
+      "evidence": "identity max 1.7e-13; 360 writes = 15 x 24; aborted writes 0"
+    },
+    {
+      "claim": "physical audit and price certification are enabled and enforce",
+      "verdict": "PHYSICAL_AUDIT_PASS",
+      "evidence": "16 aborts across these stages; no cleared window failed"
+    },
+    {
+      "claim": "preliminary validation improvement",
+      "verdict": "INSUFFICIENT_TRAINING_EVIDENCE",
+      "evidence": "105 updates in 20 episodes; checkpoint_minus_truthful n=6 mean +74.06 std 165.68; checkpoint clears 7 of 18 validation days"
+    },
+    {
+      "claim": "formal improvement over fixed-375",
+      "verdict": "NOT_TESTED",
+      "evidence": "short trial only; not a formal evaluation"
+    }
+  ],
+  "not_tested": [
+    "scarcity-day contribution: the validation block contains no day with raw LMP at or above 1000 CNY/MWh",
+    "learned-policy behaviour beyond pipeline execution: one seed, 2 rounds, 105 updates",
+    "mechanism behind the checkpoint's 11 of 18 accreditation failures",
+    "statistical significance: paired samples are 6 to 9 days on one price series"
+  ],
+  "stop": "awaiting human review; training not extended; candidate not finalised"
+}

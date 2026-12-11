@@ -1,0 +1,20 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "price_qualification": "NOT_TESTED",
+      "prices_extracted": false,
+      "qualified_for_settlement": false,
+      "solver_status": "NUMERIC"
+    },
+    {
+      "attempt": 2,
+      "price_qualification": "NOT_TESTED",
+      "prices_extracted": false,
+      "qualified_for_settlement": false,
+      "solver_status": "NUMERIC"
+    }
+  ],
+  "price_qualification": "NOT_TESTED",
+  "qualified_for_settlement": false
+}

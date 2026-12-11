@@ -1,0 +1,31 @@
+{
+  "load_date": "2021-09-02",
+  "storage_units": 0,
+  "seconds": 120.0,
+  "solver_status": 13,
+  "optimal": false,
+  "solution_count": 1,
+  "clearing_objective_cny": 20998.48104976362,
+  "pcc_mw_max": 3.72434215703776,
+  "relaxed_voltage_min_pu": 0.9301305484755119,
+  "physical_audit": {
+    "p_balance_max_mw": 0.00577511138293918,
+    "q_balance_max_mvar": 0.0028875556552911963,
+    "soc_energy_recursion_max_mwh": 0.0,
+    "bound_violation_max": 0.005769271438603063,
+    "simultaneous_max_mw": 0.0,
+    "complementarity_product_max_mw2": 0.0,
+    "cone_tightness_max_mw2": 0.2677826213052872,
+    "voltage_drop_max_pu2": 0.0028875532475248437,
+    "passed": false
+  },
+  "ac_replay": {
+    "passed": false,
+    "converged_periods": 96,
+    "voltage_min_pu": 0.9286392913010865,
+    "voltage_max_pu": 1.0428683512063854,
+    "voltage_difference_max_pu": 0.0015267674877215143,
+    "pcc_difference_max_mw": 0.023443773733680562
+  },
+  "note": "No storage units. A solution exists but Gurobi returns SUBOPTIMAL; the cone gap and the AC replay voltage band show the relaxed point is not physically valid. Not a proof of mathematical infeasibility."
+}

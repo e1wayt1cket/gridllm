@@ -1,0 +1,119 @@
+{
+  "candidate": "V8_candidate_004",
+  "config_sha256": "04c001868578edf1b06e7165ca9190f671e069f6bfa5420a95e8acd9b270b161",
+  "protocol_version": 8,
+  "checked_on": "2026-12-03",
+  "finalized": false,
+  "status": "PENDING_PRETRAINING_VALIDATION",
+  "gate_checks": {
+    "data_payload_matches": true,
+    "code_sources_match": true,
+    "code_tests_match": true,
+    "config_hash_matches": true,
+    "data_manifest_hash_matches": true,
+    "code_manifest_hash_matches": true,
+    "budget_contract_ok": true,
+    "library_counts": true,
+    "all_disjoint": true,
+    "legacy_label_declared": true,
+    "h2_declared": true,
+    "all_pass": true
+  },
+  "contract_violations": [],
+  "launch_refusal": {
+    "seed": 11,
+    "dry_run": true,
+    "exit_code": 2,
+    "refused": "formal training is not authorised",
+    "status": null
+  },
+  "environment": {
+    "python": "3.10.20",
+    "gurobipy": "13.0.1",
+    "numpy": "1.24.3",
+    "torch": "2.11.0+cpu",
+    "pandas": "2.3.3",
+    "cuda_available": false,
+    "gurobi_env": "Threads 6 (model sets 2)",
+    "requirements_sha256": "60c61c206835713804b201cb8c2ea51602f47047cd98d2c1c03506dbd464ab6e"
+  },
+  "evidence": {
+    "manifests": "reports\\v2_cy_jn_2025\\formal_training_v8",
+    "candidate_003_archive_sha256": "ccc3a7c253cfef47e155bbbab0f615baeb9f2d3ee96699cc3337ab3f8262734a",
+    "full_suite": {
+      "log": "reports/local_da_v8_2026-12-03/candidate_004_pytest_full.log",
+      "result": "1778 passed, 59 deselected, 1269.18s"
+    },
+    "update_path": {
+      "artifact": "reports/v8/direct_update_gate.json",
+      "sha256": "85863f9df87d79a789f6979e4802cec36b4d2441ec535dbbb9dfddfaa7af5f06",
+      "checks": "12/12 true",
+      "device": "cpu",
+      "days_used": 14,
+      "aborted_days": 3
+    },
+    "day_ledger": {
+      "artifact": "reports/v8/direct_day_ledger.json",
+      "sha256": "ae1ca38a9574f85a0aca184059320129f229af2faf9e95fe8b644f7dbe84a092",
+      "checks": "11/11 true"
+    },
+    "pairs": {
+      "artifact": "reports/v8/direct_pairs_plumbing.json",
+      "sha256": "0e605f1c9475f5fd1e8778744bd5bbbd070dea6310e0144047749ea158960eac",
+      "days": 1,
+      "all_arms_cleared": true
+    },
+    "quote_diagnostics": {
+      "artifact": "reports/v8/quote_diagnostics_smoke.json",
+      "sha256": "d13b80d0256637dbf3c819924f0d77c392ccee1cff3609996d809a3aaf677eb4",
+      "units": 4,
+      "records": 96
+    }
+  },
+  "certification": {
+    "version": "per_period_v1",
+    "days_required": 136,
+    "days_measured": 136,
+    "complete": true,
+    "artifact_dir": "reports/v8/qualification_parts",
+    "unqualified_days": [
+      "2021-07-21",
+      "2021-08-07",
+      "2021-09-18",
+      "2021-11-16",
+      "2021-11-29",
+      "2021-12-05",
+      "2022-06-03",
+      "2022-07-31",
+      "2022-11-04",
+      "2022-12-02",
+      "2021-12-04",
+      "2021-12-08",
+      "2021-12-21",
+      "2021-12-25",
+      "2022-08-01",
+      "2022-10-07",
+      "2022-12-10",
+      "2022-12-30",
+      "2022-12-31",
+      "2022-10-02"
+    ],
+    "v7_settle_qualified_for_these_days": [
+      "2021-09-18",
+      "2021-12-04",
+      "2022-06-03"
+    ],
+    "unqualified_but_price_label_qualified": [
+      "2022-10-02"
+    ],
+    "resume_artifact": "reports/v8/qualification_certified/progress.json",
+    "resume_protocol": "one day per child process; INCOMPLETE is not a certificate; existing per-day files are never overwritten",
+    "qualified_days": 116,
+    "summary": "reports/v8/qualification_summary.json",
+    "report": "reports/v8/qualification_report.md",
+    "rounds_needed": 12,
+    "effective_block_steps_per_round": 1920
+  },
+  "blocking_item": "the per-period day certificate is 24/136; finalize is not run because --finalize is one-shot and the record must not be written NO_GO from an interrupted measurement",
+  "superseded_test_pin": "tests/test_settlement_callgraph.py gained the 2022-10-02 regression case after this record was written; the gate now reports code_tests_match: false. Nothing was finalised or run under this set; the next candidate re-pins the test and the re-frozen budget."
+}

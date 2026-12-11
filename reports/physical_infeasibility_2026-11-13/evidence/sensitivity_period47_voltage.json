@@ -1,0 +1,526 @@
+{
+  "ac_converged_all": true,
+  "base_min_voltage_pu": 0.9235897981192264,
+  "buses_below_093": [
+    17,
+    18
+  ],
+  "operating_point": "period47_voltage",
+  "p_ranking": [
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.07835738921102564,
+      "dv_dq_pu_per_mw_or_mvar": 0.06675901364883163,
+      "injection_bus_one_based": 18,
+      "p_two_scale_difference": 1.7705281685209684e-09,
+      "q_two_scale_difference": 1.4743761767022079e-09,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.07300527906706211,
+      "dv_dq_pu_per_mw_or_mvar": 0.06246016566180401,
+      "injection_bus_one_based": 17,
+      "p_two_scale_difference": 1.4206968934615816e-09,
+      "q_two_scale_difference": 1.195599175218831e-09,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.06348308873305175,
+      "dv_dq_pu_per_mw_or_mvar": 0.04999062427568646,
+      "injection_bus_one_based": 16,
+      "p_two_scale_difference": 8.582579091864773e-10,
+      "q_two_scale_difference": 6.605271885007369e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.05812151970319146,
+      "dv_dq_pu_per_mw_or_mvar": 0.045981756807145224,
+      "injection_bus_one_based": 15,
+      "p_two_scale_difference": 6.534217611431359e-10,
+      "q_two_scale_difference": 5.10924635932497e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.05413001616050295,
+      "dv_dq_pu_per_mw_or_mvar": 0.042158768052691364,
+      "injection_bus_one_based": 14,
+      "p_two_scale_difference": 5.251910017989303e-10,
+      "q_two_scale_difference": 3.959055305813308e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.050416712237266736,
+      "dv_dq_pu_per_mw_or_mvar": 0.03703414141742467,
+      "injection_bus_one_based": 13,
+      "p_two_scale_difference": 4.096167849354515e-10,
+      "q_two_scale_difference": 2.8466118351389014e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.040262066270946306,
+      "dv_dq_pu_per_mw_or_mvar": 0.02858754370504979,
+      "injection_bus_one_based": 12,
+      "p_two_scale_difference": 2.053357484044227e-10,
+      "q_two_scale_difference": 1.3233858453531866e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.03754927301868882,
+      "dv_dq_pu_per_mw_or_mvar": 0.027559115797770595,
+      "injection_bus_one_based": 11,
+      "p_two_scale_difference": 1.6775469902086115e-10,
+      "q_two_scale_difference": 1.1407541578023483e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.036126688190973866,
+      "dv_dq_pu_per_mw_or_mvar": 0.027022547847699308,
+      "injection_bus_one_based": 10,
+      "p_two_scale_difference": 1.5037970868547745e-10,
+      "q_two_scale_difference": 1.0480505352461478e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.028815269860205106,
+      "dv_dq_pu_per_mw_or_mvar": 0.021458588862488526,
+      "injection_bus_one_based": 9,
+      "p_two_scale_difference": 7.543965452327939e-11,
+      "q_two_scale_difference": 4.951594689828198e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.021310422437248455,
+      "dv_dq_pu_per_mw_or_mvar": 0.015912276077889587,
+      "injection_bus_one_based": 8,
+      "p_two_scale_difference": 2.914335439641036e-11,
+      "q_two_scale_difference": 2.042810365310288e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.016263852615772123,
+      "dv_dq_pu_per_mw_or_mvar": 0.014093914911805783,
+      "injection_bus_one_based": 7,
+      "p_two_scale_difference": 1.432187701766452e-11,
+      "q_two_scale_difference": 1.2490009027033011e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014858521999450147,
+      "dv_dq_pu_per_mw_or_mvar": 0.00976030602950484,
+      "injection_bus_one_based": 6,
+      "p_two_scale_difference": 1.049160758270773e-11,
+      "q_two_scale_difference": 3.497202527569243e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014844271928327046,
+      "dv_dq_pu_per_mw_or_mvar": 0.009767006028948977,
+      "injection_bus_one_based": 26,
+      "p_two_scale_difference": 1.0658141036401503e-11,
+      "q_two_scale_difference": 4.163336342344337e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014824327868590004,
+      "dv_dq_pu_per_mw_or_mvar": 0.00977636144039451,
+      "injection_bus_one_based": 27,
+      "p_two_scale_difference": 1.0824674490095276e-11,
+      "q_two_scale_difference": 8.382183835919932e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014804831992565326,
+      "dv_dq_pu_per_mw_or_mvar": 0.009895292457651195,
+      "injection_bus_one_based": 33,
+      "p_two_scale_difference": 8.915090887740007e-11,
+      "q_two_scale_difference": 6.894484982922222e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014804290697778555,
+      "dv_dq_pu_per_mw_or_mvar": 0.009894931587428601,
+      "injection_bus_one_based": 32,
+      "p_two_scale_difference": 7.843725668976731e-11,
+      "q_two_scale_difference": 5.873079800267078e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014788283562716664,
+      "dv_dq_pu_per_mw_or_mvar": 0.009887223179072535,
+      "injection_bus_one_based": 31,
+      "p_two_scale_difference": 7.077671781985373e-11,
+      "q_two_scale_difference": 5.229150445984487e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014766862967974248,
+      "dv_dq_pu_per_mw_or_mvar": 0.009858281679875347,
+      "injection_bus_one_based": 30,
+      "p_two_scale_difference": 5.0459636469213365e-11,
+      "q_two_scale_difference": 3.141931159689193e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014757393339004388,
+      "dv_dq_pu_per_mw_or_mvar": 0.009844742360209935,
+      "injection_bus_one_based": 29,
+      "p_two_scale_difference": 3.952393967665557e-11,
+      "q_two_scale_difference": 3.058664432842306e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.01473584172462239,
+      "dv_dq_pu_per_mw_or_mvar": 0.009817197932360244,
+      "injection_bus_one_based": 28,
+      "p_two_scale_difference": 2.531308496145357e-11,
+      "q_two_scale_difference": 1.887379141862766e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.009147311837987004,
+      "dv_dq_pu_per_mw_or_mvar": 0.004737998695603096,
+      "injection_bus_one_based": 5,
+      "p_two_scale_difference": 1.887379141862766e-12,
+      "q_two_scale_difference": 1.4432899320127035e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.006516628632824428,
+      "dv_dq_pu_per_mw_or_mvar": 0.003361663395429204,
+      "injection_bus_one_based": 4,
+      "p_two_scale_difference": 5.551115123125783e-14,
+      "q_two_scale_difference": 5.551115123125783e-14,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.003994739590784668,
+      "dv_dq_pu_per_mw_or_mvar": 0.0020525509630830996,
+      "injection_bus_one_based": 3,
+      "p_two_scale_difference": 1.3877787807814457e-12,
+      "q_two_scale_difference": 1.8318679906315083e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.003993708878602398,
+      "dv_dq_pu_per_mw_or_mvar": 0.0020565574465614134,
+      "injection_bus_one_based": 23,
+      "p_two_scale_difference": 9.992007221626409e-13,
+      "q_two_scale_difference": 1.1657341758564144e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.003991931447622221,
+      "dv_dq_pu_per_mw_or_mvar": 0.0020648405518741697,
+      "injection_bus_one_based": 25,
+      "p_two_scale_difference": 3.7192471324942744e-12,
+      "q_two_scale_difference": 3.1086244689504383e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.003989210006216659,
+      "dv_dq_pu_per_mw_or_mvar": 0.002063544379815596,
+      "injection_bus_one_based": 24,
+      "p_two_scale_difference": 1.609823385706477e-12,
+      "q_two_scale_difference": 7.771561172376096e-13,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.0006263576540765925,
+      "dv_dq_pu_per_mw_or_mvar": 0.00031979399961468147,
+      "injection_bus_one_based": 2,
+      "p_two_scale_difference": 1.1657341758564144e-12,
+      "q_two_scale_difference": 6.661338147750939e-13,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.0006257996609804195,
+      "dv_dq_pu_per_mw_or_mvar": 0.000319803783455086,
+      "injection_bus_one_based": 19,
+      "p_two_scale_difference": 1.3322676295501878e-12,
+      "q_two_scale_difference": 6.661338147750939e-13,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.0006207140246239362,
+      "dv_dq_pu_per_mw_or_mvar": 0.0003198420656103096,
+      "injection_bus_one_based": 20,
+      "p_two_scale_difference": 1.27675647831893e-12,
+      "q_two_scale_difference": 8.326672684688674e-13,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.0006192037477203982,
+      "dv_dq_pu_per_mw_or_mvar": 0.0003198485593047806,
+      "injection_bus_one_based": 21,
+      "p_two_scale_difference": 8.326672684688674e-13,
+      "q_two_scale_difference": 6.106226635438361e-13,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.0006164649507534037,
+      "dv_dq_pu_per_mw_or_mvar": 0.00031985340820384067,
+      "injection_bus_one_based": 22,
+      "p_two_scale_difference": 5.551115123125783e-14,
+      "q_two_scale_difference": 2.220446049250313e-12,
+      "target_bus_one_based": 18
+    }
+  ],
+  "q_ranking": [
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.07835738921102564,
+      "dv_dq_pu_per_mw_or_mvar": 0.06675901364883163,
+      "injection_bus_one_based": 18,
+      "p_two_scale_difference": 1.7705281685209684e-09,
+      "q_two_scale_difference": 1.4743761767022079e-09,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.07300527906706211,
+      "dv_dq_pu_per_mw_or_mvar": 0.06246016566180401,
+      "injection_bus_one_based": 17,
+      "p_two_scale_difference": 1.4206968934615816e-09,
+      "q_two_scale_difference": 1.195599175218831e-09,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.06348308873305175,
+      "dv_dq_pu_per_mw_or_mvar": 0.04999062427568646,
+      "injection_bus_one_based": 16,
+      "p_two_scale_difference": 8.582579091864773e-10,
+      "q_two_scale_difference": 6.605271885007369e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.05812151970319146,
+      "dv_dq_pu_per_mw_or_mvar": 0.045981756807145224,
+      "injection_bus_one_based": 15,
+      "p_two_scale_difference": 6.534217611431359e-10,
+      "q_two_scale_difference": 5.10924635932497e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.05413001616050295,
+      "dv_dq_pu_per_mw_or_mvar": 0.042158768052691364,
+      "injection_bus_one_based": 14,
+      "p_two_scale_difference": 5.251910017989303e-10,
+      "q_two_scale_difference": 3.959055305813308e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.050416712237266736,
+      "dv_dq_pu_per_mw_or_mvar": 0.03703414141742467,
+      "injection_bus_one_based": 13,
+      "p_two_scale_difference": 4.096167849354515e-10,
+      "q_two_scale_difference": 2.8466118351389014e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.040262066270946306,
+      "dv_dq_pu_per_mw_or_mvar": 0.02858754370504979,
+      "injection_bus_one_based": 12,
+      "p_two_scale_difference": 2.053357484044227e-10,
+      "q_two_scale_difference": 1.3233858453531866e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.03754927301868882,
+      "dv_dq_pu_per_mw_or_mvar": 0.027559115797770595,
+      "injection_bus_one_based": 11,
+      "p_two_scale_difference": 1.6775469902086115e-10,
+      "q_two_scale_difference": 1.1407541578023483e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.036126688190973866,
+      "dv_dq_pu_per_mw_or_mvar": 0.027022547847699308,
+      "injection_bus_one_based": 10,
+      "p_two_scale_difference": 1.5037970868547745e-10,
+      "q_two_scale_difference": 1.0480505352461478e-10,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.028815269860205106,
+      "dv_dq_pu_per_mw_or_mvar": 0.021458588862488526,
+      "injection_bus_one_based": 9,
+      "p_two_scale_difference": 7.543965452327939e-11,
+      "q_two_scale_difference": 4.951594689828198e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.021310422437248455,
+      "dv_dq_pu_per_mw_or_mvar": 0.015912276077889587,
+      "injection_bus_one_based": 8,
+      "p_two_scale_difference": 2.914335439641036e-11,
+      "q_two_scale_difference": 2.042810365310288e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.016263852615772123,
+      "dv_dq_pu_per_mw_or_mvar": 0.014093914911805783,
+      "injection_bus_one_based": 7,
+      "p_two_scale_difference": 1.432187701766452e-11,
+      "q_two_scale_difference": 1.2490009027033011e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014804831992565326,
+      "dv_dq_pu_per_mw_or_mvar": 0.009895292457651195,
+      "injection_bus_one_based": 33,
+      "p_two_scale_difference": 8.915090887740007e-11,
+      "q_two_scale_difference": 6.894484982922222e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014804290697778555,
+      "dv_dq_pu_per_mw_or_mvar": 0.009894931587428601,
+      "injection_bus_one_based": 32,
+      "p_two_scale_difference": 7.843725668976731e-11,
+      "q_two_scale_difference": 5.873079800267078e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014788283562716664,
+      "dv_dq_pu_per_mw_or_mvar": 0.009887223179072535,
+      "injection_bus_one_based": 31,
+      "p_two_scale_difference": 7.077671781985373e-11,
+      "q_two_scale_difference": 5.229150445984487e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014766862967974248,
+      "dv_dq_pu_per_mw_or_mvar": 0.009858281679875347,
+      "injection_bus_one_based": 30,
+      "p_two_scale_difference": 5.0459636469213365e-11,
+      "q_two_scale_difference": 3.141931159689193e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014757393339004388,
+      "dv_dq_pu_per_mw_or_mvar": 0.009844742360209935,
+      "injection_bus_one_based": 29,
+      "p_two_scale_difference": 3.952393967665557e-11,
+      "q_two_scale_difference": 3.058664432842306e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.01473584172462239,
+      "dv_dq_pu_per_mw_or_mvar": 0.009817197932360244,
+      "injection_bus_one_based": 28,
+      "p_two_scale_difference": 2.531308496145357e-11,
+      "q_two_scale_difference": 1.887379141862766e-11,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014824327868590004,
+      "dv_dq_pu_per_mw_or_mvar": 0.00977636144039451,
+      "injection_bus_one_based": 27,
+      "p_two_scale_difference": 1.0824674490095276e-11,
+      "q_two_scale_difference": 8.382183835919932e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014844271928327046,
+      "dv_dq_pu_per_mw_or_mvar": 0.009767006028948977,
+      "injection_bus_one_based": 26,
+      "p_two_scale_difference": 1.0658141036401503e-11,
+      "q_two_scale_difference": 4.163336342344337e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.014858521999450147,
+      "dv_dq_pu_per_mw_or_mvar": 0.00976030602950484,
+      "injection_bus_one_based": 6,
+      "p_two_scale_difference": 1.049160758270773e-11,
+      "q_two_scale_difference": 3.497202527569243e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.009147311837987004,
+      "dv_dq_pu_per_mw_or_mvar": 0.004737998695603096,
+      "injection_bus_one_based": 5,
+      "p_two_scale_difference": 1.887379141862766e-12,
+      "q_two_scale_difference": 1.4432899320127035e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.006516628632824428,
+      "dv_dq_pu_per_mw_or_mvar": 0.003361663395429204,
+      "injection_bus_one_based": 4,
+      "p_two_scale_difference": 5.551115123125783e-14,
+      "q_two_scale_difference": 5.551115123125783e-14,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.003991931447622221,
+      "dv_dq_pu_per_mw_or_mvar": 0.0020648405518741697,
+      "injection_bus_one_based": 25,
+      "p_two_scale_difference": 3.7192471324942744e-12,
+      "q_two_scale_difference": 3.1086244689504383e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.003989210006216659,
+      "dv_dq_pu_per_mw_or_mvar": 0.002063544379815596,
+      "injection_bus_one_based": 24,
+      "p_two_scale_difference": 1.609823385706477e-12,
+      "q_two_scale_difference": 7.771561172376096e-13,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.003993708878602398,
+      "dv_dq_pu_per_mw_or_mvar": 0.0020565574465614134,
+      "injection_bus_one_based": 23,
+      "p_two_scale_difference": 9.992007221626409e-13,
+      "q_two_scale_difference": 1.1657341758564144e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.003994739590784668,
+      "dv_dq_pu_per_mw_or_mvar": 0.0020525509630830996,
+      "injection_bus_one_based": 3,
+      "p_two_scale_difference": 1.3877787807814457e-12,
+      "q_two_scale_difference": 1.8318679906315083e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.0006164649507534037,
+      "dv_dq_pu_per_mw_or_mvar": 0.00031985340820384067,
+      "injection_bus_one_based": 22,
+      "p_two_scale_difference": 5.551115123125783e-14,
+      "q_two_scale_difference": 2.220446049250313e-12,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.0006192037477203982,
+      "dv_dq_pu_per_mw_or_mvar": 0.0003198485593047806,
+      "injection_bus_one_based": 21,
+      "p_two_scale_difference": 8.326672684688674e-13,
+      "q_two_scale_difference": 6.106226635438361e-13,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.0006207140246239362,
+      "dv_dq_pu_per_mw_or_mvar": 0.0003198420656103096,
+      "injection_bus_one_based": 20,
+      "p_two_scale_difference": 1.27675647831893e-12,
+      "q_two_scale_difference": 8.326672684688674e-13,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.0006257996609804195,
+      "dv_dq_pu_per_mw_or_mvar": 0.000319803783455086,
+      "injection_bus_one_based": 19,
+      "p_two_scale_difference": 1.3322676295501878e-12,
+      "q_two_scale_difference": 6.661338147750939e-13,
+      "target_bus_one_based": 18
+    },
+    {
+      "dv_dp_pu_per_mw_or_mvar": 0.0006263576540765925,
+      "dv_dq_pu_per_mw_or_mvar": 0.00031979399961468147,
+      "injection_bus_one_based": 2,
+      "p_two_scale_difference": 1.1657341758564144e-12,
+      "q_two_scale_difference": 6.661338147750939e-13,
+      "target_bus_one_based": 18
+    }
+  ],
+  "target_bus_one_based": 18
+}

@@ -1,0 +1,16 @@
+{
+  "candidate": "V8_candidate_007",
+  "config_sha256": "04ff0f8dee4e2cf42a24c1bf7b1e76e2ed2fb27fd11ced4f3c252481a1fd3fb1",
+  "protocol_version": 8,
+  "checked_on": "2026-12-04",
+  "withdrawn": true,
+  "status": "WITHDRAWN_UNRUN",
+  "reason": "superseded by candidate 008, which adds shortfall attribution, validation-round coverage and the declared certificate scope to pinned sources and tests; this set was never finalised and never run",
+  "never_finalised": true,
+  "never_run": true,
+  "archive": "reports/local_da_v8_2026-12-04/v8_candidate_007_manifests/",
+  "archive_sha256": "reports/local_da_v8_2026-12-04/v8_candidate_007_manifests_sha256.txt",
+  "superseded_by": "V8_candidate_008 (fb77ed15)",
+  "gate_json": "reports/v8/candidate008_gate.json",
+  "record": "reports/audit_remediation_2026-11-15/REFREEZE_V8_008.md"
+}

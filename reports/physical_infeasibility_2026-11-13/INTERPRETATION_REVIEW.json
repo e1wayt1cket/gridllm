@@ -1,0 +1,16 @@
+{
+  "solver_status_mapping": {
+    "12": "NUMERIC",
+    "13": "SUBOPTIMAL",
+    "9": "TIME_LIMIT"
+  },
+  "prior_deliveries_changed": [],
+  "market_scenario_modified": false,
+  "comparison_evidence": [
+    "src/dispatch_socp.py",
+    "config/scenarios.yaml",
+    "reports/market_mechanism_audit/M1E_local_market_robustness_2026-11-13/prototype/local_market_model.py"
+  ],
+  "corrected_report_sha256": "e27c1e3fe3075453205d6f041c19bbe4e63f7c84625e353a14671090dc1849fb",
+  "cause_and_options_sha256": "8778ffbda70624aa6dbfab1a61acdaa68d48fbc9cf45903f7295f87db0b8528c"
+}

@@ -1,0 +1,7 @@
+{
+  "case": "all_zero_quantity",
+  "mode": "unlimited_exchange",
+  "mutual_exclusion_relaxed": true,
+  "original_status": "SUBOPTIMAL",
+  "status": "NUMERIC"
+}

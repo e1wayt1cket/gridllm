@@ -1,0 +1,137 @@
+{
+  "certification": {
+    "periods": 96,
+    "scope": "all periods at the gateway and storage buses",
+    "version": "per_period_v1"
+  },
+  "sample": [
+    {
+      "ac_replay_passed": true,
+      "certification": {
+        "all_smooth_or_bracketed": false,
+        "buses": [
+          0,
+          9,
+          14,
+          17,
+          27
+        ],
+        "magnitude": {
+          "bound_cny_mwh": 1260.0,
+          "max_abs_cny_mwh": 389.267197341068,
+          "passed": true,
+          "violations": []
+        },
+        "periods": 96,
+        "probe_count": 480,
+        "version": "per_period_v1"
+      },
+      "date": "2021-07-21",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "exact_physical_audit_passed": true,
+      "failure": null,
+      "physical_audit_passed": true,
+      "price_qualification": "NONSMOOTH_OR_FAILED",
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "qualified_for_settlement": false
+    },
+    {
+      "ac_replay_passed": true,
+      "certification": {
+        "all_smooth_or_bracketed": true,
+        "buses": [
+          0,
+          9,
+          14,
+          17,
+          27
+        ],
+        "magnitude": {
+          "bound_cny_mwh": 1396.0,
+          "max_abs_cny_mwh": 447.9999920948708,
+          "passed": true,
+          "violations": []
+        },
+        "periods": 96,
+        "probe_count": 480,
+        "version": "per_period_v1"
+      },
+      "date": "2021-10-18",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "exact_physical_audit_passed": true,
+      "failure": null,
+      "physical_audit_passed": true,
+      "price_qualification": "SMOOTH_PASS",
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "qualified_for_settlement": true
+    },
+    {
+      "ac_replay_passed": true,
+      "certification": {
+        "all_smooth_or_bracketed": false,
+        "buses": [
+          0,
+          9,
+          14,
+          17,
+          27
+        ],
+        "magnitude": {
+          "bound_cny_mwh": 1230.0,
+          "max_abs_cny_mwh": 364.99999937474973,
+          "passed": true,
+          "violations": []
+        },
+        "periods": 96,
+        "probe_count": 480,
+        "version": "per_period_v1"
+      },
+      "date": "2022-06-03",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "exact_physical_audit_passed": true,
+      "failure": null,
+      "physical_audit_passed": true,
+      "price_qualification": "NONSMOOTH_OR_FAILED",
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "qualified_for_settlement": false
+    },
+    {
+      "ac_replay_passed": true,
+      "certification": {
+        "all_smooth_or_bracketed": true,
+        "buses": [
+          0,
+          9,
+          14,
+          17,
+          27
+        ],
+        "magnitude": {
+          "bound_cny_mwh": 1340.0,
+          "max_abs_cny_mwh": 420.00000668999184,
+          "passed": true,
+          "violations": []
+        },
+        "periods": 96,
+        "probe_count": 480,
+        "version": "per_period_v1"
+      },
+      "date": "2022-10-02",
+      "dispatch_optimal": true,
+      "dispatch_status": 2,
+      "exact_physical_audit_passed": true,
+      "failure": null,
+      "physical_audit_passed": false,
+      "price_qualification": "SMOOTH_PASS",
+      "pricing_optimal": true,
+      "pricing_status": 2,
+      "qualified_for_settlement": false
+    }
+  ]
+}

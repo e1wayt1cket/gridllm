@@ -1,0 +1,28 @@
+{
+  "declared_integer_variables": 0,
+  "dispatch_status": 3,
+  "inputs": {
+    "data\\processed\\v2_cy_jn_2025\\common_split.json": "fef4842872d3496a273aa2dd337950296ac7ad303c60dee72325ec05bd25d335",
+    "data\\processed\\v2_cy_jn_2025\\price_curves.npz": "316595de0e5e4a01fcf0f1637d6bd12f97dbc7d435b1c12377362bdd5a9b73e1",
+    "docs\\2026-11-13-local-da-clearing-spec.md": "f26ca52cbfb4241300954d904a89ebcba7f965ad77435381d2ef344123977880",
+    "reports\\multi_user_load_2026-11-13\\evidence\\bus_active_load_mw.npz": "49ea171ec4c11744473c28684f075862d5937ab038259b9c80c6354957dc6921",
+    "reports\\multi_user_load_2026-11-13\\evidence\\manifest.json": "00dd697326cd7db48ac9a2d70e1a65448b6606a4a5f5507738de56f14515d86a",
+    "src\\grid.py": "088969980fad15f2299a02ccaac9c8f616a58f7250ba916f2b144490e0c8b614",
+    "src\\local_da_accounting.py": "991a7ade6e2918737ef154387bc8ae9b4c7b4c094b95eb437bd85e311cfb7d28",
+    "src\\local_da_clearing.py": "ff56fe72fbcf7c634f2de539782a799cabca3bfff1590ff09cd600a0c00cd56f",
+    "src\\local_da_contracts.py": "8e0a1afe998840dd7e1177a6839a6e8c6a31c2edc5610e6e073a964f49f33036",
+    "src\\run_local_da.py": "a1c3631ee4362ad07e79b021ad76f837d0a9d4f35ba7291c3bd00c6baa32e58b"
+  },
+  "outputs": {
+    "baseline.json": "e7a57e742366cb747527d8737e85a9d12064a686eea1fdade188d5377fe9ae71",
+    "baseline.npz": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+    "context.json": "c7e924dc455accc0ce1731265f6c256be9ef90796a18b948fbd9bbc4fdc9ecdd",
+    "continuous_relaxation_diagnostic.json": "c7dd3b8a422f19be4effcdc2bfb969626ca6466c79bbdb9a4462ae9c44c87fd6",
+    "continuous_relaxation_diagnostic.npz": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+    "exact_solver.log": "1c524ffa79d9b59378eb201c7d0f72ad7e25adb5c9bc99515da06fcc196d5c0e",
+    "inputs.npz": "8bdaa9d0854aba8df37441ad52eeb59c303ae8b610ef77be24e2a807dc02d2e7"
+  },
+  "price_qualification": "NOT_TESTED",
+  "qualified_for_settlement": false,
+  "research_diagnostic_only": true
+}

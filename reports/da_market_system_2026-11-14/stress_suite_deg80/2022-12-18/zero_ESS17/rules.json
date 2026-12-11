@@ -1,0 +1,11 @@
+{
+  "cone_form": "rotated",
+  "external_price_exogenous": true,
+  "external_q_bus": 32,
+  "external_q_capacity_mvar": 2.0,
+  "import_cost_form": "linear_w_buy_times_p_imp",
+  "import_export_same_price": true,
+  "local_lmp_formation": "balance_dual_direction_conditional",
+  "objective_scale": 100.0,
+  "seconds": 120.0
+}

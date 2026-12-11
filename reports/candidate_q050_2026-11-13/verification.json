@@ -1,0 +1,167 @@
+{
+  "verdict": "PASS_CANDIDATE_ARCHIVE_RECONCILIATION",
+  "frozen_unique_files_unchanged": 172,
+  "cases": [
+    {
+      "case": "reference",
+      "stage": "full_service",
+      "status": "OPTIMAL",
+      "binary_variables": 0,
+      "p_balance_max_mw": 8.886449205755309e-10,
+      "q_balance_max_mvar": 5.551115123125783e-16,
+      "cone_gap_max_mw2": 9.291715372811149e-08,
+      "pandapower_voltage_difference_max_pu": 1.0556333585043376e-11,
+      "pandapower_pcc_difference_mw": 4.579803203341726e-10,
+      "shed_mwh": 0.0,
+      "independent_objective_cny": 10793.908523747796
+    },
+    {
+      "case": "zero_ESS9",
+      "stage": "full_service",
+      "status": "INFEASIBLE",
+      "binary_variables": 0
+    },
+    {
+      "case": "zero_ESS9",
+      "stage": "emergency",
+      "status": "OPTIMAL",
+      "binary_variables": 0,
+      "p_balance_max_mw": 6.707132438631399e-10,
+      "q_balance_max_mvar": 2.9148168214753866e-10,
+      "cone_gap_max_mw2": 8.302078242580779e-08,
+      "pandapower_voltage_difference_max_pu": 5.6897264677502335e-11,
+      "pandapower_pcc_difference_mw": 1.5318684098986068e-09,
+      "shed_mwh": 0.019009639619768565,
+      "independent_objective_cny": 11355.81102082571
+    },
+    {
+      "case": "zero_ESS14",
+      "stage": "full_service",
+      "status": "INFEASIBLE",
+      "binary_variables": 0
+    },
+    {
+      "case": "zero_ESS14",
+      "stage": "emergency",
+      "status": "OPTIMAL",
+      "binary_variables": 0,
+      "p_balance_max_mw": 7.527979961717859e-10,
+      "q_balance_max_mvar": 1.0100176397553982e-09,
+      "cone_gap_max_mw2": 9.217543121831095e-08,
+      "pandapower_voltage_difference_max_pu": 3.301603435090783e-11,
+      "pandapower_pcc_difference_mw": 8.898974890314548e-10,
+      "shed_mwh": 0.018430652081479065,
+      "independent_objective_cny": 11345.35003180828
+    },
+    {
+      "case": "zero_ESS17",
+      "stage": "full_service",
+      "status": "INFEASIBLE",
+      "binary_variables": 0
+    },
+    {
+      "case": "zero_ESS17",
+      "stage": "emergency",
+      "status": "OPTIMAL",
+      "binary_variables": 0,
+      "p_balance_max_mw": 1.3989757381138195e-09,
+      "q_balance_max_mvar": 3.250705569456699e-10,
+      "cone_gap_max_mw2": 7.847051635562208e-08,
+      "pandapower_voltage_difference_max_pu": 3.1090352514695496e-11,
+      "pandapower_pcc_difference_mw": 9.66282609482505e-10,
+      "shed_mwh": 0.018433494792345656,
+      "independent_objective_cny": 11342.401103512018
+    },
+    {
+      "case": "zero_ESS27",
+      "stage": "full_service",
+      "status": "INFEASIBLE",
+      "binary_variables": 0
+    },
+    {
+      "case": "zero_ESS27",
+      "stage": "emergency",
+      "status": "OPTIMAL",
+      "binary_variables": 0,
+      "p_balance_max_mw": 7.843184119800877e-10,
+      "q_balance_max_mvar": 9.694174740726424e-09,
+      "cone_gap_max_mw2": 9.52106287595289e-08,
+      "pandapower_voltage_difference_max_pu": 3.159461581248024e-11,
+      "pandapower_pcc_difference_mw": 1.0767862157479158e-09,
+      "shed_mwh": 0.041447565369347,
+      "independent_objective_cny": 11400.410670777328
+    },
+    {
+      "case": "all_zero_quantity",
+      "stage": "full_service",
+      "status": "INFEASIBLE",
+      "binary_variables": 0
+    },
+    {
+      "case": "all_zero_quantity",
+      "stage": "emergency",
+      "status": "OPTIMAL",
+      "binary_variables": 0,
+      "p_balance_max_mw": 9.809395783064416e-08,
+      "q_balance_max_mvar": 9.036523512806482e-08,
+      "cone_gap_max_mw2": 1.351732059617916e-07,
+      "pandapower_voltage_difference_max_pu": 3.3214875294618196e-11,
+      "pandapower_pcc_difference_mw": 1.1057754711885082e-09,
+      "shed_mwh": 0.41682799722124586,
+      "independent_objective_cny": 13027.936837065543
+    },
+    {
+      "case": "high_discharge_low_charge",
+      "stage": "full_service",
+      "status": "OPTIMAL",
+      "binary_variables": 0,
+      "p_balance_max_mw": 9.958751508144184e-08,
+      "q_balance_max_mvar": 7.929549239926929e-08,
+      "cone_gap_max_mw2": 1.0193251806338288e-07,
+      "pandapower_voltage_difference_max_pu": 3.310784979504433e-11,
+      "pandapower_pcc_difference_mw": 1.0084524326714472e-09,
+      "shed_mwh": 0.0,
+      "independent_objective_cny": 13473.05126648379
+    },
+    {
+      "case": "terminal_soc_equal",
+      "stage": "full_service",
+      "status": "OPTIMAL",
+      "binary_variables": 0,
+      "p_balance_max_mw": 7.306191385399174e-10,
+      "q_balance_max_mvar": 3.260306736635162e-10,
+      "cone_gap_max_mw2": 9.262008935327637e-08,
+      "pandapower_voltage_difference_max_pu": 8.97304452962544e-12,
+      "pandapower_pcc_difference_mw": 6.471472246971643e-10,
+      "shed_mwh": 0.0,
+      "independent_objective_cny": 10883.150139083213
+    }
+  ],
+  "pricing": {
+    "status": "NOT_TESTED",
+    "settlement_written": false
+  },
+  "pricing_retries": [
+    {
+      "run": "pricing_retry",
+      "attempt": 1,
+      "solver_status": "OPTIMAL",
+      "settlement_written": false,
+      "independent_cone_gap_max_mw2": 1.7375925702931005e-06,
+      "cone_tightness_gate_passed": false
+    },
+    {
+      "run": "pricing_refine",
+      "attempt": 1,
+      "solver_status": "NUMERIC",
+      "settlement_written": false
+    },
+    {
+      "run": "pricing_refine",
+      "attempt": 2,
+      "solver_status": "NUMERIC",
+      "settlement_written": false
+    }
+  ],
+  "verifier_sha256": "3e727b7db6ef52099cd2db64fdc118eec0eceecf39c529977a66422403ddf89a"
+}

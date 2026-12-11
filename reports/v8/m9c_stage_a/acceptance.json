@@ -1,0 +1,51 @@
+{
+  "cap_diffs": [
+    0.271584,
+    0.27174,
+    0.280405,
+    0.282125,
+    0.324603,
+    0.325885,
+    0.33025,
+    0.333006,
+    0.359224,
+    0.359636,
+    0.360272,
+    0.478437,
+    0.481113,
+    0.563259,
+    0.565311,
+    0.56674,
+    0.595807,
+    0.59581,
+    0.595831,
+    0.595911
+  ],
+  "counts": {
+    "arms": 48,
+    "certified_endpoints": 12,
+    "material_v1": 0,
+    "material_v2": 0,
+    "pairs": 12,
+    "price_settings_isolated": 16,
+    "price_settings_not_isolated": 8,
+    "price_unstable_states": 0,
+    "reclear_sensitive_states": 0,
+    "valid_endpoints": 12
+  },
+  "frozen_unchanged": true,
+  "gurobi_versions": {
+    "gurobi": [
+      13,
+      0,
+      1
+    ],
+    "gurobipy": "13.0.1"
+  },
+  "import_side_effects_clean": true,
+  "price_reading": "Pi (balance constraint dual / dt)",
+  "price_unstable": false,
+  "reproduction_max_abs_diff_cny": 0.0,
+  "runtime_seconds": 93.71900000001187,
+  "scope": "PRICE_CONDITIONAL_ON_OBSERVED_LMP"
+}

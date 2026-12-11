@@ -1,0 +1,7 @@
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+pandapower==2.14.1
+gurobipy==13.0.1
+psutil==5.9.0
+pyyaml==6.0.3

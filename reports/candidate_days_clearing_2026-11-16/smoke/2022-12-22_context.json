@@ -1,0 +1,18 @@
+{
+  "bid_price_bounds": "0..600 CNY/MWh research interval, not verified Jiangsu formal limits",
+  "generator_q_limits_mvar": 0.0,
+  "library_row_energy_mwh": 54.527361475,
+  "library_row_peak_mw": 3.3475986,
+  "load_date": "2022-12-22",
+  "loaded_buses": 32,
+  "network": "Native case33bw R/X, slack 1.0 pu, no thermal rating inference",
+  "pair_key": "2022-12-22|2025-12-23",
+  "price_date": "2025-12-23",
+  "price_unit_status": "Historical inferred CNY/MWh; not externally confirmed",
+  "q_basis": "Native bus Q0/P0 ratio of the base day, applied to the library row",
+  "quote_reference": "zero-price, full-quantity reference",
+  "renewables": "Existing synthetic profile formulas; PV .3 MW at 21/23, wind 1 MW at 30; clipped to declared nameplate",
+  "scenario_kind": "Cross-year perfect-forecast research diagnostic",
+  "terminal_soc": "free",
+  "thermal_limits_qualified": false
+}

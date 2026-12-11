@@ -1,0 +1,89 @@
+{
+  "phase": "A",
+  "date": "2026-12-09",
+  "overall": "PASS_WITH_BLOCKED_RULE_REVIEW",
+  "overall_note": "All measured Phase A requirements pass. The emergency import premium remains BLOCKED_RULE_REVIEW for the rule question; it cannot move storage cash, so it does not gate Phase B or C.",
+  "items": [
+    {
+      "id": "A1",
+      "requirement": "State check of the M10 change",
+      "verdict": "PASS",
+      "evidence": [
+        "rl_da_direct.DAV8DirectExperimentConfig.reward_version = settlement_v1; the v8 config launches src/train_local_da_direct.py",
+        "rl_da_direct.train_day writes env.block_settlement into the buffer and keeps the raw payoff as a diagnostic",
+        "train_local_da_direct.METRIC = fleet_day_settlement_cny; eval_day reads env.day_settlement",
+        "M10_acceptance.json: 8 PASS, 1 BLOCKED before the replay; the replay is now measured in A3",
+        "No background solver process remains"
+      ]
+    },
+    {
+      "id": "A2",
+      "requirement": "Emergency import premium reviewed before any change",
+      "verdict": "BLOCKED_RULE_REVIEW",
+      "measured": {
+        "affects_storage_cash": false,
+        "missing_term": "premium * sum(pcc_emergency_mw) in settle_day_v8 external payment",
+        "undercharge_bound_cny_per_day": 6000.0,
+        "bound_basis": "250 CNY/MWh * 1.0 MW * 24 h",
+        "actual_emergency_mwh": null,
+        "insertion_point": "settle_day_v8 external term, matching local_da_accounting.settle_day and da_market_settlement",
+        "double_charge_risk": "none: pcc_mw already includes the emergency volume at the base price, so only the premium is added"
+      },
+      "blocked_by": "No rule text was read for whether the V8 ledger charges the premium to the operator; not assumed.",
+      "evidence": [
+        "src/local_da_accounting.py unit_cash: price * (discharge - charge) only",
+        "src/local_da_clearing.py: pcc_emergency priced at external + premium; pricing returns pcc_mw = scheduled + emergency",
+        "src/local_da_accounting.py settle_day and src/da_market_settlement.py both charge external_price*pcc_mw + premium*emergency"
+      ]
+    },
+    {
+      "id": "A3",
+      "requirement": "14-day replay with every date carrying a status",
+      "verdict": "PASS",
+      "evidence": [
+        "reports/v8/M11_replay.csv: 49 rows; 8 cleared days, 6 aborted days, three window cases",
+        "reports/v8/M11_replay_summary.json: day_status for all 14 dates and not_run empty",
+        "reports/v8/direct_day_ledger.json: 2021-06-04 normal-day ledger, 8/8 checks",
+        "reports/v8/M11_no_storage_probe.json: 2021-09-02 no-storage physical result"
+      ],
+      "replay_days": {
+        "2021-06-04": "cleared",
+        "2021-07-02": "aborted PRICE_UNQUALIFIED_STABILITY block 21",
+        "2021-08-01": "aborted PRICE_UNQUALIFIED_STABILITY block 10",
+        "2021-09-02": "cleared",
+        "2021-10-06": "cleared",
+        "2021-11-05": "cleared",
+        "2021-12-02": "cleared",
+        "2022-06-04": "cleared",
+        "2022-07-03": "cleared",
+        "2022-08-02": "aborted PRICE_UNQUALIFIED_STABILITY block 15",
+        "2022-09-02": "cleared",
+        "2022-10-08": "aborted PRICE_UNQUALIFIED_STABILITY block 18",
+        "2022-11-02": "aborted PHYSICAL_AUDIT_FAILED block 14",
+        "2022-12-14": "aborted PHYSICAL_AUDIT_FAILED block 8"
+      },
+      "checks": {
+        "ledger_identity": "max |cash - degradation + inventory - reward| = 2.3e-13 over 40 cleared unit rows",
+        "degradation_once": true,
+        "inventory_last_block_only": "covered by test_rl_da_env_direct and direct_day_ledger.json (inventory_blocks = [23])",
+        "raw_diagnostic_only": true,
+        "sign_change": "none on cleared days; largest move 2021-12-02 -51.13 -> -342.88 at charge price 31.95 -> 200.0",
+        "scarcity_day": "2022-06-04 cleared, 3182.71 raw -> 1650.52 settled",
+        "aborted_rows_in_replay": 0,
+        "cleared_days_failing_audits": 0
+      },
+      "caveat": "The named 2022-12-14 case aborted at block 8 before settlement; its day-level numbers are NOT_TESTED and the per-period 33.93 -> 203.56 evidence remains the prior probe."
+    },
+    {
+      "id": "A4",
+      "requirement": "Low-memory handling: no auto restart, resumable script, commands handed over",
+      "verdict": "PASS",
+      "evidence": [
+        "tools/m11_replay.py: --days subset, skip-completed resume, CSV and summary rewritten after each day",
+        "The user-run replay completed all 14 days",
+        "No concurrent retry was started"
+      ]
+    }
+  ],
+  "next_gate": "Phase B and Phase C are open."
+}

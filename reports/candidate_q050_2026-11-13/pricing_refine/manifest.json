@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "reports\\candidate_q050_2026-11-13\\PRICING_REFINE_SPEC.md": "8a721f8966311b78348b70bd1cb5e3a77e2c2f61fa08c704b4dbba10962dbc0d",
+    "reports\\candidate_q050_2026-11-13\\evidence\\manifest.json": "773fa088912aa5533388e3318cf27431948fa970b5c9c3ec61d7c702bab43346",
+    "reports\\candidate_q050_2026-11-13\\refine_reference_pricing.py": "5a011d3ce53fa9979954d8ac00e4f1dc8c0ca8307b5aad13fdf52243fae9a598",
+    "src\\local_da_candidate.py": "80e6b807ba171ce70a7935762b6b04bbc1cc228166d060ce024ecc50772114da",
+    "src\\local_da_clearing.py": "01cc589846ff3563cf7f7ba58ff23d240c2669ee59091648b909bfa74e0d1e47",
+    "src\\local_da_operating.py": "8a9cb285a9960c9134d9d089c31745c0bfa5472f960928f5f9bcd7388e8b6b49"
+  },
+  "outputs": {
+    "attempt1\\pricing.log": "c23a6de5dcfbb19641409d1b26b46b61fbde8e37d019f81593ae1e191a0ac084",
+    "attempt1\\result.json": "c21d50f5b67948de9200fd286bd6c4c8405e6ab37a16c58f8a6184d94d65207e",
+    "attempt1\\result.npz": "cd7ed3cd6721a437bd6a669080e1c562f2a956cc17271c62c834ff747b2e9433",
+    "attempt1\\settings.json": "6b863569efbda478f9801c7de34a2a6fbb40b94157049607cb78180ec45aee89",
+    "attempt2\\pricing.log": "6bf88f8803e30a53a44ac24672c64f2cb23ef55fc9b23f761f81fa8f4752b87e",
+    "attempt2\\result.json": "167ff51d742a516f5bead9df732bdef26c5100c4a9aefd429b3a189b55895188",
+    "attempt2\\result.npz": "cd7ed3cd6721a437bd6a669080e1c562f2a956cc17271c62c834ff747b2e9433",
+    "attempt2\\settings.json": "e5d69d39097ea8e6ba919df7ef7883445066ea26e5b58519a659b678496af46f",
+    "summary.json": "99b13b1b9bb701bb9ce7f4edfed738e2b335469d603f5bae80db608a0049e9dd"
+  },
+  "same_physics_and_objective": true
+}

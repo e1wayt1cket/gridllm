@@ -1,0 +1,123 @@
+{
+  "allowed_dates": 53,
+  "clearing_tested": false,
+  "dataset_version": "candidate_days_2026-11-16/per_day_source_v1",
+  "date": "2026-11-16",
+  "excluded": {
+    "delivery_manifest.json": "self-referential: a file cannot carry its own sha256; every other file under this directory is listed"
+  },
+  "files": {
+    "RESULTS.md": {
+      "bytes": 18819,
+      "sha256": "8a182f605407826c6ddad5334e40ccafbbdeee71c3ea615352ac50ef61550ab3"
+    },
+    "SPEC.md": {
+      "bytes": 8123,
+      "sha256": "b5a25b1adcf239f65d29feaa919fc619626c565711bc7ae15d74162c08e505da"
+    },
+    "evidence/bus_active_load_mw.csv": {
+      "bytes": 4297158,
+      "sha256": "1cce6aa7c45e9b16e30dddf632700b399c1996079e5eef804564262485e90e73"
+    },
+    "evidence/bus_active_load_mw.npz": {
+      "bytes": 1356610,
+      "sha256": "39c3c767eaedde1426139476a40920963655fc1c48b2c3c27671b3d4113fb408"
+    },
+    "evidence/day_selection.csv": {
+      "bytes": 4809,
+      "sha256": "e2fa3b2f0217fceea2be6eaee60b2649cd36b257be73b211981929b5b0340ecf"
+    },
+    "evidence/manifest.json": {
+      "bytes": 4336,
+      "sha256": "16dc41901b7e6b6980fd38d6d76f7071d301ed0a8845db183416b4a25017e3ff"
+    },
+    "evidence/reproducibility.json": {
+      "bytes": 1772,
+      "sha256": "cd5f5ae07cdd40c7702c3dfcb84ab927dec74ef8df8792f9613adf7ceba09e03"
+    },
+    "evidence/source_bus_mapping.csv": {
+      "bytes": 188088,
+      "sha256": "fc81b5419a5e2581982fc1dc71b90cb281b7a9216ad93217b41f4a12cb672b84"
+    },
+    "evidence/verification.json": {
+      "bytes": 2505,
+      "sha256": "c38acd2a43d24398d8037eb86e56dbd56666f2b1125c75a94df7ce2e41389e51"
+    },
+    "frozen_tree_snapshot.json": {
+      "bytes": 12173,
+      "sha256": "0f1823858e484037391dfbf3abea99e4dc6bdea5c9d5e6faf9c43dfe2ec1ee45"
+    },
+    "prototype/check_reproducibility.py": {
+      "bytes": 2434,
+      "sha256": "16786b774eaee6be57c299a23208312150bca42b6d79811f6e9ae9954d8d8f6e"
+    },
+    "prototype/make_delivery_manifest.py": {
+      "bytes": 3194,
+      "sha256": "60b952852020657fe690b70da094dc5775365b6850c082fe043192825e154be4"
+    },
+    "prototype/select_daily_sources.py": {
+      "bytes": 16350,
+      "sha256": "c852d92f90296b027f33a40ae6ca499ca536768f432f999300c5c540d0bcd2d8"
+    },
+    "prototype/test_library_contract.py": {
+      "bytes": 35417,
+      "sha256": "cff3c01ca358d7259d219c735218d2f731f39f0236ada5d0927b9457dad3c00d"
+    },
+    "prototype/verify_library.py": {
+      "bytes": 25827,
+      "sha256": "bdc414bbe2cff8252c4a5b6ce29036ad5d11f1adeed2ee3227971569364853f9"
+    }
+  },
+  "frozen_tree_snapshot": {
+    "path": "frozen_tree_snapshot.json",
+    "total_files": 68,
+    "trees": {
+      "reports/load_selection_2026-11-13": 51,
+      "reports/multi_user_load_2026-11-13": 17
+    }
+  },
+  "inputs": {
+    "data/processed/v2_cy_jn_2025/common_split.json": {
+      "bytes": 10648,
+      "sha256": "fef4842872d3496a273aa2dd337950296ac7ad303c60dee72325ec05bd25d335"
+    },
+    "reports/load_selection_2026-11-13/evidence/source_pool/manifest.json": {
+      "bytes": 3806,
+      "sha256": "a540345e2021fed3525300be52dbdf3af8307f6feeb4e83ff2e41d859f1e9326"
+    },
+    "reports/load_selection_2026-11-13/evidence/source_pool/meter_curves_train.npz": {
+      "bytes": 3320290,
+      "sha256": "82ca0e2625a8c6c27c6307ceb04829d872fcc687bbc75afcce653b69cec99e5f"
+    },
+    "reports/load_selection_2026-11-13/evidence/source_pool/meter_inventory.csv": {
+      "bytes": 1000,
+      "sha256": "444a574a9642b4d1a8c34814b47020c502e318fca65162921cf217dde542bd73"
+    },
+    "reports/load_selection_2026-11-13/evidence/source_pool/meter_sources.csv": {
+      "bytes": 809064,
+      "sha256": "fef0bcb6554e213148c13a5519198c1aa788b2143678fa491b970bdf99491fb2"
+    }
+  },
+  "library_status": "LOAD_ONLY_PASS",
+  "retained_dates": 53,
+  "verification": {
+    "checks": {
+      "bus_layout_zero_outside_selected": true,
+      "curve_hashes_match_pool_and_computed": true,
+      "day_metadata_columns_match_pool_and_matrix": true,
+      "day_rows_match_matrix_and_manifest": true,
+      "day_selection_rows_and_dates_match_split": true,
+      "flat_csv_matches_npz": true,
+      "input_hashes_and_v1_evidence_still_match": true,
+      "library_artifacts_readable": true,
+      "mapping_bus_assignment_matches_source_order": true,
+      "matrix_equals_mapped_curves_elementwise": true,
+      "output_hashes_match_disk": true,
+      "sources_users_unique_and_match_pool": true
+    },
+    "checks_all_true": true,
+    "failures": {},
+    "path": "evidence/verification.json",
+    "status": "PASS_LIBRARY"
+  }
+}

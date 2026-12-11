@@ -1,0 +1,5 @@
+{
+  "allow_emergency_shedding": false,
+  "label": "high_discharge_low_charge",
+  "terminal_soc_equal": false
+}
